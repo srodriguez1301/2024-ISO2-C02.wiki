@@ -1,7 +1,7 @@
 ## Titulo
 Primera acta
 ## Fecha:
-06/10/2024
+10/10/2024
 ## Asistencia: 
 Todos 
 ## Detalles:
