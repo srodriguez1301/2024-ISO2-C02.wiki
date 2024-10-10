@@ -6,8 +6,10 @@ Primera acta
 Todos 
 ## Detalles:
 **Expertos en github:**
-Raul y Alvaro
+Raul y Alvaro. 
 **Secretario:**
-Manuel
+Manuel. 
 **Experto en maven:**
-Alonso y Sandra
+Alonso y Steven. 
+**Coordinadora:**
+Sandra. 
