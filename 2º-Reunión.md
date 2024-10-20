@@ -28,5 +28,5 @@ Por último, hemos tenido un problema al hacer push pero se ha resuelto haciendo
 La semana pasada nos dimos cuenta de las tareas que nos faltaban como la hoja de excel, que la ha realizado Raul incluyendo esta reunión que ha durado 2 horas. Actualmente ya no nos encontramos en sobre coste debido a que cada miembro ha aportado en esta reunión. Hemos añadido Issue s como el de que debemos crear el excel que ya ha sido creado.
 
 ### Puntos por hacer 
-En la próxima reunión hemos acordado aprender a crear ramas y gestionarlas en nuestros repositorios locales y remotos asi como hacer  
+En la próxima reunión hemos acordado aprender a crear ramas y gestionarlas en nuestros repositorios locales y remotos asi como hacer 
 fetch para conectarlos. También debemos reunir los requisitos y ordenarlos por orden de preferencia respecto a el proyecto. Por ultimo, nuestros expertos en Maven deberán preparase para explicarnos como se usa y como adaptarlo a nuestro proyecto, para próximas reuniones.
