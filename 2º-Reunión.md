@@ -1,11 +1,11 @@
-**Titulo:** Preparar el entorno git. 
-**Fecha:** 20/10/2024
-**Asistencia:** Todos 
-**Duración:** 2 Horas(de 11:00 a 13:00)
-**Plataforma:** Teams 
-**Detalles:**  Hemos estado clonando el repositorio en local. 
-En el entorno de eclipse. 
-Explicado por los expertos en Github Raul y Alvaro.  
+**Titulo:** Preparar el entorno git.  
+**Fecha:** 20/10/2024. 
+**Asistencia:** Todos   
+**Duración:** 2 Horas(de 11:00 a 13:00)  
+**Plataforma:** Teams  
+**Detalles:**  Hemos estado clonando el repositorio en local.  
+En el entorno de eclipse.  
+Explicado por los expertos en Github Raul y Alvaro.   
 ***
 ### Preparar el repositorio 
 Hemos clonado todos el repositorio en eclipse y hemos probado la conexión. 
