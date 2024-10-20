@@ -8,7 +8,8 @@
 
 **Plataforma:** Teams   
 
-**Detalles:**  Hemos estado clonando el repositorio en local.  
+**Detalles:**   
+Hemos estado clonando el repositorio en local.  
 En el entorno de eclipse.  
 Explicado por los expertos en Github Raul y Alvaro.   
 ***
