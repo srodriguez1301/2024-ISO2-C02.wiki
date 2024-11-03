@@ -1,6 +1,6 @@
 **Titulo:** Terminar CdU y empezar diagrama de clases de diseño del CdU1.
 
-**Fecha:** 02/11/2024.
+**Fecha:** 03/11/2024.
 
 **Asistencia:** Todos.
 
