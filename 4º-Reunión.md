@@ -36,3 +36,7 @@ Para la siguiente reunión continuaremos con la iteración 1.
 Tenemos que terminar el Excel de horas computadas.
 Tenemos que terminar el diagrama de clases de diseño del CdU1
 Tenemos que terminar el Excel del trabajo teórico.
+
+### Dudas
+
+Investigar si se deberia de crear diferentes ramas en el git y acceder al word mediante enlaces en vez de subir el propio fichero.
