@@ -1,4 +1,4 @@
-# 📘Bienvenidos a la Wiki del proyecto de Ingeniería de Software II del Grupo C02📘
+# 📘Bienvenidos a la Wiki del Proyecto de Ingeniería de Software II del Grupo C02📘
 
 
 <p align="center">
