@@ -36,4 +36,4 @@ Hemos organizado un registro detallado del trabajo realizado, reflejando nuestro
 * [Excel Trabajo Teórico](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/alvaro_mozos_alu_uclm_es/Documents/Planificaci%C3%B3n.xlsx?d=w4edd444400b54ac99bf409f3f22611dd&csf=1&web=1&e=KFvJNS)
 
 
-* [Excel Planificación Laboratorio](link)
+* [Excel Planificación Laboratorio](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/raul_mata_alu_uclm_es/Documents/Planificaci%C3%B3nLab%20v1.1.1.xlsx?d=w034aff75950b4fdeb3a3b4834feb48bd&csf=1&web=1&e=REqqgp)
