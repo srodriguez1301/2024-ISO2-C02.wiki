@@ -28,7 +28,7 @@ En nuestro proyecto local hemos configurado como proyecto maven, lo cual nos ha 
 
 ### Puntos por hacer
 
-- Crear clases de la iteración 0 correspondientes a el diagrama de clases.
+- Crear clases de la iteración 1 correspondientes a el diagrama de clases.
 - Crear los sub módulos para cada caso de uso en maven y crear dependencias entre ellos también.
 - Añadir un control de versiones en la wiki en nuestro excel de planificación.
 
