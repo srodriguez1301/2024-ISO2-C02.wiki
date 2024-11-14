@@ -78,7 +78,7 @@ El sistema debe ser accesible desde diferentes dispositivos, garantizando una ex
 El sistema debe permitir realizar evaluaciones de calidad de los datos, asegurando que los datos sean precisos, completos y confiables.
 
 ### 2. Mapear los RF  a CDU
-
+Por simplicidad haremos 1RF:1CdU.
 Cada usuario tiene especificada una serie de funciones:
 
 #### Propietarios de los Datos
@@ -132,7 +132,14 @@ Cada usuario tiene especificada una serie de funciones:
 
 ### 4. Mapear los CDU a iteraciones según los hitos de cada etapa
 
-**por hacer**
+Por simplicidad seguiremos la siguiente estructura:
+
+1CDU : 1Iteracion. 
+
+Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifico en el enunciado de las prácticas de laboratorio.
+
+**It1:**Elaborar mapa de activos de datos 
+
 
 ### 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
 ![Captura](https://github.com/user-attachments/assets/dc43f66f-3c6a-4ac1-a360-1d952a63a594)
