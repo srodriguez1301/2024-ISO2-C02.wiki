@@ -138,7 +138,7 @@ Por simplicidad seguiremos la siguiente estructura:
 
 Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifico en el enunciado de las prácticas de laboratorio.
 
-**It1:**Elaborar mapa de activos de datos 
+**It1:** Elaborar mapa de activos de datos 
 
 
 ### 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
