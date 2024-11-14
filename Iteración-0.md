@@ -79,51 +79,45 @@ El sistema debe permitir realizar evaluaciones de calidad de los datos, aseguran
 
 ### Mapear los RF  a CDU
 
-#### Glosario de Negocios
-El **Glosario de Negocios** permite gestionar los términos clave y el lenguaje del negocio para asegurar consistencia y claridad.
+Cada usuario tiene especificada una serie de funciones:
 
-| **Requisito Funcional** | **Nombre**                                         | **Caso de Uso**                           |
-|-------------------------|----------------------------------------------------|-------------------------------------------|
-| **RF1**: Elaborar un mapa de activos de datos de la organización | Mapa de Activos de Datos                         | CDU 1: Elaborar mapa de activos de datos  |
-| **RF2**: Documentar los procesos de negocio en los que se usan esos datos | Documentación de Procesos de Negocio              | CDU 2: Documentar procesos de negocio     |
-| **RF3**: Identificar y documentar los requisitos de datos | Identificación y Documentación de Requisitos de Datos | CDU 3: Identificar y documentar requisitos |
-| **RF4**: Identificar quién está implicado en los proyectos de los datos | Identificación de Implicados en Proyectos de Datos | CDU 4: Identificar responsables de proyectos |
-| **RF5**: Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc. | Clasificación de Datos                           | CDU 5: Clasificar datos                   |
+#### Propietarios de los Datos
 
-#### Catálogo de Datos
-El **Catálogo de Datos** documenta las fuentes y repositorios de datos, haciendo más accesible y estructurada la localización de la información.
+| **Requisito Funcional** | **Nombre**                                          | **Caso de Uso**                             |
+|-------------------------|-----------------------------------------------------|---------------------------------------------|
+| **RF1**: Configurar los proyectos para la creación de un mapa de activos de datos para uno o varios procesos de negocio | Configuración de Proyectos                       | CDU 1: Elaborar mapa de activos de datos    |
+| **RF2**: Seleccionar e incorporar a los implicados de los datos como colaboradores específicos de un proyecto | Selección de Implicados en Proyectos            | CDU 4: Identificar responsables de proyectos de datos |
+| **RF5**: Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc. | Clasificación y Categorización de Datos         | CDU 5: Clasificar datos                     |
+| **RF6**: Definir dominios de datos como categorías grandes donde englobar varios conjuntos (por ejemplo, RRHH, contabilidad, operaciones, etc.) | Definición de Dominios de Datos                 | CDU 6: Definir dominios de datos            |
+| **RF7**: Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato, con un canal de comunicación entre propietarios y consumidores | Gestión de Permisos y Comunicación             | CDU 7: Gestionar y compartir permisos de uso de datos |
+| **RF9**: Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos de datos de los que somos propietarios o a los que solicitamos acceso | Sistema de Alertas y Avisos                    | CDU 9: Sistema de alertas y avisos          |
+| **RF10**: Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de las conexiones a repositorios de datos con conectores (JDBC, ODBC, etc.) | Descubrimiento de Datos                         | CDU 10: Descubrir datos en repositorios     |
+| **RF12**: Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato | Descripción del Ciclo de Vida del Dato         | CDU 12: Describir ciclo de vida del dato (linaje) |
+| **RF16**: Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos | Evaluación de Calidad de Datos                  | CDU 16: Realizar evaluaciones de calidad de datos |
 
-| **Requisito Funcional** | **Nombre**                                         | **Caso de Uso**                           |
-|-------------------------|----------------------------------------------------|-------------------------------------------|
-| **RF6**: Definir dominios de datos como categorías grandes donde englobar varios conjuntos | Definir Dominios de Datos                         | CDU 6: Definir dominios de datos          |
-| **RF7**: Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato, con un canal de comunicación entre propietarios y consumidores | Gestión de Permisos de Datos                      | CDU 7: Gestionar permisos de uso de datos |
-| **RF8**: Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos | Creación de Metadatos                             | CDU 8: Crear metadatos de negocio y técnicos |
-| **RF9**: Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos de datos de los que somos propietarios o a los que solicitamos acceso | Sistema de Solicitudes y Alertas                  | CDU 9: Sistema de alertas y avisos        |
-| **RF10**: Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de las conexiones a repositorios de datos con conectores (JDBC, ODBC, etc.) | Descubrimiento de Datos en Repositorios           | CDU 10: Descubrir datos en repositorios   |
+#### Implicados en los Datos
 
-#### Diccionarios de Datos
-El **Diccionario de Datos** especifica los detalles técnicos y atributos específicos de los modelos de datos.
+| **Requisito Funcional** | **Nombre**                                          | **Caso de Uso**                             |
+|-------------------------|-----------------------------------------------------|---------------------------------------------|
+| **RF1**: Proponer datos al mapa de datos | Propuesta de Datos al Mapa                       | CDU 1: Elaborar mapa de activos de datos    |
+| **RF2**: Proponer metadatos para los datos identificados | Propuesta de Metadatos                           | CDU 8: Crear metadatos de negocio, técnicos y operativos |
+| **RF9**: Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos de datos de los que somos propietarios o a los que solicitamos acceso | Solicitud de Datos y Alertas                    | CDU 9: Sistema de alertas y avisos          |
+| **RF16**: Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos | Evaluación de Calidad de Datos                  | CDU 16: Realizar evaluaciones de calidad de datos |
 
-| **Requisito Funcional** | **Nombre**                                         | **Caso de Uso**                           |
-|-------------------------|----------------------------------------------------|-------------------------------------------|
-| **RF11**: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico | Descripción de Datos                             | CDU 11: Describir datos a nivel conceptual, lógico y físico |
-| **RF12**: Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato | Descripción del Ciclo de Vida del Dato            | CDU 12: Describir ciclo de vida del dato  |
+#### Gestores de Seguridad
 
-#### Servidor
-Este nivel está enfocado en la infraestructura que soporta la gestión de datos y servicios relacionados con el sistema.
+| **Requisito Funcional** | **Nombre**                                          | **Caso de Uso**                             |
+|-------------------------|-----------------------------------------------------|---------------------------------------------|
+| **RF7**: Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato, con un canal de comunicación entre propietarios y consumidores | Gestión de Permisos y Comunicación             | CDU 7: Gestionar y compartir permisos de uso de datos |
 
-| **Requisito Funcional** | **Nombre**                                         | **Caso de Uso**                           |
-|-------------------------|----------------------------------------------------|-------------------------------------------|
-| **RF13**: Cliente                                               | Acceso Cliente                                 | CDU 13: Cliente                           |
-| **RF14**: Servidor                                              | Gestión de Servidor                             | CDU 14: Servidor                          |
-| **RF15**: Multidispositivo                                       | Acceso Multidispositivo                          | CDU 15: Multidispositivo                  |
-| **RF16**: Realizar evaluaciones de calidad de datos              | Evaluación de Calidad de Datos                   | CDU 16: Realizar evaluaciones de calidad de datos |
+#### Gestores de Calidad de Datos
 
----
+| **Requisito Funcional** | **Nombre**                                          | **Caso de Uso**                             |
+|-------------------------|-----------------------------------------------------|---------------------------------------------|
+| **RF16**: Realizar evaluaciones de calidad de datos sobre los mapas de activos de datos | Evaluación de Calidad de Datos                  | CDU 16: Realizar evaluaciones de calidad de datos |
 
-##### Resumen por Nivel de Abstracción:
+#### Usuarios de los Metadatos
 
-1. **Glosario de Negocios**: RF1, RF2, RF3, RF4, RF5
-2. **Catálogo de Datos**: RF6, RF7, RF8, RF9, RF10
-3. **Diccionarios de Datos**: RF11, RF12
-4. **Servidor**: RF13, RF14, RF15, RF16
+| **Requisito Funcional** | **Nombre**                                          | **Caso de Uso**                             |
+|-------------------------|-----------------------------------------------------|---------------------------------------------|
+| **RF8**: Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos | Creación de Metadatos                           | CDU 8: Crear metadatos de negocio, técnicos y operativos |
