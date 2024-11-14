@@ -27,7 +27,7 @@ Los pasos a abordar son los siguientes:
 - 7. **Estimar esfuerzo, coste, duración y fecha final del proyecto**
 - 8. **Ejecutar o simular el proyecto de acuerdo al Proceso Software de la empresa**
 
-### Identificar los RF
+### 1. Identificar los RF
 
 **RF1.** Elaborar un mapa de activos de datos de la organización
 El sistema debe permitir la elaboración de un mapa de los activos de datos de la organización, identificando y clasificando los diferentes tipos de datos y su ubicación.
@@ -77,7 +77,7 @@ El sistema debe ser accesible desde diferentes dispositivos, garantizando una ex
 **RF16.** Realizar evaluaciones de calidad de datos
 El sistema debe permitir realizar evaluaciones de calidad de los datos, asegurando que los datos sean precisos, completos y confiables.
 
-### Mapear los RF  a CDU
+### 2. Mapear los RF  a CDU
 
 Cada usuario tiene especificada una serie de funciones:
 
@@ -126,7 +126,26 @@ Cada usuario tiene especificada una serie de funciones:
 
 **por hacer**
 
-### Priorizar los CdU 
+### 3. Priorizar los CdU 
 ![Captura](https://github.com/user-attachments/assets/ba307cbc-ad4c-4269-badf-4478c287f114)
 
+### 4. Mapear los CDU a iteraciones según los hitos de cada etapa
 
+**por hacer**
+
+### 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
+![Captura3](https://github.com/user-attachments/assets/3e237858-e055-4084-b65c-2df0079a1245)
+
+### 6. Planificar las secuenciad de las iteraciones, según las restricciones e hipotesis de partida.
+**por hacer**
+
+### 7. Estimación del esfuerzo, duración y coste del proyecto
+![Captura2](https://github.com/user-attachments/assets/5e22f35e-605e-4660-b666-7e0125d1f4ff)
+
+### 8. Simular el Proceso Software de la empresa
+
+Simularemos el proyecto con las siguientes condiciones:
+
+- La jornada laboral son 8 horas diarias.
+- El proyecto se entregara el 21-12-2024 siendo esta nuestra fecha de lanzamiento.
+- Se realizaran 6 iteraciones (1 por cada integrante del proyecto).
