@@ -121,3 +121,12 @@ Cada usuario tiene especificada una serie de funciones:
 | **Requisito Funcional** | **Nombre**                                          | **Caso de Uso**                             |
 |-------------------------|-----------------------------------------------------|---------------------------------------------|
 | **RF8**: Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos | Creación de Metadatos                           | CDU 8: Crear metadatos de negocio, técnicos y operativos |
+
+#### Diagramas de CdU
+
+**por hacer**
+
+### Priorizar los CdU 
+![Captura](https://github.com/user-attachments/assets/ba307cbc-ad4c-4269-badf-4478c287f114)
+
+
