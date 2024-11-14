@@ -29,50 +29,52 @@ Los pasos a abordar son los siguientes:
 
 ### Identificar los RF
 
-RF1. Elaborar un mapa de activos de datos de la organización
+**RF1.** Elaborar un mapa de activos de datos de la organización
 El sistema debe permitir la elaboración de un mapa de los activos de datos de la organización, identificando y clasificando los diferentes tipos de datos y su ubicación.
 
-RF2. Documentar los procesos de negocio en los que se usan esos datos
+**RF2.** Documentar los procesos de negocio en los que se usan esos datos
 El sistema debe permitir documentar los procesos de negocio que utilizan los diferentes activos de datos, proporcionando información detallada sobre cómo se manejan estos datos en la organización.
 
-RF3. Identificar y documentar los requisitos de datos
+**RF3.** Identificar y documentar los requisitos de datos
 El sistema debe permitir identificar y documentar los requisitos de datos necesarios para los diferentes procesos de negocio, asegurando que los datos sean adecuados y disponibles.
 
-RF4. Identificar quién está implicado en los proyectos de los datos
+**RF4.** Identificar quién está implicado en los proyectos de los datos
 El sistema debe permitir identificar y documentar las personas o equipos implicados en los proyectos relacionados con los datos, incluyendo responsables y partes interesadas.
 
-RF5. Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc.
+**RF5.** Clasificar los datos en categorías tales como confidenciales, no confidenciales, etc.
 El sistema debe permitir clasificar los datos según su nivel de confidencialidad, por ejemplo, en categorías como confidenciales, no confidenciales, y otras.
 
-RF6. Definir dominios de datos como categorías grandes donde englobar varios conjuntos (por ejemplo, RRHH, contabilidad, operaciones, etc.)
+**RF6.** Definir dominios de datos como categorías grandes donde englobar varios conjuntos (por ejemplo, RRHH, contabilidad, operaciones, etc.)
 El sistema debe permitir definir dominios de datos, que agrupan grandes categorías de datos relacionados, como Recursos Humanos (RRHH), contabilidad, operaciones, etc.
 
-RF7. Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato, con un canal de comunicación entre propietarios y consumidores
+**RF7.** Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato, con un canal de comunicación entre propietarios y consumidores
 El sistema debe permitir compartir datos y gestionar los permisos de acceso y uso de los datos, proporcionando un canal de comunicación entre los propietarios de los datos y los consumidores.
 
-RF8. Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos
+**RF8.** Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos
 El sistema debe permitir la creación de nuevos metadatos de negocio, técnicos y operativos para completar los glosarios, catálogos y diccionarios de datos, mejorando la gestión y comprensión de los mismos.
 
-RF9. Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos de datos de los que somos propietarios o a los que solicitamos acceso
+**RF9.** Disponer de un sistema de solicitud, alertas y avisos sobre los conjuntos de datos de los que somos propietarios o a los que solicitamos acceso
 El sistema debe disponer de un sistema de solicitud, alertas y avisos que avise a los usuarios sobre los conjuntos de datos de los que son propietarios o a los que han solicitado acceso.
 
-RF10. Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de las conexiones a repositorios de datos con conectores (JDBC, ODBC, etc.)
+**RF10.** Descubrir datos contenidos en las bases de datos de la organización mediante la gestión de las conexiones a repositorios de datos con conectores (JDBC, ODBC, etc.)
 El sistema debe permitir descubrir datos dentro de las bases de datos de la organización utilizando conexiones a repositorios de datos a través de conectores como JDBC, ODBC, etc.
 
-RF11. Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico
+**RF11.** Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico
 El sistema debe permitir describir los datos utilizando metadatos a nivel conceptual, lógico y físico, proporcionando una visión integral de los mismos.
 
-RF12. Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato
+**RF12.** Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato
 El sistema debe permitir describir el ciclo de vida del dato, utilizando el linaje del dato para rastrear su origen y transformaciones a través de los sistemas de información de la organización.
 
-RF13. Cliente
+**RF13.** Cliente
 El sistema debe ser accesible para los usuarios finales a través de una interfaz de cliente.
 
-RF14. Servidor
+**RF14.** Servidor
 El sistema debe contar con una infraestructura de servidor que gestione los datos y las peticiones de los usuarios.
 
-RF15. Multidispositivo
+**RF15.** Multidispositivo
 El sistema debe ser accesible desde diferentes dispositivos, garantizando una experiencia de usuario consistente.
 
-RF16. Realizar evaluaciones de calidad de datos
+**RF16.** Realizar evaluaciones de calidad de datos
 El sistema debe permitir realizar evaluaciones de calidad de los datos, asegurando que los datos sean precisos, completos y confiables.
+
+### Mapear los RF  a CDU
