@@ -129,12 +129,17 @@ Cada usuario tiene especificada una serie de funciones:
 ### 3. Priorizar los CdU 
 ![Captura](https://github.com/user-attachments/assets/ba307cbc-ad4c-4269-badf-4478c287f114)
 
+
 ### 4. Mapear los CDU a iteraciones según los hitos de cada etapa
 
 **por hacer**
 
 ### 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
-![Captura3](https://github.com/user-attachments/assets/3e237858-e055-4084-b65c-2df0079a1245)
+![Captura](https://github.com/user-attachments/assets/dc43f66f-3c6a-4ac1-a360-1d952a63a594)
+![Captura](https://github.com/user-attachments/assets/ee7a6a5e-a521-4755-846e-a32bfef70391)
+![Captura](https://github.com/user-attachments/assets/010068ed-c24f-4b1e-855b-82d44b012c73)
+
+
 
 ### 6. Planificar las secuenciad de las iteraciones, según las restricciones e hipotesis de partida.
 **por hacer**
