@@ -128,6 +128,7 @@ Cada usuario tiene especificada una serie de funciones:
 
 ### 3. Priorizar los CdU 
 ![Captura](https://github.com/user-attachments/assets/ba307cbc-ad4c-4269-badf-4478c287f114)
+
 A continuación, explicaremos brevemente la asignación de prioridades para cada caso de uso, según su relevancia para el funcionamiento del sistema.  
 
  
