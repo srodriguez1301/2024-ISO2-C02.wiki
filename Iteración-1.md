@@ -1,9 +1,9 @@
-#Requisitos
+# Requisitos
 
-#Análisis
+# Análisis
 
-#Diseño
+# Diseño
 
-#Implementación
+# Implementación
 
-#Pruebas
+# Pruebas
