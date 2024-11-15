@@ -163,6 +163,7 @@ Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifi
 ### 6. Planificar las secuencias de las iteraciones, según las restricciones e hipotesis de partida.
 
 Contamos con un equipo compuesto de 6 miembros, tenemos:
+
 1 Coordinador
 1 Secretario
 2 Expertos en Maven
