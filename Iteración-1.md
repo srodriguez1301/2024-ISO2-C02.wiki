@@ -13,6 +13,7 @@ Se han implementado las 3 capas de Presentacion, Dominio y Persistencia.
 ## Presentación
 
 **1. ControladorActivoDeDatos** 
+
 Responsabilidad: Este controlador actúa como intermediario entre la capa de presentación y la capa de dominio para gestionar los activos de datos.
 
 Métodos:
@@ -20,6 +21,7 @@ crearActivoDeDatos(nombre: String, descripcion: String): Permite crear un nuevo 
 listarActivosDeDatos() : List<ActivoDeDatos>: Devuelve una lista de todos los activos de datos existentes.
 
 **2. VistaActivoDeDatos**
+
 Responsabilidad: Representa la interfaz de usuario o la vista que interactúa con el controlador. Se encarga de mostrar los activos de datos y recibir información del usuario.
 
 Métodos:
@@ -45,6 +47,7 @@ eliminarAtributo(atributo: Atributo) : void: Permite eliminar un atributo espec�
 actualizarDescripcion(descripcion: String) : void: Permite actualizar la descripción del activo.
 
 **4. Atributo**
+
 Responsabilidad: Representa un atributo individual de un activo de datos, proporcionando detalles específicos sobre el mismo.
 
 Atributos:
@@ -68,7 +71,17 @@ Nota: También se incluye una indicación de los niveles de clasificación posib
 
 ## Persistencia
 
+**6. RepositorioActivoDeDatos**
+
+Responsabilidad: Actúa como repositorio de almacenamiento para los activos de datos, permitiendo guardarlos, buscarlos y recuperarlos.
+
+Métodos:
+guardar(activo: ActivoDeDatos) : void: Guarda un activo de datos en el repositorio.
+buscar(id: String) : ActivoDeDatos: Busca un activo de datos específico por su ID.
+obtenerTodos() : List<ActivoDeDatos>: Recupera todos los activos de datos almacenados en el repositorio.
+
 **7. ConexionBaseDeDatos**
+
 Responsabilidad: Se encarga de gestionar la conexión a la base de datos para permitir la persistencia de datos.
 
 Métodos:
