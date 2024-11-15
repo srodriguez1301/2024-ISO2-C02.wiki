@@ -164,10 +164,10 @@ Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifi
 
 Contamos con un equipo compuesto de 6 miembros, tenemos:
 
-1 Coordinador
-1 Secretario
-2 Expertos en Maven
-2 Expertos en Git
+- 1 Coordinador
+- 1 Secretario
+- 2 Expertos en Maven
+- 2 Expertos en Git
 
 Todos los componentes trabajaran en torno a su jornada laboral de lunes a viernes las horas que tengan programadas en la hoja de planificación. La planificación se ha realizado de tal forma que cuadren todas las iteraciones antes del dia de entrega del proyecto y los fines de semana solo se harán reuniones de control para ver como se ha ido trabajando esta semana.
 
