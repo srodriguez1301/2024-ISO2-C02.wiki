@@ -173,3 +173,5 @@ Simularemos el proyecto con las siguientes condiciones:
 - La jornada laboral son 8 horas diarias.
 - El proyecto se entregara el 21-12-2024 siendo esta nuestra fecha de lanzamiento.
 - Se realizaran 6 iteraciones (1 por cada integrante del proyecto).
+
+Para ver la planificación de nuestro proyecto veáse la hoja "calendario" de el fichero Excel de nuestra planificación del laboratorio.
