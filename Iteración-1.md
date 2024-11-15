@@ -31,6 +31,7 @@ recibirDatosDelUsuario() : ActivoDeDatos: Recibe los datos introducidos por el u
 ## Dominio
 
 **3. ActivoDeDatos**
+
 Responsabilidad: Esta clase representa el modelo de un activo de datos y contiene la información relevante sobre dicho activo.
 
 Atributos:
@@ -59,6 +60,7 @@ obtenerValor() : String: Permite obtener el valor del atributo.
 actualizarValor(valor: String) : void: Permite actualizar el valor del atributo.
 
 **5. Clasificacion**
+
 Responsabilidad: Esta clase se encarga de la clasificación de los activos de datos, indicando el nivel de confidencialidad o tipo de clasificación.
 
 Atributos:
