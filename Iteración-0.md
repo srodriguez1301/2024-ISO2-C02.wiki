@@ -160,8 +160,17 @@ Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifi
 
 
 
-### 6. Planificar las secuenciad de las iteraciones, según las restricciones e hipotesis de partida.
-**por hacer**
+### 6. Planificar las secuencias de las iteraciones, según las restricciones e hipotesis de partida.
+
+Contamos con un equipo compuesto de 6 miembros, tenemos:
+1 Coordinador
+1 Secretario
+2 Expertos en Maven
+2 Expertos en Git
+
+Todos los componentes trabajaran en torno a su jornada laboral de lunes a viernes las horas que tengan programadas en la hoja de planificación. La planificación se ha realizado de tal forma que cuadren todas las iteraciones antes del dia de entrega del proyecto y los fines de semana solo se harán reuniones de control para ver como se ha ido trabajando esta semana.
+
+
 
 ### 7. Estimación del esfuerzo, duración y coste del proyecto
 ![Captura2](https://github.com/user-attachments/assets/5e22f35e-605e-4660-b666-7e0125d1f4ff)
