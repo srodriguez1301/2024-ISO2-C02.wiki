@@ -1,9 +1,15 @@
+
+![image](https://github.com/user-attachments/assets/97f8bd61-5117-408e-b767-dbb04fc52a3f)
+
 En esta iteración debemos de elaborar el **mapa de activos de datos**.
 
 
 # Requisitos
 
 # Análisis
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+
 
 # Diseño
 Este diseño fue realizado el 3 de Noviembre.
