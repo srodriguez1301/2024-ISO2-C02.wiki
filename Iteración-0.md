@@ -123,8 +123,21 @@ Cada usuario tiene especificada una serie de funciones:
 | **RF8**: Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos | Creación de Metadatos                           | CDU 8: Crear metadatos de negocio, técnicos y operativos |
 
 #### Diagramas de CdU
+**Propietario de los Datos**
+![Captura de pantalla 2024-11-17 124847](https://github.com/user-attachments/assets/0fe0a8ed-c8be-4666-a89d-3bcce92563ec)
 
-**por hacer**
+**Implicado en los datos**
+![Captura de pantalla 2024-11-17 125257](https://github.com/user-attachments/assets/572ba163-bd86-471b-b555-299aca3b1a65)
+
+**Gestor de Seguridad**
+![Captura de pantalla 2024-11-17 125445](https://github.com/user-attachments/assets/3d7fcbc5-7fe6-4a81-8b42-5caca3e55059)
+
+**Gestor de Calidad de los Datos**
+![Captura de pantalla 2024-11-17 132726](https://github.com/user-attachments/assets/552d13b6-80e5-49b1-a693-99cb7b2f7d88)
+
+**Usuario de los metadatos**
+![Captura de pantalla 2024-11-17 132915](https://github.com/user-attachments/assets/6501dcfd-b037-471a-985c-994bff36422b)
+
 
 ### 3. Priorizar los CdU 
 ![Captura](https://github.com/user-attachments/assets/ba307cbc-ad4c-4269-badf-4478c287f114)
