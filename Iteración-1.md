@@ -5,10 +5,67 @@ En esta iteración debemos de elaborar el **mapa de activos de datos**.
 
 
 # Requisitos
+## Cliente
+**Requisitos funcionales de cliente:**
+ - RF1: El cliente podrá visualizar un formulario para ingresar información de los activos de datos.
+ - RF2: El cliente podrá enviar el formulario al servidor para su procesamiento.
+ - RF3: El cliente podrá visualizar un resumen del mapa de activos generado.
+ - RF4: Permitir al usuario editar o eliminar activos previamente ingresados.
+
+
+**Flujo principal:**
+1. El usuario accede al módulo "Mapa de activos de datos" desde la interfaz del cliente.
+2. El cliente presenta un formulario con los campos necesarios: nombre del activo, tipo, descripción, ubicación, relaciones con otros activos, etc.
+1. El usuario ingresa la información de los activos y selecciona "Enviar".
+1. El cliente valida localmente los datos (campos requeridos y formatos).
+1. Los datos se envían al servidor.
+1. El cliente espera la respuesta del servidor.
+
+**Flujos alternativos:**
+1. Si el usuario omite campos obligatorios, el cliente muestra un mensaje de error y no permite enviar el formulario
+1. Si el servidor devuelve un error de procesamiento (e.g., datos duplicados), el cliente informa al usuario y permite corregir los datos ingresados.
+
+
+
+
+## Servidor
+**Requisitos funcionales de servidor:**
+ - RF1: Recibir y procesar los datos enviados desde el cliente.
+ - RF2: Validar los datos recibidos (integridad, formato, duplicados).
+ - RF3: Almacenar los activos en una base de datos centralizada.
+ - RF4: Generar un mapa visual con las relaciones de los activos ingresados.
+ - RF5: Enviar el resumen del mapa generado al cliente.
+
+**Flujo principal:**
+1. El servidor recibe la solicitud del cliente con los datos de los activos de datos.
+2. Valida los datos recibidos.
+1. Almacena los activos en la base de datos.
+1. Genera el mapa de activos en formato visual, considerando las relaciones y dependencias entre los activos.
+1. Devuelve al cliente un resumen del mapa, incluyendo el identificador único del mapa y su representación gráfica.
+
+**Flujos alternativos:**
+1. Si los datos están incompletos o tienen errores de formato, el servidor devuelve un mensaje de error con detalles.
+1. Si el tamaño de los datos excede los límites permitidos, el servidor rechaza la solicitud e informa al cliente.
+
+
+
 
 # Análisis
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
+**Cliente**:
+ - Usuario: Representa la persona que interactúa con el sistema. Envía una solicitud inicial a la Interfaz de Usuario (UI).
+ - Interfaz de Usuario (UI): Es el módulo donde el usuario interactúa, por ejemplo, a través de formularios. Envía los datos al Validador Local.
+ - Validador Local: Valida los datos ingresados por el usuario. Si los datos son válidos, los pasa al Manejador de Solicitudes.
+ - Manejador de Solicitudes: Toma los datos validados y los empaqueta en una solicitud API para ser enviada al servidor.
+ 
+![Captura de pantalla 2024-11-18 234914](https://github.com/user-attachments/assets/695603ba-b3d2-461c-8d6f-12507a439de4)
+
+**Servidor**:
+ - Manejador de Solicitudes: Representa el componente cliente que envía la solicitud al servidor. Inicia la comunicación con el Controlador de API del servidor.
+ - Controlador de API: Recibe las solicitudes entrantes desde el cliente. Desempaqueta los datos y los pasa al Servicio Principal.
+ - Servicio Principal: Maneja la lógica de negocio principal. Interactúa con el Repositorio de Datos.
+ - Repositorio de Datos: Encargado de realizar operaciones con la base de datos, como almacenar, recuperar o actualizar datos.
 
 
 # Diseño
