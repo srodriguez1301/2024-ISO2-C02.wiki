@@ -145,15 +145,15 @@ Cada usuario tiene especificada una serie de funciones:
 A continuación, explicaremos brevemente la asignación de prioridades para cada caso de uso, según su relevancia para el funcionamiento del sistema.  
 
  
-Prioridad 1: Son casos de uso esenciales e imprescindibles para el funcionamiento básico y seguro del sistema. 
+_Prioridad 1_: Son casos de uso esenciales e imprescindibles para el funcionamiento básico y seguro del sistema. 
 
-Prioridad 2: Casos de uso más importantes que harán una mejor organización de los datos. 
+_Prioridad 2_: Casos de uso más importantes que harán una mejor organización de los datos. 
 
-Prioridad 3: Son casos de uso relevante para mejorar la documentación y estructura. Son útiles, pero no esenciales. 
+_Prioridad 3_: Son casos de uso relevante para mejorar la documentación y estructura. Son útiles, pero no esenciales. 
 
-Prioridad 4: Casos de uso secundarios que implementarán detalles para una mejor experiencia del usuario, el impacto en el funcionamiento es mínimo. 
+_Prioridad 4_: Casos de uso secundarios que implementarán detalles para una mejor experiencia del usuario, el impacto en el funcionamiento es mínimo. 
 
-Prioridad 5: Son casos de uso opcionales que mejoran la experiencia de usuario con el sistema, como alertas o avisos. 
+_Prioridad 5_: Son casos de uso opcionales que mejoran la experiencia de usuario con el sistema, como alertas o avisos. 
 
 ### 4. Mapear los CDU a iteraciones según los hitos de cada etapa
 
