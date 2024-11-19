@@ -66,6 +66,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
  - Controlador de API: Recibe las solicitudes entrantes desde el cliente. Desempaqueta los datos y los pasa al Servicio Principal.
  - Servicio Principal: Maneja la lógica de negocio principal. Interactúa con el Repositorio de Datos.
  - Repositorio de Datos: Encargado de realizar operaciones con la base de datos, como almacenar, recuperar o actualizar datos.
+
+
 ![Captura de pantalla 2024-11-19 091732](https://github.com/user-attachments/assets/b7e4bed1-5810-475f-83b2-49dc27ce0b0d)
 
 
