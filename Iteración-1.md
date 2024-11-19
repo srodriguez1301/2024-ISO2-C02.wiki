@@ -85,7 +85,7 @@ Este diseño fue realizado el 3 de Noviembre.
 
 * **mapaActivo:** Clase de la capa de dominio encargada de representar el mapa generado con los activos y sus relaciones. Incluye atributos y métodos para gestionarlas.
 
-![image](https://github.com/user-attachments/assets/0fb59714-fdfa-49f0-a61d-18ced12f6668)
+![image](https://github.com/user-attachments/assets/5dff1ddf-9fb6-4aec-920c-a3dc7aabf463)
 
 
 
