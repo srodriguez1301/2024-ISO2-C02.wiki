@@ -1,8 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/97f8bd61-5117-408e-b767-dbb04fc52a3f)
-
-
 # 📋 Requisitos de la Iteración #1
+![image](https://github.com/user-attachments/assets/171f05d9-6323-40a8-9cbc-c18723f71c5c)
 ## 🧑‍💻 Cliente
 **Requisitos funcionales de cliente:**
  - RF1: El cliente podrá visualizar un formulario para ingresar información de los activos de datos.
@@ -72,7 +70,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 # 📜 Diseño
 
 El 3 de noviembre se realizó la planificación sobre este apartado. Debido a problemas con el entorno de Visual Paradigm, este apartado se terminó de realizar el 19 de noviembre.
-Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
+<br><br>Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
 
 ## Organizador Docente - Elaboración de Mapas de Activos de Datos
 * **InterfazEventoUsuario:** Es una clase de la capa de presentación encargada de recopilar los datos necesarios para generar un objeto de tipo _crearActivoDeDatos_ y llevar a cabo su creación.
