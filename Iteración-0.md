@@ -1,6 +1,8 @@
-# Introducción al Proyecto Metadata Management & Explorer (MDX)
+# Proyecto Metadata Management & Explorer (MDX)
+## 🌐 Introducción
+La spin-off de la Universidad de Castilla-La Mancha (UCLM), especializada en proyectos de análisis y gestión de datos, está actualmente involucrada en una serie de iniciativas de consultoría orientadas a ayudar a las organizaciones a enfrentar y superar los desafíos relacionados con el uso efectivo de los datos. 
 
-La spin-off de la Universidad de Castilla-La Mancha (UCLM), especializada en proyectos de análisis y gestión de datos, está actualmente involucrada en una serie de iniciativas de consultoría orientadas a ayudar a las organizaciones a enfrentar y superar los desafíos relacionados con el uso efectivo de los datos. En estos proyectos, uno de los primeros objetivos consiste en crear un mapa exhaustivo de los datos y en identificar y estructurar todos los metadatos asociados en tres niveles de abstracción:
+En estos proyectos, uno de los primeros objetivos consiste en crear un mapa exhaustivo de los datos y en identificar y estructurar todos los metadatos asociados en tres niveles de abstracción:
 
 1. **Glosario de Negocios**: permite gestionar los términos clave y el lenguaje del negocio para asegurar consistencia y claridad.
 2. **Catálogo de Datos**: documenta las fuentes y repositorios de datos, haciendo más accesible y estructurada la localización de la información.
@@ -10,11 +12,19 @@ Uno de sus clientes ha solicitado a la spin-off el despliegue de una herramienta
 
 Para llevar a cabo esta iniciativa, la spin-off ha contactado a los profesores de Ingeniería del Software 2 (ISO2) de la UCLM, quienes, conocedores de las competencias y habilidades de sus estudiantes, han decidido involucrar a sus alumnos en el desarrollo de prototipos de esta herramienta. Este proyecto brinda una oportunidad para que los estudiantes contribuyan a un desarrollo real y puedan aplicar conocimientos prácticos en el ámbito de la ingeniería del software, colaborando en un entorno de desarrollo profesional.
 
+![image](https://github.com/user-attachments/assets/28066674-8706-474a-9714-8ff400ea0ed5)
+
+
+
 ## Plan de Desarrollo Unificado (PDU) para MDX
+
 
 Para gestionar este proyecto, seguiremos un **Plan de Desarrollo Unificado (PDU)**, que garantizará una estructura sólida y organizada a lo largo de las fases de creación y desarrollo del prototipo de MDX. El PDU facilitará la definición de objetivos claros, la identificación de los requisitos funcionales y no funcionales, la priorización de casos de uso, y la planificación iterativa para asegurar una evolución controlada del proyecto. Con el PDU, los estudiantes podrán implementar y validar cada módulo de la herramienta, mientras adaptan el proyecto a las necesidades específicas del cliente, ofreciendo una solución de bajo costo y alta eficiencia para la gestión de metadatos.
 
 Con este enfoque, el proyecto MDX avanzará de forma estructurada, optimizando recursos y asegurando que cada etapa de desarrollo esté alineada con los objetivos del cliente y las capacidades técnicas de los participantes.
+
+
+![image](https://github.com/user-attachments/assets/b2a2b0bb-5fbf-490f-b796-47fde06d4b35)
 
 Los pasos a abordar son los siguientes:
 
@@ -77,7 +87,7 @@ El sistema debe ser accesible desde diferentes dispositivos, garantizando una ex
 * **RF16.** Realizar evaluaciones de calidad de datos
 El sistema debe permitir realizar evaluaciones de calidad de los datos, asegurando que los datos sean precisos, completos y confiables.
 
-### 2. Mapear los RF  a CDU
+##  2. Mapear los RF  a CDU
 Por simplicidad haremos 1RF:1CdU.
 Cada usuario tiene especificada una serie de funciones:
 
@@ -122,24 +132,29 @@ Cada usuario tiene especificada una serie de funciones:
 |-------------------------|-----------------------------------------------------|---------------------------------------------|
 | **RF8**: Crear nuevos metadatos de negocio, técnicos y operativos para rellenar esos glosarios, catálogos y diccionarios de datos | Creación de Metadatos                           | CDU 8: Crear metadatos de negocio, técnicos y operativos |
 
-#### Diagramas de CdU
-**Propietario de los Datos**
+## Diagramas de CdU
+> ### **Propietario de los Datos**
+
 ![Captura de pantalla 2024-11-17 124847](https://github.com/user-attachments/assets/0fe0a8ed-c8be-4666-a89d-3bcce92563ec)
 
-**Implicado en los datos**
+> ### **Implicado en los datos**
+
 ![Captura de pantalla 2024-11-17 125257](https://github.com/user-attachments/assets/572ba163-bd86-471b-b555-299aca3b1a65)
 
-**Gestor de Seguridad**
+> ### **Gestor de Seguridad**
+
 ![Captura de pantalla 2024-11-17 125445](https://github.com/user-attachments/assets/3d7fcbc5-7fe6-4a81-8b42-5caca3e55059)
 
-**Gestor de Calidad de los Datos**
+> ### **Gestor de Calidad de los Datos**
+
 ![Captura de pantalla 2024-11-17 132726](https://github.com/user-attachments/assets/552d13b6-80e5-49b1-a693-99cb7b2f7d88)
 
-**Usuario de los metadatos**
+> ### **Usuario de los metadatos**
+
 ![Captura de pantalla 2024-11-17 132915](https://github.com/user-attachments/assets/6501dcfd-b037-471a-985c-994bff36422b)
 
 
-### 3. Priorizar los CdU 
+## 3. Priorizar los CdU 
 ![Captura](https://github.com/user-attachments/assets/ba307cbc-ad4c-4269-badf-4478c287f114)
 
 A continuación, explicaremos brevemente la asignación de prioridades para cada caso de uso, según su relevancia para el funcionamiento del sistema.  
@@ -155,7 +170,7 @@ _Prioridad 4_: Casos de uso secundarios que implementarán detalles para una mej
 
 _Prioridad 5_: Son casos de uso opcionales que mejoran la experiencia de usuario con el sistema, como alertas o avisos. 
 
-### 4. Mapear los CDU a iteraciones según los hitos de cada etapa
+## 4. Mapear los CDU a iteraciones según los hitos de cada etapa
 
 Por simplicidad seguiremos la siguiente estructura:
 
@@ -166,14 +181,14 @@ Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifi
 **It1:** Elaborar mapa de activos de datos 
 
 
-### 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
+## 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
 ![c1](https://github.com/user-attachments/assets/a455f85f-fc81-404f-88ec-12625de5598e)
 ![c2](https://github.com/user-attachments/assets/6fc054df-6a4c-4f0d-8054-086527bf2859)
 
 
 
 
-### 6. Planificar las secuencias de las iteraciones, según las restricciones e hipotesis de partida.
+## 6. Planificar las secuencias de las iteraciones, según las restricciones e hipotesis de partida.
 
 Contamos con un equipo compuesto de 6 miembros, tenemos:
 
@@ -186,10 +201,10 @@ Todos los componentes trabajaran en torno a su jornada laboral de lunes a vierne
 
 
 
-### 7. Estimación del esfuerzo, duración y coste del proyecto
+## 7. Estimación del esfuerzo, duración y coste del proyecto
 ![Captura2](https://github.com/user-attachments/assets/5e22f35e-605e-4660-b666-7e0125d1f4ff)
 
-### 8. Simular el Proceso Software de la empresa
+## 8. Simular el Proceso Software de la empresa
 
 Simularemos el proyecto con las siguientes condiciones:
 
