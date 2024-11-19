@@ -163,5 +163,9 @@ Métodos:
 
 
 # Implementación
+A partir de los diagramas realizados en la iteración anterior mediante la herramienta VisualParadigm se generarán las clases automaticamente con una estructura de codigo. En la siguiente parte de testing se harán pruebas a este código siguiendo la metodologia ya explicada en clase.
 
-# Pruebas
+Nuestro código esta disponible en:
+- [main_servidor/mapear_informacion](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/mapear_informacion)
+- [main-servidor](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main-servidor)
+
