@@ -74,6 +74,22 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 # Diseño
 Este diseño fue realizado el 3 de Noviembre.
 
+## Organizador Docente - Elaboración de Mapas de Activos de Datos
+* **InterfazEventoUsuario:** Es una clase de la capa de presentación encargada de recopilar los datos necesarios para generar un objeto de tipo _crearActivoDeDatos_ y llevar a cabo su creación.
+
+* **InterfazEventoServidor:** Clase de la capa de presentación encargada de recibir el objeto _crearActivoDeDatos_ previamente generado y realizar las operaciones necesarias, como su validación y almacenamiento, además de generar el mapa visual.
+
+* **crearActivoDeDatos:** Clase de la capa de dominio que encapsula los datos necesarios para representar un activo. Incluye constructores, métodos getter y setter para gestionar los datos.
+
+* **estadoActivo:** Clase de la capa dominio de tipo enumeración utilizada para representar los diferentes estados en los que puede estar un activo. (CREADO, VALIDADO, GENERADO)
+
+* **mapaActivo:** Clase de la capa de dominio encargada de representar el mapa generado con los activos y sus relaciones. Incluye atributos y métodos para gestionarlas.
+
+![image](https://github.com/user-attachments/assets/0fb59714-fdfa-49f0-a61d-18ced12f6668)
+
+
+
+
 Se han implementado las 3 capas de Presentacion, Dominio y Persistencia.
 
 ## Presentación
