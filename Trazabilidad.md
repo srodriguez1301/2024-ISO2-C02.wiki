@@ -10,7 +10,6 @@
 
 # Versiones Planificación y Trabajo Teórico
 
-# Archivos y Versiones
 
 | Archivo                        | Versión   | Contenido                          |
 |--------------------------------|-----------|-------------------------------------|
