@@ -168,4 +168,4 @@ A partir de los diagramas realizados en la iteración anterior mediante la herra
 Nuestro código esta disponible en:
 - [main_servidor/mapear_informacion](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/mapear_informacion)
 
-
+*código aún por hacer*
