@@ -59,13 +59,14 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
  - Validador Local: Valida los datos ingresados por el usuario. Si los datos son válidos, los pasa al Manejador de Solicitudes.
  - Manejador de Solicitudes: Toma los datos validados y los empaqueta en una solicitud API para ser enviada al servidor.
  
-![Captura de pantalla 2024-11-18 234914](https://github.com/user-attachments/assets/695603ba-b3d2-461c-8d6f-12507a439de4)
+![Captura de pantalla 2024-11-19 090158](https://github.com/user-attachments/assets/87432171-e006-49aa-8d7e-0cda9fc0623b)
+
 
 **Servidor**:
- - Manejador de Solicitudes: Representa el componente cliente que envía la solicitud al servidor. Inicia la comunicación con el Controlador de API del servidor.
  - Controlador de API: Recibe las solicitudes entrantes desde el cliente. Desempaqueta los datos y los pasa al Servicio Principal.
  - Servicio Principal: Maneja la lógica de negocio principal. Interactúa con el Repositorio de Datos.
  - Repositorio de Datos: Encargado de realizar operaciones con la base de datos, como almacenar, recuperar o actualizar datos.
+![Captura de pantalla 2024-11-19 091732](https://github.com/user-attachments/assets/b7e4bed1-5810-475f-83b2-49dc27ce0b0d)
 
 
 # Diseño
