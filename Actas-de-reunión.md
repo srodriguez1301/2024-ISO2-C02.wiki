@@ -210,7 +210,7 @@ En nuestro proyecto local hemos configurado como proyecto maven, lo cual nos ha 
 
 No hemos aclarado la utilización de maven en nuestro proyecto del repositorio.
 
-# Acta 6º
+# 6º Acta 
 
 ### Titulo: Acabar Iteración 0 y seguir con Iteración 1
 
