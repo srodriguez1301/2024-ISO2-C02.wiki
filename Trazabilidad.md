@@ -18,7 +18,7 @@
 | [Excel Planificación Laboratorio](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/raul_mata_alu_uclm_es/Documents/Planificaci%C3%B3nLab%20v1.1.1.xlsx?d=w034aff75950b4fdeb3a3b4834feb48bd&csf=1&web=1&e=REqqgp) | <div align="center">v1.3.1 </div>   | Planificación del laboratorio en Excel |
 
 
-# Plan de Errores.
+# Plan de Errores
 Este apartado ha sido creado para comentar todos los desajustes que nos han ido surgiendo durante el trabajo. Estos errores están ordenados en orden cronólogico, se ha creado este apartado el día 21-11-2024 por lo que los errores anteriores a este dia pueden ser inexactos o no tener una fecha concreta.
 
 - El dia 14/11/2024 nos dimos cuenta consultando con otros compañeros de la asignatura de que teniamos que documentar en la wiki. Entonces creado unos apartados para cada iteración.
