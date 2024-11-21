@@ -1,5 +1,8 @@
 
 # 📋 Requisitos de la Iteración #1
+
+Realizado por Sandra.
+
 ![image](https://github.com/user-attachments/assets/171f05d9-6323-40a8-9cbc-c18723f71c5c)
 ## 🧑‍💻 Cliente
 **Requisitos funcionales de cliente:**
@@ -65,6 +68,9 @@
 
 
 # 🔍 Análisis
+
+Realizado por Alonso.
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **👤 Cliente**:
@@ -92,6 +98,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 
 # 📜 Diseño
+
+Realizado por Steven.
 
 El 3 de noviembre se realizó la planificación sobre este apartado. Debido a problemas con el entorno de Visual Paradigm, este apartado se terminó de realizar el 19 de noviembre.
 <br><br>Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
