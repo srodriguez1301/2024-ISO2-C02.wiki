@@ -1,4 +1,4 @@
-# 1º acta
+# 1º Acta
 
 **Fecha:**
 10/10/2024
@@ -9,7 +9,7 @@ Todos
 ## Detalles:
 
 Expertos en github:
-Raul y Alvaro
+Raúl y Álvaro
 
 Secretario:
 Manuel
@@ -28,7 +28,7 @@ Después de salir a mostrar nuestro progreso nuestro estado es de sobrecostes, h
 * Reunir requisitos 
 * Revision de acuerdos tomados
 
-# 2º acta
+# 2º Acta
 
 ### Titulo: Preparar el entorno git.  
 
@@ -67,7 +67,7 @@ entorno de Visual y tendríamos preferencia a realizar repositorio ahi.
 En la próxima reunión hemos acordado aprender a crear ramas y gestionarlas en nuestros repositorios locales y remotos asi como hacer 
 fetch para conectarlos. También debemos reunir los requisitos y ordenarlos por orden de preferencia respecto a el proyecto. Por ultimo, nuestros expertos en Maven deberán preparase para explicarnos como se usa y como adaptarlo a nuestro proyecto, para próximas reuniones.
 
-# 3º acta 
+# 3º Acta 
 
 ### Titulo: Reunir Requisitos y avanzar trabajo teórico. 
 
@@ -121,7 +121,7 @@ en horas de cada integrante para luego estimar horas y costes totales o por fase
 ### Dudas resueltas 
 Hemos decidido controlar todo el git con eclipse ya que nos funciona a todos. Y el Issue de crear el excel con la horas trabajadas ya esta subido, al acabar esta reunión lo hemos actualizado con la horas computadas actuales. Ya no nos encontramos en sobre coste.
 
-# 4º acta
+# 4º Acta
 
 ### Titulo: Terminar CdU y empezar diagrama de clases de diseño del CdU1.
 
@@ -169,7 +169,7 @@ Tenemos que terminar el Excel del trabajo teórico.
 
 Investigar si se deberia de crear diferentes ramas en el git y acceder al word mediante enlaces en vez de subir el propio fichero.
 
-# 5º acta
+# 5º Acta
 
 ### Titulo: Crear proyecto maven y trabajo teórico 1
 
