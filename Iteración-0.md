@@ -182,8 +182,9 @@ Relizaremos 6 iteraciones (1 por cada integrante del grupo) tal como se especifi
 
 
 ## 5. Secuencia de las iteraciones junto a los esfuerzos de las disciplinas (RADIT)
-![c1](https://github.com/user-attachments/assets/a455f85f-fc81-404f-88ec-12625de5598e)
-![c2](https://github.com/user-attachments/assets/6fc054df-6a4c-4f0d-8054-086527bf2859)
+![Captura de pantalla 2024-11-23 123254](https://github.com/user-attachments/assets/11d325bc-ff32-45e9-90b9-0484f5376e29)
+![Captura de pantalla 2024-11-23 123309](https://github.com/user-attachments/assets/2f6417ba-b059-41e3-98cf-32c2631245f6)
+
 
 
 
