@@ -131,7 +131,7 @@ El 3 de noviembre se realizó la planificación sobre este apartado. Debido a pr
 
 
 # Implementación
-Realizado por: Steven (23/11/2024)
+Realizado por: Manuel (23/11/2024)
 A partir de los diagramas realizados en la iteración anterior mediante la herramienta VisualParadigm se generarán las clases automaticamente con una estructura de codigo. 
 
 Nuestro código respecto a el servidor esta disponible en:
