@@ -2,7 +2,7 @@
 
 | Iteración | Sistemas Involucrados                                                                     | Diagrama          | Implementación   | Pruebas          |
 |-----------|-------------------------------------------------------------------------------------------|-------------------|------------------|------------------|
-| <div align="center">   It1  </div>   |  <div align="center">Propietarios de los Datos<br> (v0.1.0)<br>Implicados en los Datos <br>(v0.1.0)<br>Servidor (v0.1.0)</div>  |   [Análisis](https://github.com/srodriguez1301/2024-ISO2-C02/blob/main/CDU1-mapear-informacion/Diagramas/Analisis_it1.vpp)             |                  |                  |
+| <div align="center">   It1  </div>   |  <div align="center">Propietarios de los Datos<br> (v0.1.0)<br>Implicados en los Datos <br>(v0.1.0)<br>Servidor (v0.1.0)</div>  |   [Análisis](https://github.com/srodriguez1301/2024-ISO2-C02/blob/main/doc/diagramas/Analisis_it1.vpp)             |                  |                  |
 | <div align="center"> It2  </div>     |                                                                                           |                   |                  |                  |
 | <div align="center"> It3  </div>     |                                                                                           |                   |                  |                  |
 | <div align="center"> It4  </div>     |                                                                                           |                   |                  |                  |
