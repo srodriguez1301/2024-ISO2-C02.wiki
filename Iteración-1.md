@@ -99,7 +99,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
-Realizado por: Raúl y Steven
+Realizado por: Raúl y Steven (19/11/2024)
 
 El 3 de noviembre se realizó la planificación sobre este apartado. Debido a problemas con el entorno de Visual Paradigm, este apartado se terminó de realizar el 19 de noviembre.
 <br><br>Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
