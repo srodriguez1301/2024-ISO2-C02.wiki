@@ -1,7 +1,7 @@
 
 # 📋 Requisitos de la Iteración #1
 
-Realizado por: Alonso y Sandra
+Realizado por: Alonso y Sandra (18/11/2024)
 
 ![image](https://github.com/user-attachments/assets/171f05d9-6323-40a8-9cbc-c18723f71c5c)
 ## 🧑‍💻 Cliente
@@ -69,7 +69,7 @@ Realizado por: Alonso y Sandra
 
 # 🔍 Análisis
 
-Realizado por: Sandra y Alonso
+Realizado por: Sandra y Alonso (19/11/2024)
 
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
