@@ -263,3 +263,51 @@ Hemos acabado de terminar la documentación de la Iteración 0 en la Wiki y come
 ### Dudas
 
 No sabemos si los roles asignados en el trabajo teórico se deben usar en cada iteración. Y que hacer con los roles iniciales como expertos en git o maven.  
+
+# 7º Acta
+
+### Titulo: Preparar el entorno git.  
+
+**Fecha:** 23/11/2024.  
+
+## Asistencia:
+Todos   
+
+## Detalles:  
+**Duración:** 2 Horas (de 12:00 a 13:30)  
+
+**Plataforma:** Teams
+   
+## Implementación Maven:
+Hemos creado una carpeta llamada src en dónde hemos creadp los dos proyectos de servidor y cliente y en cada uno de los proyectos sus respectivos submódulos.
+
+## Implementación de ramas.
+Hemos añadido los proyectos correspondientes a las ramas de maven. En la rama de "main-servidor" hemos añadido el proyecto maven de servidor para mantener la modularidad del proyecto.
+
+## Trabajo teórico.
+
+Hemos realizado las asignaciones de cada punto de los problemas a las 3 parejas del proyecto:
+
+### Problema 1
+
+P1, P2 Y P3: Sandra y Steven.
+P4, P5 Y P6: Raúl y Álvaro.
+P7, P8 Y P9: Alonso y Manuel.
+
+### Problema 2
+
+P1, P2 Y P3: Raúl y Álvaro.
+P4, P5 Y P6: Alonso y Manuel.
+P7, P8 Y P9: Sandra y Steven.
+ 
+### Problema 3
+
+P1, P2 Y P3: Alonso y Manuel.
+P4, P5 Y P6: Sandra y Steven.
+P7, P8 Y P9: Raúl y Álvaro.
+
+Hemos creado los repositorios y en las proximas horas realizaremos un push para subirlo a GitHub.
+
+## Iteración 1
+
+Aún nos queda 
