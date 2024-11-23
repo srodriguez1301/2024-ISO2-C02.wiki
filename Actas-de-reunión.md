@@ -310,4 +310,4 @@ Hemos creado los repositorios y en las proximas horas realizaremos un push para 
 
 ## Iteración 1
 
-Aún nos queda 
+Aún nos queda por hacer la implementación  y el testing. Vamos 
