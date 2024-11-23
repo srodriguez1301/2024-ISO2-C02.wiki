@@ -310,4 +310,8 @@ Hemos creado los repositorios y en las proximas horas realizaremos un push para 
 
 ## Iteración 1
 
-Aún nos queda por hacer la implementación  y el testing. Vamos 
+Aún nos queda por hacer la implementación y el testing. Vamos con retraso con respecto a la siguiente iteración. Ya tenemos los archivos creados por lo que solo nos queda subirlo al github y hacer las pruebas
+
+## Iteración 2
+
+Al terminar la iteración 1 empezaremos la iteración 2.
