@@ -274,7 +274,7 @@ No sabemos si los roles asignados en el trabajo teórico se deben usar en cada i
 Todos   
 
 ## Detalles:  
-**Duración:** 2 Horas (de 12:00 a 13:30)  
+**Duración:** 2 Horas (de 12:00 a 14:00)  
 
 **Plataforma:** Teams
    
