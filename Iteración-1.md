@@ -1,7 +1,7 @@
 
 # 📋 Requisitos de la Iteración #1
 
-Realizado por Alonso.
+Realizado por: Alonso y Sandra
 
 ![image](https://github.com/user-attachments/assets/171f05d9-6323-40a8-9cbc-c18723f71c5c)
 ## 🧑‍💻 Cliente
@@ -69,7 +69,7 @@ Realizado por Alonso.
 
 # 🔍 Análisis
 
-Realizado por Sandra.
+Realizado por: Sandra y Alonso
 
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
@@ -99,7 +99,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
-Realizado por Steven.
+Realizado por: Raúl y Steven
 
 El 3 de noviembre se realizó la planificación sobre este apartado. Debido a problemas con el entorno de Visual Paradigm, este apartado se terminó de realizar el 19 de noviembre.
 <br><br>Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
@@ -131,7 +131,7 @@ El 3 de noviembre se realizó la planificación sobre este apartado. Debido a pr
 
 
 # Implementación
-Realizado por: Manuel (23/11/2024)
+Realizado por: Raul y Steven (23/11/2024)
 A partir de los diagramas realizados en la iteración anterior mediante la herramienta VisualParadigm se generarán las clases automaticamente con una estructura de codigo. 
 
 Nuestro código respecto a el servidor esta disponible en:
@@ -147,7 +147,7 @@ Al final, hemos resuelto los problemas con el codigo y con maven. Todo se ha tra
 Tenemos un leve retraso en la It1 y por ende empezaremos la It2 mas tarde.
 
 # Testing
-Realizado por: Álvaro (23/11/2024)
+Realizado por: Álvaro y Manuel(23/11/2024)
 
 Hemos ya resuelto todos los problemas sobre maven y la gestion de proyectos en Eclipse. Tenemos un retraso en el Testing y Implementación por lo cual los dos tienen la misma fecha y estan fuera de la planificación inicial.  
 
