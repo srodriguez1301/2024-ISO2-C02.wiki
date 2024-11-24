@@ -99,3 +99,34 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 # 📜 Diseño
 
 Realizado por: Raúl y Steven (24/11/2024)
+
+Hemos realizado la fase de diseño correctamente. El diagrama VPP se encontrará disponible en las proximas horas.
+
+Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
+
+### Cliente - Clasificar Datos
+
+* **VistaListaDatos:** Despliega los datos disponibles y permite seleccionar cuáles se quieren clasificar.
+
+* **VistaEstadoClasificacion:** Mostrar el estado de clasificación de cada dato al usuario.
+
+* **VistaClasificacion:**Permitir al usuario asignar categorías a los datos seleccionados.
+
+* **Dato:** Representa un dato que será clasificado, con su estado y categoría.
+
+* **EstadoClasificacion** Enumera el estado de un dato respecto a su clasificación.
+
+* **Categoria** Representa las categorías de clasificación disponibles.
+
+* **InterfazClienteServidor** Recibe respuestas del servidor.
+
+![It2_cliente](https://github.com/user-attachments/assets/8bf684fb-ff65-49b2-8e01-7ed0a5b70c83)
+
+### Servidor - Clasificar Datos
+
+* **InterfazUsuario**: Es una clase de la capa de presentación encargada de recopilar los datos necesarios para enviar un objeto de tipo Dato.
+
+* **InterfazServidor**: Clase de la capa de presentación encargada de recibir el objeto Dato previamente generado y realizar las operaciones necesarias, como su validación y almacenamiento, además de responder.
+
+![It2_servidor](https://github.com/user-attachments/assets/1902e27f-bc30-423f-aae3-07acff9ce338)
+
