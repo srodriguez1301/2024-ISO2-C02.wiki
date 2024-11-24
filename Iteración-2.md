@@ -95,3 +95,7 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
  - _Estado de Clasificación:_ Enumera el estado actual de un dato con respecto a su clasificación (e.g., pendiente, clasificación).
 
 ![image](https://github.com/user-attachments/assets/007c97e9-2752-4e28-9e76-3e16881c05e9)
+
+# 📜 Diseño
+
+Realizado por: Raúl y Steven (24/11/2024)
