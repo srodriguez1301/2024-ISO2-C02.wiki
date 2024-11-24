@@ -1,6 +1,7 @@
 # 📋 Requisitos de la Iteración #2
 ![Captura de pantalla 2024-11-24 140424](https://github.com/user-attachments/assets/c64ecdf0-6c2a-4234-aed3-357b31beb331)
 
+Realizado por: Alonso y Sandra (22/11/2024)
 
 ## 🧑‍💻 Cliente
 **Requisitos funcionales de cliente:**
