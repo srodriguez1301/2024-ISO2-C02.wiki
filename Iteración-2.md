@@ -110,7 +110,7 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 * **VistaEstadoClasificacion:** Mostrar el estado de clasificación de cada dato al usuario.
 
-* **VistaClasificacion:**Permitir al usuario asignar categorías a los datos seleccionados.
+* **VistaClasificacion:** Permitir al usuario asignar categorías a los datos seleccionados.
 
 * **Dato:** Representa un dato que será clasificado, con su estado y categoría.
 
