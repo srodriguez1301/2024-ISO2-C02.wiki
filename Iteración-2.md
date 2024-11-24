@@ -70,6 +70,8 @@ Realizado por: Alonso y Sandra (22/11/2024)
 
 # 🔍 Análisis
 
+Realizado por: Alonso y Sandra (24/11/2024)
+
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **👤 Cliente**:
