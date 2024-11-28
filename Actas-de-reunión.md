@@ -317,7 +317,7 @@ Aún nos queda por hacer la implementación y el testing. Vamos con retraso con 
 Al terminar la iteración 1 empezaremos la iteración 2.
 
 
-# 7º Acta
+# 8º Acta
 
 ### Titulo: Empezar la Iteración 3.  
 
