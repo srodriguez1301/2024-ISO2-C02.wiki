@@ -148,10 +148,15 @@ El código esta disponible en las ramas:
 
 # Testing
 
-Hemos realizado el testing de la iteración 2, el cual ha sido totalmente existoso.
+Hemos realizado el testing de la iteración 2, tanto en el servidor como en el cliente. En cuanto al cliente, los test fueron exitosos en la primera run, sin embargo no sucedió lo mismo con el servidor, del cual tuvimos que cambiar la implementación de forma que los test realizados fuesen exitosos. Una vez modificadas las clases problemáticas y por ende sus test, estos finalmente nos dieron el resutado existoso que esperábamos en un primer momento.
+
 Dicho testing lo podemos encontrar aquí:
-Aquí está el enlace modificado:  
 
   - [main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/clasificar-datos)
+  - [main_servidor/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/clasificar-datos)
 
+**Cliente:**
 ![Imagen de WhatsApp 2024-11-28 a las 15 53 10_023662f9](https://github.com/user-attachments/assets/4e9bea18-9b6b-42df-80ab-03bdcbd74868)
+
+**Servidor:**
+![Imagen de WhatsApp 2024-11-28 a las 17 50 57_54a452a9](https://github.com/user-attachments/assets/3221ef7e-29b2-43ac-b57f-85af41010203)
