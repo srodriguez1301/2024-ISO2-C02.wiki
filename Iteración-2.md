@@ -147,7 +147,7 @@ El código esta disponible en las ramas:
 
 
 # Testing
-Realizado por: Álvaro y Manuel(28/11/2024)
+Realizado por: Álvaro y Manuel (28/11/2024)
 
 Hemos realizado el testing de la iteración 2, tanto en el servidor como en el cliente. En cuanto al cliente, los test fueron exitosos en la primera run, sin embargo no sucedió lo mismo con el servidor, del cual tuvimos que cambiar la implementación de forma que los test realizados fuesen exitosos. Una vez modificadas las clases problemáticas y por ende sus test, estos finalmente nos dieron el resutado existoso que esperábamos en un primer momento.
 
