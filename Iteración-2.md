@@ -133,6 +133,15 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 ![It2_servidor](https://github.com/user-attachments/assets/1902e27f-bc30-423f-aae3-07acff9ce338)
 
+# Implementación
+
+Hemos creado las clases conforme a los diagramas realizados, al igual que la iteración anterior se ha generado el codigo a traves de visual paradigm y se han corregido los errores generados ya que la implementacion automatica de Visual Paradigm no es muy certera.
+
+El codigo esta disponible en las ramas:
+- [main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/mapear-informacion)
+- [main_servidor/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/clasificar-datos)
+
+
 # Testing
 
 Hemos realizado el testing de la iteración 2, el cual ha sido totalmente existoso.
