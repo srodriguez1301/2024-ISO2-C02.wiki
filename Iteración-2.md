@@ -135,9 +135,11 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 # Implementación
 
-Hemos creado las clases conforme a los diagramas realizados, al igual que la iteración anterior se ha generado el codigo a traves de visual paradigm y se han corregido los errores generados ya que la implementacion automatica de Visual Paradigm no es muy certera.
+Hemos creado las clases conforme a los diagramas realizados, al igual que la iteración anterior se ha generado el codigo a través de Visual Paradigm y se han corregido los errores generados ya que la implementacion automatica de Visual Paradigm no es muy certera.
 
-El codigo esta disponible en las ramas:
+Ha habido un sobrecoste en la subida de estos archivos a GitHub por lo que nos hemos retrasado algunos dias con respecto a la planificación para realizar la It3. La parte de testing será realizada lo más rápido posible para empezar con la It3 cuanto antes.
+
+El código esta disponible en las ramas:
 - [main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/mapear-informacion)
 - [main_servidor/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/clasificar-datos)
 
