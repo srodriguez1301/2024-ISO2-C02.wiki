@@ -6,6 +6,3 @@ Una vez finalizada la Iteración 2, hoy, 28 de noviembre, damos inicio a la Iter
 # 📜 Diseño
 
 # Implementación
-
-
-# Pruebas
