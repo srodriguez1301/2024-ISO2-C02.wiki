@@ -139,5 +139,6 @@ Hemos realizado el testing de la iteración 2, el cual ha sido totalmente existo
 Dicho testing lo podemos encontrar aquí:
 Aquí está el enlace modificado:  
 
-[main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/clasificar-datos)
+  - [main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/clasificar-datos)
+
 ![Imagen de WhatsApp 2024-11-28 a las 15 53 10_023662f9](https://github.com/user-attachments/assets/4e9bea18-9b6b-42df-80ab-03bdcbd74868)
