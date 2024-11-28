@@ -315,3 +315,34 @@ Aún nos queda por hacer la implementación y el testing. Vamos con retraso con 
 ## Iteración 2
 
 Al terminar la iteración 1 empezaremos la iteración 2.
+
+
+# 7º Acta
+
+### Titulo: Empezar la Iteración 3.  
+
+**Fecha:** 28/11/2024.  
+
+## Asistencia:
+Todos   
+
+## Detalles:  
+**Duración:** 2 Horas (de 16:30 a 17:30)  
+
+**Plataforma:** Teams 
+
+## Subir control de versiones Iteración 2.
+
+Una vez hemos finalizado la iteración 2 falta por poner el versioando de nuestro proyeco en el apartdado de trazabilidad. Se subirá esta misma tarde.
+
+## Empezar Iteración 3.
+
+Ya que hemos terminado la iteración 2 daremos comienzo a la tercera iteración lo más pronto posible, hemos tenido un sobrecoste de 2 diás en la iteración anterior.
+
+### Puntos por hacer
+
+- Para la siguiente reunión terminaremos la iteración 3.  
+- Iremos progresando nuestros otros repositorios del trabajo teórico.    
+  
+
+
