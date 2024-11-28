@@ -8,7 +8,7 @@
 | <div align="center"> It4  </div>     |                                                                                                                   |                                                                                                          |                                                                                                        |                                                                                                        |
 | <div align="center"> It5  </div>     |                                                                                                                   |                                                                                                          |                                                                                                        |                                                                                                        |
 | <div align="center"> It6  </div>     |                                                                                                                   |                                                                                                          |                                                                                                        |                                                                                                        |
-                                                                                         |
+                                                                                         
 
 # Versiones Planificación y Trabajo Teórico
 
