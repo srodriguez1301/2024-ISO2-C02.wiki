@@ -133,3 +133,11 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 ![It2_servidor](https://github.com/user-attachments/assets/1902e27f-bc30-423f-aae3-07acff9ce338)
 
+# Testing
+
+Hemos realizado el testing de la iteración 2, el cual ha sido totalmente existoso.
+Dicho testing lo podemos encontrar aquí:
+Aquí está el enlace modificado:  
+
+[main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/clasificar-datos)
+![Imagen de WhatsApp 2024-11-28 a las 15 53 10_023662f9](https://github.com/user-attachments/assets/4e9bea18-9b6b-42df-80ab-03bdcbd74868)
