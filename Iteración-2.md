@@ -137,7 +137,9 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 Hemos creado las clases conforme a los diagramas realizados, al igual que la iteración anterior se ha generado el codigo a través de Visual Paradigm y se han corregido los errores generados ya que la implementacion automatica de Visual Paradigm no es muy certera.
 
-Ha habido un sobrecoste en la subida de estos archivos a GitHub por lo que nos hemos retrasado algunos dias con respecto a la planificación para realizar la It3. La parte de testing será realizada lo más rápido posible para empezar con la It3 cuanto antes.
+Ha habido un sobrecoste en la subida de estos archivos a GitHub por lo que nos hemos retrasado algunos dias con respecto a la planificación para realizar la implementación. La parte de testing será realizada lo más rápido posible para empezar con la It3 cuanto antes.
+
+Este problema ha sido provocado por nuestra inexperiencia con la aplicación ya que aún no la dominamos perfectamente y no podiamos tener el repositorio actualizado debido a una serie de errores que no sabiamos porque se producian.
 
 El código esta disponible en las ramas:
 - [main_cliente/clasificar-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/mapear-informacion)
