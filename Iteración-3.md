@@ -8,65 +8,74 @@ Una vez finalizada la Iteración 2, hoy, 28 de noviembre, damos inicio a la Iter
 Realizado por Sandra y Alonso (29/11/2024)
 ## 🧑‍💻 Cliente
 **Requisitos funcionales de cliente:**
- - _RF1:_ 
+ - _RF1:_ Permitir al propietario de datos iniciar sesión y acceder a su área de trabajo.
 
- - _RF2:_ 
+ - _RF2:_ Habilitar un sistema de comunicación con los consumidores(por ejemplo a través de un chat).
 
- - _RF3:_ 
-
- - _RF4:_ 
-
- - _RF5:_ 
-
+ - _RF3:_ Proporcionar una interfaz para:
+    * Crear y configurar proyectos para el mapa de activos.
+    * Seleccionar colaboradores y configurar permisos de acceso y seguridad.
+    * Identificar, clasificar y categorizar datos dentro de un proyecto.
+    * Aprobar o rechazar propuestas y flujos de trabajo.
+    * Asignar tareas a colaboradores utilizando un sistema de tickets.
+    * Marcar proyectos como finalizados.
 
 **Flujo principal:**
-1.	
 
-2.
+1. El propietario de datos inicia sesión.
 
-3.	
+2.  Accede al módulo de proyectos y crea un nuevo proyecto.
 
-4.	
+3.  Selecciona colaboradores y configura permisos específicos.
 
-5.	
+4.  Identifica y clasifica los datos relevantes para el proyecto.	
 
-6.	
+5.  Selecciona los orígenes de datos desde los cuales obtener la información.
+	
+6.  Comunica los permisos y cambios a los consumidores a través de un canal de comunciación del sistema.
+
+7. Da por finalizado el proyecto una vez cumplidos los objetivos.
 
 
 **Flujos alternativos:**
-1.
 
-2.
+1. El propietario intenta iniciar sesión, pero las credenciales son incorrectas. El sistema muestra un mensaje de error.
+
+2. Si una tarea asignada no es aceptada por un colaborador, el sistema notifica al propietario para reasignarla.
 
 
 
 
 ## 🖧 Servidor
 **Requisitos funcionales de servidor:**
- - _RF1:_ 
+ - _RF1:_ Gestionar las autenticaciones y autorizaciones de los propietarios de datos.
 
- - _RF2:_ 
+ - _RF2:_ Registrar y almacenar la configuración de los proyectos y los permisos de acceso.
 
- - _RF3:_ 
+ - _RF3:_ Garantizar la seguridad de los datos compartidos.
 
- - _RF4:_ 
+ - _RF4:_ Registrar los estados y resultados de los proyectos (activos, en curso, finalizados).
 
- - _RF5:_ 
+ - _RF5:_ Procesar las solicitudes de incorporación, clasificación, y aprobación/rechazo de datos.
 
 **Flujo principal:**
-1.
+1. Procesa la autenticación del propietario de datos.
 
-2.
+2. Registra la configuración del proyecto y los permisos asignados.
 
-3.
+3. Valida y almacena las clasificaciones y categorizaciones de los datos.
 
-4..
+4. Procesa los flujos de tareas y actualiza el estado en tiempo real.
+
+5. Proporciona un canal seguro para la comunicación con consumidores.
+
+6. Marca el proyecto como finalizado en el sistema.
 
 
 **Flujos alternativos:**
-1.
+1. Si las credenciales de autenticación no son válidas, el servidor bloquea el acceso y registra el intento fallido.
 
-2.
+2. Si una tarea no puede procesarse debido a un error en el flujo, el servidor la marca como fallida y envía una notificación.
 
 
 
