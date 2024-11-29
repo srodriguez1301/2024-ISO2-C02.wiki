@@ -99,11 +99,13 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 **💾 Servidor**:
  - _Controlador de API:_ Recibe y procesa las solicitudes del cliente (crear proyectos, aprobar permisos, etc.) desde la API REST.
 
- - _Gestor de Negocio:_ Se encarga de implementar las reglas de negocio. Gestiona las operaciones relacionadas con proyectos, permisos, flujos de trabajo, asignaciones y estados del sistema.
+ - _Gestor de Proyectos:_ Se encarga de implementar las reglas de negocio. Gestiona las operaciones relacionadas con proyectos, permisos, flujos de trabajo, asignaciones y estados del sistema.
 
  - _Repositorio de Datos:_ Base de datos o sistema de almacenamiento donde se guardan los datos del proyecto, permisos, y estados.
 
+ - _Servicio de Gestión de Permisos:_ Verifica los permisos solicitados, actualiza autorizaciones y los valida según las reglas de negocio.
 
+ - _Estado de Clasificación:_ Administra y actualiza el estado de clasificación de los datos en el proyecto.
 
 # 📜 Diseño
 
