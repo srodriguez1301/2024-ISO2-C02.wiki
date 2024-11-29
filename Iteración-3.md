@@ -85,27 +85,24 @@ Realizado por: Alonso y Sandra (29/11/2024)
 Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
 
 **👤 Cliente**:
- - _Usuario:_ Representa al usuario que clasifica los datos en el sistema. Envía una solicitud inicial a la Interfaz de Clasificación.
+ - _Usuario:_ Representa al propietario de datos interactuando con la interfaz de usuario.
 
- - _Interfaz de Clasificación:_ Muestra la lista de datos al usuario y permite asignar categorías. Envía los datos al Validador Local
+ - _Interfaz de Usuario (UI):_ La pantalla del sistema o módulo donde el propietario realiza acciones (crear proyecto, asignar permisos, etc.).
 
- - _Validador Local:_ Verifica que los datos seleccionados tienen categorías asignadas y estas son válidas antes de enviarlos. Si los datos son válidos, los pasa al Manejador de Solicitudes. 
+ - _Validador Local:_ Componente que verifica que los datos ingresados por el usuario sean correctos antes de enviarlos al servidor.
 
- - _Manejador de Solicitudes:_ Envía los datos clasificados al servidor mediante una API.
+ - _Manejador de Solicitudes:_ Empaqueta las solicitudes realizadas por el cliente (crear proyectos, asignar permisos, etc.) y las envía al servidor mediante la API REST.
 
 
 
 
 **💾 Servidor**:
- - _Controlador de API:_ Recibe las solicitudes de clasificación de datos el cliente y las pasa al servicio correspondiente.
+ - _Controlador de API:_ Recibe y procesa las solicitudes del cliente (crear proyectos, aprobar permisos, etc.) desde la API REST.
 
- - _Servicio de Clasificación:_ Contiene la lógica de negocio para validar las categorías y actualizar la base de datos.
+ - _Gestor de Negocio:_ Se encarga de implementar las reglas de negocio. Gestiona las operaciones relacionadas con proyectos, permisos, flujos de trabajo, asignaciones y estados del sistema.
 
- - _Repositorio de Datos:_ Se encarga de gestionar las operaciones con la base de datos (actualizaciones, consultas, etc.).
+ - _Repositorio de Datos:_ Base de datos o sistema de almacenamiento donde se guardan los datos del proyecto, permisos, y estados.
 
- - _Categoría:_ Representa las categorías disponibles para clasificar datos (e.g., confidencial, no confidencial).
-
- - _Estado de Clasificación:_ Enumera el estado actual de un dato con respecto a su clasificación (e.g., pendiente, clasificación).
 
 
 # 📜 Diseño
