@@ -93,6 +93,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
  - _Manejador de Solicitudes:_ Empaqueta las solicitudes realizadas por el cliente (crear proyectos, asignar permisos, etc.) y las envía al servidor mediante la API REST.
 
+![Captura de pantalla 2024-11-29 235010](https://github.com/user-attachments/assets/c9b8855a-fb66-48a6-acb9-8421bb812780)
+
 
 
 
@@ -106,6 +108,9 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
  - _Servicio de Gestión de Permisos:_ Verifica los permisos solicitados, actualiza autorizaciones y los valida según las reglas de negocio.
 
  - _Estado de Clasificación:_ Administra y actualiza el estado de clasificación de los datos en el proyecto.
+
+![Captura de pantalla 2024-11-29 235028](https://github.com/user-attachments/assets/00ff6560-36b9-453b-8ee3-bbf98fa52224)
+
 
 # 📜 Diseño
 
