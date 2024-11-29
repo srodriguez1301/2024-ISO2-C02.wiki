@@ -78,6 +78,34 @@ Realizado por Sandra y Alonso (29/11/2024)
 2. Si una tarea no puede procesarse debido a un error en el flujo, el servidor la marca como fallida y envía una notificación.
 
 
+# 🔍 Análisis
+
+Realizado por: Alonso y Sandra (29/11/2024)
+
+Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las siguientes clases:
+
+**👤 Cliente**:
+ - _Usuario:_ Representa al usuario que clasifica los datos en el sistema. Envía una solicitud inicial a la Interfaz de Clasificación.
+
+ - _Interfaz de Clasificación:_ Muestra la lista de datos al usuario y permite asignar categorías. Envía los datos al Validador Local
+
+ - _Validador Local:_ Verifica que los datos seleccionados tienen categorías asignadas y estas son válidas antes de enviarlos. Si los datos son válidos, los pasa al Manejador de Solicitudes. 
+
+ - _Manejador de Solicitudes:_ Envía los datos clasificados al servidor mediante una API.
+
+
+
+
+**💾 Servidor**:
+ - _Controlador de API:_ Recibe las solicitudes de clasificación de datos el cliente y las pasa al servicio correspondiente.
+
+ - _Servicio de Clasificación:_ Contiene la lógica de negocio para validar las categorías y actualizar la base de datos.
+
+ - _Repositorio de Datos:_ Se encarga de gestionar las operaciones con la base de datos (actualizaciones, consultas, etc.).
+
+ - _Categoría:_ Representa las categorías disponibles para clasificar datos (e.g., confidencial, no confidencial).
+
+ - _Estado de Clasificación:_ Enumera el estado actual de un dato con respecto a su clasificación (e.g., pendiente, clasificación).
 
 
 # 📜 Diseño
