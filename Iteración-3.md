@@ -143,7 +143,7 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 ![Cliente](https://github.com/user-attachments/assets/a752a47d-1ada-4bb9-a913-7493e008f0a7)
 
 
-### Cliente - Gestionar y compartir permisos de uso de datos
+### Servidor - Gestionar y compartir permisos de uso de datos
 
 * **Clases de dominio:** Todas las clases de dominio mencionadas anteiormente en Cliente.
 
