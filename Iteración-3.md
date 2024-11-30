@@ -114,4 +114,49 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
+Realizado por: Raúl y Steven (30/11/2024)
+
+Hemos realizado la fase de diseño correctamente. El diagrama VPP ha sido subido a la carpeta de diagramas.
+
+Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
+
+### Cliente - Gestionar y compartir permisos de uso de datos
+
+* **ProjectWorkspace:** Es la clase encargada de la gestión de proyectos.
+
+* **PantallaPrincipal:** Mostrar la interfaz que observara el usuario al iniciar el programa.
+
+* **AutentificacionIU:** El usuario usará esta pantalla para logearse .
+
+* **InterCIServidor:** Recoge todas las funcionalidades del servidor en el diagrama de cliente.
+
+* **Project:** Representa un proyecto.
+
+* **Colaborator:** Representa un colaborador del proyecto.
+
+* **Task:** Representa una tarea.
+
+* **Proposal:** Representa una propuesta.
+
+* **DataSource:** Representa la fuente de datos.
+
+![Cliente](https://github.com/user-attachments/assets/a752a47d-1ada-4bb9-a913-7493e008f0a7)
+
+
+### Cliente - Gestionar y compartir permisos de uso de datos
+
+* **Clases de dominio:** Todas las clases de dominio mencionadas anteiormente en Cliente.
+
+* **InterfazUsuario:** Es una clase de la capa de presentación encargada de recopilar los datos necesarios para enviar un objeto de tipo Project.
+
+* **InterfazServidor:** Clase de la capa de presentación encargada de recibir el objeto Project previamente generado y realizar las operaciones necesarias, como su validación y almacenamiento, además de responder.
+
+
+![Servidor](https://github.com/user-attachments/assets/b094d397-f1b0-4542-9706-bbf3f590f303)
+
+
+
+
 # Implementación
+
+
