@@ -22,7 +22,7 @@ Realizado por Sandra y Alonso (29/11/2024)
 
 **Flujo principal:**
 
-1. El propietario de datos inicia sesión.
+1.  El propietario de datos inicia sesión.
 
 2.  Accede al módulo de proyectos y crea un nuevo proyecto.
 
@@ -32,7 +32,7 @@ Realizado por Sandra y Alonso (29/11/2024)
 
 5.  Selecciona los orígenes de datos desde los cuales obtener la información.
 	
-6.  Comunica los permisos y cambios a los consumidores a través de un canal de comunciación del sistema.
+6.  Comunica los permisos y cambios a los consumidores a través de un canal de comunicación del sistema.
 
 7. Da por finalizado el proyecto una vez cumplidos los objetivos.
 
@@ -157,6 +157,19 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 
 
-# Implementación
+# 🛠️ Implementación
+Realizado por: Raúl y Steven (01/12/2024)
 
+Estas ramas forman parte de la Iteración 3 del proyecto y se enfocan en expandir la funcionalidad del sistema con respecto a la gestión de permisos y el uso compartido de datos.
 
+El código está disponible las siguientes ramas:
+
+Esta rama está destinada al desarrollo de las funcionalidades necesarias para gestionar el intercambio de datos y permisos desde el lado del cliente.
+- [main_cliente/gestionar-compartir-permisos-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02.git)
+
+![image](https://github.com/user-attachments/assets/45c906be-980c-440d-922a-4db8938bed73)
+
+Rama dedicada a la implementación en el servidor, asegurando un control robusto de accesos, manejo de solicitudes de permisos y sincronización con el cliente.
+- [main_servidor/gestionar-compartir-permisos-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02.git)
+
+![image](https://github.com/user-attachments/assets/380d8ce6-8aae-4de0-8f72-b3e14bd01a6e)
