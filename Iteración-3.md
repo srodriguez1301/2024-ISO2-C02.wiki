@@ -165,11 +165,11 @@ Estas ramas forman parte de la Iteración 3 del proyecto y se enfocan en expandi
 El código está disponible las siguientes ramas:
 
 Esta rama está destinada al desarrollo de las funcionalidades necesarias para gestionar el intercambio de datos y permisos desde el lado del cliente.
-- [main_cliente/gestionar-compartir-permisos-uso-datos](main_cliente/gestionar-compartir-permisos-uso-datos)
+- [main_cliente/gestionar-compartir-permisos-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/gestionar-compartir-permisos-uso-datos)
 
 ![image](https://github.com/user-attachments/assets/45c906be-980c-440d-922a-4db8938bed73)
 
 Rama dedicada a la implementación en el servidor, asegurando un control robusto de accesos, manejo de solicitudes de permisos y sincronización con el cliente.
-- [main_servidor/gestionar-compartir-permisos-uso-datos](main_servidor/gestionar-compartir-permisos-uso-datos)
+- [main_servidor/gestionar-compartir-permisos-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/gestionar-compartir-permisos-uso-datos)
 
 ![image](https://github.com/user-attachments/assets/380d8ce6-8aae-4de0-8f72-b3e14bd01a6e)
