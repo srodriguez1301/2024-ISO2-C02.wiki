@@ -158,18 +158,28 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 
 # 🛠️ Implementación
-Realizado por: Raúl y Steven (01/12/2024)
+- Realizado por: Raúl y Steven (01/12/2024)
 
 Estas ramas forman parte de la Iteración 3 del proyecto y se enfocan en expandir la funcionalidad del sistema con respecto a la gestión de permisos y el uso compartido de datos.
 
 El código está disponible las siguientes ramas:
 
 Esta rama está destinada al desarrollo de las funcionalidades necesarias para gestionar el intercambio de datos y permisos desde el lado del cliente.
-- [main_cliente/gestionar-compartir-permisos-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/gestionar-compartir-permisos-uso-datos)
+- [main_cliente/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/gestionar-uso-datos)
 
-![image](https://github.com/user-attachments/assets/45c906be-980c-440d-922a-4db8938bed73)
+![image](https://github.com/user-attachments/assets/70116946-b31f-4df3-ae1b-a0a2c7c8c74c)
 
 Rama dedicada a la implementación en el servidor, asegurando un control robusto de accesos, manejo de solicitudes de permisos y sincronización con el cliente.
-- [main_servidor/gestionar-compartir-permisos-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/gestionar-compartir-permisos-uso-datos)
 
-![image](https://github.com/user-attachments/assets/380d8ce6-8aae-4de0-8f72-b3e14bd01a6e)
+- [main_servidor/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/gestionar-uso-datos)
+
+![image](https://github.com/user-attachments/assets/3bbee0aa-add2-4200-996a-90828920ffe0)
+
+
+- Realizado por: Raúl y Steven (02/12/2024 - 03/12/2024)
+
+En esta iteración, identificamos un problema relacionado con la creación de la rama, lo que dificultó el desarrollo y el seguimiento del proyecto. Para resolverlo, realizamos los ajustes necesarios, incluyendo una reimplementación de los archivos.
+
+El trabajo ha sido completado y los cambios se han subido al repositorio. Asimismo, se corrigieron y verificaron los enlaces hacia las ramas, ajustando sus nombres para reducir su longitud y evitar posibles conflictos en el futuro.
+
+Con estos cambios, damos por finalizada la etapa de implementación de esta iteración, cumpliendo con el calendario establecido
