@@ -32,5 +32,5 @@ A continuación, nombraré características que son críticas y que deben ser ad
 >**Un control de acceso basado en roles, permitiendo visualizar la información sensible solo a los usuarios con los permisos necesarios. Esto puede incluir un sistema de doble factor con aplicaciones como Authenticator, que envíe un código al móvil personal de cada usuario.*
 
 ![image](https://github.com/user-attachments/assets/1ff551be-1bb6-4168-8bfa-91846280c3b9)
-
-
+<br>
+* **03/12/2024:** Este día se han realizado modificaciones para mejora de la página, enfocadas en aspectos visuales y estéticos.
