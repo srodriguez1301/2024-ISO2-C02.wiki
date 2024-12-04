@@ -185,3 +185,18 @@ El trabajo ha sido completado y los cambios se han subido al repositorio. Asimis
 Con estos cambios, damos por finalizada la etapa de implementación de esta iteración, cumpliendo con el calendario establecido.
 
 # 🌐 Testing
+
+Realizado por: Álvaro y Manuel (04/12/2024)
+
+Hemos realizado el testing de la iteración 2, tanto en el servidor como en el cliente. En cuanto al servidor, los test fueron sin problema, sin embargo con lo que respecta a la parte de cliente, hubo ciertas clases que no pasaron los test y por ende tuvieron que ser parcheadas. Una vez parcheadas pasaron los test sin ningún otro problema adicional.
+
+Dicho testing lo podemos encontrar aquí:
+
+  - [main_cliente/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/95f8323c6147d9205a9eed9e6d23dae502cebbab)
+  - [main_servidor/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/e65ced1cc8924daa633878f10fcfb7414abdaa7c)
+
+**Cliente:**
+![Imagen de WhatsApp 2024-12-04 a las 13 51 14_b3ed6ec0](https://github.com/user-attachments/assets/c959064a-0d01-4d72-9ca5-990434965dcd)
+
+**Servidor:**
+
