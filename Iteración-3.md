@@ -196,7 +196,10 @@ Dicho testing lo podemos encontrar aquí:
   - [main_servidor/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/e65ced1cc8924daa633878f10fcfb7414abdaa7c)
 
 **Cliente:**
-![Imagen de WhatsApp 2024-12-04 a las 13 51 14_b3ed6ec0](https://github.com/user-attachments/assets/c959064a-0d01-4d72-9ca5-990434965dcd)
+![Imagen de WhatsApp 2024-12-04 a las 13 51 14_b3ed6ec0](https://github.com/user-attachments/assets/c959064a-0d01-4d72-9ca5-990434965dcd)   
 
-**Servidor:**
+
+**Servidor:**  
+<img width="341" alt="Captura de pantalla 2024-12-04 a las 9 22 30" src="https://github.com/user-attachments/assets/de6a6c27-b521-4806-9ca5-dfd1e1af9c59">
+
 
