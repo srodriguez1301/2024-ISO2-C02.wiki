@@ -1,9 +1,9 @@
 # 📘 Bienvenidos al Proyecto de Ingeniería de Software II - Grupo C02
 
 <div align="center">
-  <img src="https://capman.es/sites/default/files/styles/large/public/images/centers/logos/logo_uclm_0.png?itok=vPHw4UqY" alt="Logo de la UCLM" width="250">
-  <h2>📘 Gestión de Metadatos MDX</h2>
+  <img src="https://capman.es/sites/default/files/styles/large/public/images/centers/logos/logo_uclm_0.png?itok=vPHw4UqY" alt="Logo de la UCLM" width="350">
 </div>
+
 
 ---
 
@@ -30,11 +30,11 @@
     </thead>
     <tbody>
       <tr><td>Sandra Rodríguez Sánchez-Gil</td><td>Coordinadora</td></tr>
-      <tr><td>Steven Tipantuña Aquieta</td><td>Analista</td></tr>
-      <tr><td>Raúl Mata Muela</td><td>Desarrollador</td></tr>
-      <tr><td>Álvaro Mozos Olmo</td><td>Tester</td></tr>
-      <tr><td>Alonso Zamora Zamora</td><td>Desarrollador</td></tr>
-      <tr><td>Manuel Villanueva Alises</td><td>Documentador</td></tr>
+      <tr><td>Raúl Mata Muela</td><td>Experto en Git</td></tr>
+      <tr><td>Álvaro Mozos Olmo</td><td>Experto en Git</td></tr>
+      <tr><td>Steven Tipantuña Aquieta</td><td>Experto en Maven</td></tr>
+      <tr><td>Alonso Zamora Zamora</td><td>Experto en Maven</td></tr>
+      <tr><td>Manuel Villanueva Alises</td><td>Secretario</td></tr>
     </tbody>
   </table>
 </div>
