@@ -1,39 +1,86 @@
-# 📘Bienvenidos a la Wiki del Proyecto de Ingeniería de Software II del Grupo C02📘
+# 📘 Bienvenidos al Proyecto de Ingeniería de Software II - Grupo C02
 
+<div align="center">
+  <img src="https://capman.es/sites/default/files/styles/large/public/images/centers/logos/logo_uclm_0.png?itok=vPHw4UqY" alt="Logo de la UCLM" width="250">
+  <h2>📘 Gestión de Metadatos MDX</h2>
+</div>
 
-<p align="center">
-  <img src="https://capman.es/sites/default/files/styles/large/public/images/centers/logos/logo_uclm_0.png?itok=vPHw4UqY" alt="Logo de la UCLM">
-</p>
+---
 
+## 🔍 Navega por nuestra Wiki
 
-### 👥 Miembros del Proyecto
+<div align="center">
+  <a href="#👥-miembros-del-proyecto"><img src="https://img.shields.io/badge/Miembros%20del%20Equipo-🧑‍💻-blue?style=for-the-badge"></a>
+  <a href="#🔧-tecnologías-utilizadas-en-el-proyecto"><img src="https://img.shields.io/badge/Tecnologías%20Usadas-🛠️-brightgreen?style=for-the-badge"></a>
+  <a href="#📂-contenido-de-nuestra-wiki"><img src="https://img.shields.io/badge/Contenido%20Wiki-📂-orange?style=for-the-badge"></a>
+  <a href="#🔗-enlaces-a-nuestros-documentos-y-recursos"><img src="https://img.shields.io/badge/Recursos%20&%20Documentos-🔗-purple?style=for-the-badge"></a>
+</div>
 
-* Sandra Rodríguez Sánchez-Gil
-* Steven Tipantuña Aquieta
-* Raúl Mata Muela
-* Álvaro Mozos Olmo
-* Alonso Zamora Zamora
-* Manuel Villanueva Alises
+---
 
-### 🔧 Tecnologías Utilizadas en el Proyecto
+## 👥 Miembros del Proyecto
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th>👤 Nombre</th>
+        <th>🎯 Rol</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Sandra Rodríguez Sánchez-Gil</td><td>Coordinadora</td></tr>
+      <tr><td>Steven Tipantuña Aquieta</td><td>Analista</td></tr>
+      <tr><td>Raúl Mata Muela</td><td>Desarrollador</td></tr>
+      <tr><td>Álvaro Mozos Olmo</td><td>Tester</td></tr>
+      <tr><td>Alonso Zamora Zamora</td><td>Desarrollador</td></tr>
+      <tr><td>Manuel Villanueva Alises</td><td>Documentador</td></tr>
+    </tbody>
+  </table>
+</div>
 
-* Visual Paradigm 17.1
-* Microsoft Word
-* Microsoft Excel 
-* Eclipse 2022-09 (4.25.0)
-* Maven 3.9.9
+---
 
-### 📂 Contenido de Nuestra Wiki
-En esta wiki encontrarás toda la información esencial sobre el desarrollo de nuestra herramienta de gestión de metadatos MDX. Desde los análisis 
-iniciales y la planificación, hasta los elementos prácticos y teóricos que fundamentan su creación, cada apartado documenta nuestro recorrido en este proyecto.
+## 🔧 Tecnologías Utilizadas en el Proyecto
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th>🔨 Herramienta</th>
+        <th>📅 Versión</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Visual Paradigm</td><td>17.1</td></tr>
+      <tr><td>Microsoft Word</td><td>Office 2021</td></tr>
+      <tr><td>Microsoft Excel</td><td>Office 2021</td></tr>
+      <tr><td>Eclipse</td><td>2022-09 (4.25.0)</td></tr>
+      <tr><td>Maven</td><td>3.9.9</td></tr>
+    </tbody>
+  </table>
+</div>
 
-Hemos organizado un registro detallado del trabajo realizado, reflejando nuestro enfoque en cada fase del proyecto. La estructura facilita una consulta clara y accesible, brindando una visión completa de nuestro progreso y los métodos aplicados.
+---
 
+## 📂 Contenido de Nuestra Wiki
 
-### 🔗 Enlaces a Nuestros Proyectos
+📝 **¿Qué encontrarás aquí?**
+- **Introducción**: Objetivos y alcance del proyecto.
+- **Metodología**: Las fases y enfoques utilizados.
+- **Resultados y Conclusiones**: Una visión general del impacto del proyecto.
 
-* [Word Trabajo Teórico](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sandra_rodriguez15_alu_uclm_es/Documents/TrabajoTeorico_Iso2.docx?d=w07cd3dd945b6491a99427b32dcd11785&csf=1&web=1&e=iYIy0L)
-* [Excel Trabajo Teórico](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/alvaro_mozos_alu_uclm_es/Documents/Planificaci%C3%B3n.xlsx?d=w4edd444400b54ac99bf409f3f22611dd&csf=1&web=1&e=KFvJNS)
+---
 
+## 🔗 Enlaces a Nuestros Documentos y Recursos
 
-* [Excel Planificación Laboratorio](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/raul_mata_alu_uclm_es/Documents/Planificaci%C3%B3nLab%20v1.1.1.xlsx?d=w034aff75950b4fdeb3a3b4834feb48bd&csf=1&web=1&e=REqqgp)
+| 📄 Documento                          | 🔗 Enlace |
+|---------------------------------------|-----------|
+| **Trabajo Teórico (Word)**            | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sandra_rodriguez15_alu_uclm_es/Documents/TrabajoTeorico_Iso2.docx?d=w07cd3dd945b6491a99427b32dcd11785&csf=1&web=1&e=iYIy0L) |
+| **Planificación (Excel)**             | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/alvaro_mozos_alu_uclm_es/Documents/Planificaci%C3%B3n.xlsx?d=w4edd444400b54ac99bf409f3f22611dd&csf=1&web=1&e=KFvJNS) |
+| **Planificación Laboratorio (Excel)** | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/raul_mata_alu_uclm_es/Documents/Planificaci%C3%B3nLab%20v1.1.1.xlsx?d=w034aff75950b4fdeb3a3b4834feb48bd&csf=1&web=1&e=REqqgp) |
+
+---
+
+<div align="center">
+  <h3>✨ ¡Gracias por visitarnos! ✨</h3>
+  <img src="https://media.giphy.com/media/xUA7bdpLxQhsSQdyog/giphy.gif" alt="Líneas de código animadas" width="400">
+</div>
