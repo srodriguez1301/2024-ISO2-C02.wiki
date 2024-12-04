@@ -10,11 +10,12 @@
 ## 🔍 Navega por nuestra Wiki
 
 <div align="center">
-  <a href="#👥-miembros-del-proyecto"><img src="https://img.shields.io/badge/Miembros%20del%20Equipo-🧑‍💻-blue?style=for-the-badge"></a>
-  <a href="#🔧-tecnologías-utilizadas-en-el-proyecto"><img src="https://img.shields.io/badge/Tecnologías%20Usadas-🛠️-brightgreen?style=for-the-badge"></a>
-  <a href="#📂-contenido-de-nuestra-wiki"><img src="https://img.shields.io/badge/Contenido%20Wiki-📂-orange?style=for-the-badge"></a>
-  <a href="#🔗-enlaces-a-nuestros-documentos-y-recursos"><img src="https://img.shields.io/badge/Recursos%20&%20Documentos-🔗-purple?style=for-the-badge"></a>
+  <a href="#-miembros-del-proyecto"><img src="https://img.shields.io/badge/Miembros%20del%20Equipo-🧑‍💻-blue?style=for-the-badge"></a>
+  <a href="#-tecnologías-utilizadas-en-el-proyecto"><img src="https://img.shields.io/badge/Tecnologías%20Usadas-🛠️-brightgreen?style=for-the-badge"></a>
+  <a href="#-contenido-de-nuestra-wiki"><img src="https://img.shields.io/badge/Contenido%20Wiki-📂-orange?style=for-the-badge"></a>
+  <a href="#-enlaces-a-nuestros-documentos-y-recursos"><img src="https://img.shields.io/badge/Recursos%20&%20Documentos-🔗-purple?style=for-the-badge"></a>
 </div>
+
 
 ---
 
