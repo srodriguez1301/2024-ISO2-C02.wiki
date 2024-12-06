@@ -436,10 +436,14 @@ Hemos tenido un sobrecoste de 2 días en la iteración anterior.
 
 ## Terminar la Iteración 4
 
-Ya tenemos realiazada la fase de requisitos y analisis. Falta terminar las demás fases.
+Ya hemos completado las fases de requisitos y análisis. Aún queda por finalizar el resto de las fases.
 
 ---
 
 ## Continuar Trabajo Teórico 2
 
-Hemos avanzado bastante en el trabajo teórico. Los repositorios fuero creados para cada problema  y la elaboracion de estos problemas esta siendo realizada teniendo algunos prácticamente terminados a dia de hoy.
+Hemos avanzado considerablemente en el trabajo teórico. Se han creado repositorios individuales para cada problema, y su desarrollo está en marcha, con algunos de ellos prácticamente finalizados. 
+
+Vamos muy bien con los tiempos y seguiremos así.
+
+---
