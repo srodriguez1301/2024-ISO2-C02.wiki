@@ -13,6 +13,7 @@
 | [6º](#-6º-acta) | **Acabar Iteración 0 y Seguir con Iteración 1**  | 🗓️ 17/11/2024  |
 | [7º](#-7º-acta) | **Preparar Implementación Maven y Trabajo Teórico** | 🗓️ 23/11/2024  |
 | [8º](#-8º-acta) | **Empezar la Iteración 3**                       | 🗓️ 28/11/2024  |
+| [9º](#-9º-acta) | **Empezar la Iteración 4**                       | 🗓️ 06/12/2024  |
 
 </div>
 
@@ -418,3 +419,27 @@ Hemos tenido un sobrecoste de 2 días en la iteración anterior.
 - Progresaremos con los repositorios del trabajo teórico.  
 
 ---
+
+# 📑 9º Acta
+### **📌 Título:** Realizar la Iteración 4
+
+**Fecha:** 🗓️ 06/12/2024  
+
+## **👥 Asistencia:**  
+✔️ Todos  
+
+## **📋 Detalles:**  
+- **⏳ Duración:** 1 Hora (de 10:00 a 11:00).  
+- **💻 Plataforma:** Teams  
+
+---
+
+## Terminar la Iteración 4
+
+Ya tenemos realiazada la fase de requisitos y analisis. Falta terminar las demás fases.
+
+---
+
+## Continuar Trabajo Teórico 2
+
+Hemos avanzado bastante en el trabajo teórico. Los repositorios fuero creados para cada problema  y la elaboracion de estos problemas esta siendo realizada teniendo algunos prácticamente terminados a dia de hoy.
