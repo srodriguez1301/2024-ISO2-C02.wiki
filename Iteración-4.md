@@ -102,6 +102,33 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
+Realizado por: Raúl y Steven (08/12/2024)
+
+## Cliente - Definir dominio de datos
+
+* **Usuario:** Representa al usuario del programa.
+* **InterfazUsuario:** Representa las pestañas que manejara el usuario.
+* **ValidadorLocal:** Es la clase encargada de validar los datos.
+* **ManejadorSolicitudes:** Es la clase encargada de enviar el dominio y obtener la lista de ellos.
+* **Dominio:** La clase Dominio representa un grupo o categoría en la que se pueden organizar y gestionar los activos de datos. Su función principal es encapsular información y funcionalidades relacionadas con los dominios en el sistema.
+* **Activo:** La clase Activo representa un elemento específico (como un archivo, un dataset o un recurso) que se puede asignar a un dominio. Esencialmente, es un recurso que pertenece a uno o varios dominios.
+
+
+![Cliente](https://github.com/user-attachments/assets/fb264ed6-c5e3-430e-bafd-25a73c62a7f6)
+
+## Servidor - Definir dominio de datos
+
+A parte de las clases de dominio tenemos:
+
+* **InterfazCrearUsuario:** Es la clase encargada de enviar el Dominio.
+* **InterfazCrearServidor:** Permite registrar, actualizar y eliminar dominios de datos en la base de datos.  Validar que los dominios de datos cumplan con las reglas de negocio. Asignar activos de dominios y proporcionar información estructurada de los dominios y sus activos al cliente.
+
+![Servidor](https://github.com/user-attachments/assets/5344f5b8-77ac-45b0-b442-56b4119ba5db)
+
+
+
+
+
 # 🛠️ Implementación
 
 # 🌐 Testing
