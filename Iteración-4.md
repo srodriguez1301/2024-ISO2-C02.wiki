@@ -128,7 +128,27 @@ A parte de las clases de dominio tenemos:
 
 
 
-
 # 🛠️ Implementación
+
+- Realizado por: Raúl y Steven (09/12/2024)
+
+Estas ramas forman parte de la Iteración 3 del proyecto y se enfocan en expandir la funcionalidad del sistema con respecto a la gestión de permisos y el uso compartido de datos.
+
+El código está disponible las siguientes ramas:
+
+Esta rama está destinada al desarrollo de las funcionalidades necesarias para gestionar el intercambio de datos y permisos desde el lado del cliente.
+
+- [main_cliente/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/b9a792de67f6f808a22948eda6f510bfd00a6af7)
+
+![image](https://github.com/user-attachments/assets/bff04028-0d51-4df0-8226-824a22e2916b)
+
+Rama dedicada a la implementación en el servidor, asegurando un control robusto de accesos, manejo de solicitudes de permisos y sincronización con el cliente.
+
+- [main_servidor/gestionar-uso-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/58981a1b87d66e8e0a0a9238abd2c8e23e7777c9)
+
+![image](https://github.com/user-attachments/assets/b8e2b187-c0ce-4aa8-bd53-20887bbb7133)
+
+
+
 
 # 🌐 Testing
