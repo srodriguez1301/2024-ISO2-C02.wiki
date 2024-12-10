@@ -159,7 +159,7 @@ Hemos realizado el testing de la iteración 4, todos los test han pasado correct
 
 El testing se encuentra aqui:
 
-  - [main_cliente/definir-dominios-datos]()
+  - [main_cliente/definir-dominios-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/917cf4b5b7b97bad251368bc76f5332a7ef7080e)
   - [main_servidor/definir-dominios-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/b0843ffdfd03b13e9d73d13a478d6013a3ce4a47)
 
 **Cliente:**
