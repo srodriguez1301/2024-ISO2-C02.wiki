@@ -152,3 +152,20 @@ Rama dedicada a la implementación en el servidor, asegurando un control robusto
 
 
 # 🌐 Testing
+
+Realizado por: Álvaro y Manuel (10/12/2024)
+
+Hemos realizado el testing de la iteración 4, todos los test han pasado correctamente tanto de el servidor como de el cliente
+
+El testing se encuentra aqui:
+
+  - [main_cliente/definir-dominios-datos]()
+  - [main_servidor/definir-dominios-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/b0843ffdfd03b13e9d73d13a478d6013a3ce4a47)
+
+**Cliente:**
+
+**Servidor:**  
+<img width="341" alt="tests" src="https://github.com/user-attachments/assets/d5c61099-c50e-46ad-bc83-6aa8ca2c36a5">
+
+
+
