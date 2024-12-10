@@ -163,6 +163,7 @@ El testing se encuentra aqui:
   - [main_servidor/definir-dominios-datos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/b0843ffdfd03b13e9d73d13a478d6013a3ce4a47)
 
 **Cliente:**
+![image](https://github.com/user-attachments/assets/82477a78-7c21-49c2-97f5-c8d3f917a6cb)
 
 **Servidor:**  
 <img width="341" alt="tests" src="https://github.com/user-attachments/assets/d5c61099-c50e-46ad-bc83-6aa8ca2c36a5">
