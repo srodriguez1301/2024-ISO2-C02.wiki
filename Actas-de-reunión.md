@@ -14,6 +14,7 @@
 | [7º](#-7º-acta) | **Preparar Implementación Maven y Trabajo Teórico** | 🗓️ 23/11/2024  |
 | [8º](#-8º-acta) | **Empezar la Iteración 3**                       | 🗓️ 28/11/2024  |
 | [9º](#-9º-acta) | **Empezar la Iteración 4**                       | 🗓️ 06/12/2024  |
+| [10º](#-10º-acta) | **Empezar la Iteración 5**                       | 🗓️ 11/12/2024  |
 
 </div>
 
@@ -451,7 +452,7 @@ Vamos muy bien con los tiempos y seguiremos así.
 # 📑 10º Acta
 ### **📌 Título:** Realizar la Iteración 5
 
-**Fecha:** 🗓️ 12/12/2024  
+**Fecha:** 🗓️ 11/12/2024  
 
 ## **👥 Asistencia:**  
 ✔️ Todos  
@@ -464,4 +465,4 @@ Vamos muy bien con los tiempos y seguiremos así.
 
 ## Terminar la Iteración 5
 
-Hoy tenemos que empezar la quinta iteración.
+Hoy tenemos que empezar la quinta iteración. La elaboracion se ira realizando conforme a la planificación.
