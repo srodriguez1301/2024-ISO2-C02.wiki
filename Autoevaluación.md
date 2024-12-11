@@ -12,6 +12,10 @@ En este espacio encontraréis:
 
 # Diario
 
+A lo largo de nuestro proyecto hemos ido teniendo que realizar numerosos cambios con respecto a nuestro planteamiento inicial, todos estos cambios vienen recogidos en el apartado de **Plan de Errores** que se encuentra disponible en la página **Trazabilidad** 
+
+[Enlace directo a nuestro plan de errores](https://github.com/srodriguez1301/2024-ISO2-C02/wiki/Trazabilidad#plan-de-errores)
+
 # Grupo
 
 # Individual
