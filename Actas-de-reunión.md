@@ -447,3 +447,21 @@ Hemos avanzado considerablemente en el trabajo teórico. Se han creado repositor
 Vamos muy bien con los tiempos y seguiremos así.
 
 ---
+
+# 📑 10º Acta
+### **📌 Título:** Realizar la Iteración 5
+
+**Fecha:** 🗓️ 12/12/2024  
+
+## **👥 Asistencia:**  
+✔️ Todos  
+
+## **📋 Detalles:**  
+- **⏳ Duración:** 1 Hora (de 09:00 a 10:00).  
+- **💻 Plataforma:** Teams  
+
+---
+
+## Terminar la Iteración 5
+
+Hoy tenemos que empezar la quinta iteración.
