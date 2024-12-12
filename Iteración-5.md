@@ -110,13 +110,24 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 # 📜 Diseño
 
 ## Cliente - Crear Metadatos de negocio, técnicos y operativos
+
+* **Interfaz:** Clase encargada de solicitar los metadatos, mostrar los errores de validación y la vista previa.
+* **ValidadorLocal:** Verifica la consistencia y valida los campos obligatorios
+* **ManejadorDeSolicitudes:** Envia las solicitudes y maneja los errores del servidor.
+* **Respuesta Servidor:** Modela la información devuelta por el servidor tras procesar una solicitud. Actúa como una representación local de la respuesta para que el sistema pueda interpretarla y tomar decisiones basadas en ella.
+* **Usuario:** Representa a la persona o entidad que interactúa con el sistema para crear, modificar, y gestionar metadatos.**
+* **Metadato:** Representa la información estructurada que el usuario crea y gestiona. Es la entidad principal que se manipula en el sistema**
+
 ![Cliente](https://github.com/user-attachments/assets/9548b4ca-af24-4d65-b8a9-e7261adead64)
 
 
 
 ## Servidor - Crear Metadatos de negocio, técnicos y operativos
-![Servidor](https://github.com/user-attachments/assets/beec2776-7958-438b-84fc-fee7e06231a6)
 
+* **InterfazCrearUsuario:** Envia el usuario y los metadatos.
+* **InterfazCrearServidor:** Esta clase se encarga de verificar los metadatos, guardar los metadatos, registrar cambios, informar al cliente y clasificar metadatos.
+
+![Servidor](https://github.com/user-attachments/assets/beec2776-7958-438b-84fc-fee7e06231a6)
 
 
 # 🛠️ Implementación
