@@ -109,6 +109,16 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
+## Cliente - Crear Metadatos de negocio, técnicos y operativos
+![Cliente](https://github.com/user-attachments/assets/9548b4ca-af24-4d65-b8a9-e7261adead64)
+
+
+
+## Servidor - Crear Metadatos de negocio, técnicos y operativos
+![Servidor](https://github.com/user-attachments/assets/beec2776-7958-438b-84fc-fee7e06231a6)
+
+
+
 # 🛠️ Implementación
 
 # 🌐 Testing
