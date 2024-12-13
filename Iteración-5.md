@@ -155,3 +155,18 @@ Rama dedicada a la implementación en el servidor, asegurando un control robusto
 ![image](https://github.com/user-attachments/assets/34228296-af60-4736-8a3c-7726d7f4d6b7)
 
 # 🌐 Testing
+
+Realizado por: Álvaro y Manuel (13/12/2024)
+
+Hemos realizado el testing de la iteración 5, todos los test han pasado correctamente tanto de el servidor como de el cliente. Con respecto al cliente hemos de de decir que para que corriesen los test hemos tenido que corregir errores de sintaxis que había por la generación de código del visual.
+
+El testing se encuentra aquí:
+
+  - [main_cliente/crear-metadatos]()
+  - [main_servidor/crear-metadatos]()
+
+**Cliente:**
+![Imagen de WhatsApp 2024-12-13 a las 17 56 47_4b62a74e](https://github.com/user-attachments/assets/ce83ada2-d2f2-4b90-a286-0b84a4eba92d)
+
+**Servidor:**  
+<img width="341" alt="tests" src="https://github.com/user-attachments/assets/d5c61099-c50e-46ad-bc83-6aa8ca2c36a5">
