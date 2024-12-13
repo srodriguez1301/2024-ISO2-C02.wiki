@@ -169,3 +169,5 @@ El testing se encuentra aquí:
 ![Imagen de WhatsApp 2024-12-13 a las 17 56 47_4b62a74e](https://github.com/user-attachments/assets/ce83ada2-d2f2-4b90-a286-0b84a4eba92d)
 
 **Servidor:**  
+<img width="346" alt="Captura de pantalla 2024-12-13 a las 19 52 26" src="https://github.com/user-attachments/assets/dff02f94-378f-429e-acda-7dd71235ed8f" />
+
