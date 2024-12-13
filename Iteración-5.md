@@ -109,6 +109,8 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
+- Realizado por: Raúl y Steven (12/12/2024)
+
 ## Cliente - Crear Metadatos de negocio, técnicos y operativos
 
 * **Interfaz:** Clase encargada de solicitar los metadatos, mostrar los errores de validación y la vista previa.
