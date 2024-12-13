@@ -132,4 +132,24 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 🛠️ Implementación
 
+
+
+- Realizado por: Raúl y Steven (13/12/2024)
+
+Estas ramas forman parte de la Iteración 5 del proyecto y se enfocan en expandir la funcionalidad del sistema con respecto a la gestión de permisos y el uso compartido de datos.
+
+El código está disponible las siguientes ramas:
+
+Esta rama está destinada al desarrollo de las funcionalidades necesarias para gestionar el intercambio de datos y permisos desde el lado del cliente.
+
+- [main_cliente/crear-metadatos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/397d046b351e0760f4a2ac017ce6e5751df908ae)
+
+![image](https://github.com/user-attachments/assets/f6db0693-eeef-4f58-91d9-23fc59958a0c)
+
+Rama dedicada a la implementación en el servidor, asegurando un control robusto de accesos, manejo de solicitudes de permisos y sincronización con el cliente.
+
+- [main_servidor/crear-metadatos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/2fa5de12f234b62ed4ff7d188b31f4971f252c4a)
+
+![image](https://github.com/user-attachments/assets/34228296-af60-4736-8a3c-7726d7f4d6b7)
+
 # 🌐 Testing
