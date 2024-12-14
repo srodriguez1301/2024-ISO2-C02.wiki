@@ -15,7 +15,7 @@
 | [8º](#-8º-acta) | **Empezar la Iteración 3**                       | 🗓️ 28/11/2024  |
 | [9º](#-9º-acta) | **Empezar la Iteración 4**                       | 🗓️ 06/12/2024  |
 | [10º](#-10º-acta) | **Empezar la Iteración 5**                       | 🗓️ 11/12/2024  |
-| [11º](#-11º-acta) | **Empezar la Iteración 5y y terminar el TT2**                       | 🗓️ 11/12/2024  |
+| [11º](#-11º-acta) | **Empezar la Iteración 6 y terminar el TT2**                       | 🗓️ 11/12/2024  |
 
 </div>
 
