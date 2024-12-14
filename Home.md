@@ -81,6 +81,14 @@
 
 ---
 
+## 🔗 Enlaces a Nuestros Repositorios.
+
+En este apartado se encuentran los enlaces directos a los repositorios de los problemas del segundo trabajo teórico.
+
+[Enlace al Problema 1](https://github.com/srodriguez1301/2024-ISO2-C02-Testing-P1)
+[Enlace al Problema 2](https://github.com/alvaromozos12/ISO2-2024-C02-Testing-P2)
+[Enlace al Problema 3](https://github.com/Manuel-Villanueva-Alises/ISO2-2024-C02-Testing-P3)
+
 <div align="center">
   <h3>✨ ¡Gracias por visitarnos! ✨</h3>
   <img src="https://media.giphy.com/media/xUA7bdpLxQhsSQdyog/giphy.gif" alt="Líneas de código animadas" width="400">
