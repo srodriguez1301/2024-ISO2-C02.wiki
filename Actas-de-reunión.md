@@ -15,6 +15,7 @@
 | [8º](#-8º-acta) | **Empezar la Iteración 3**                       | 🗓️ 28/11/2024  |
 | [9º](#-9º-acta) | **Empezar la Iteración 4**                       | 🗓️ 06/12/2024  |
 | [10º](#-10º-acta) | **Empezar la Iteración 5**                       | 🗓️ 11/12/2024  |
+| [11º](#-11º-acta) | **Empezar la Iteración 5y y terminar el TT2**                       | 🗓️ 11/12/2024  |
 
 </div>
 
@@ -466,3 +467,35 @@ Vamos muy bien con los tiempos y seguiremos así.
 ## Terminar la Iteración 5
 
 Hoy tenemos que empezar la quinta iteración. La elaboracion se ira realizando conforme a la planificación.
+
+# 📑 11º Acta.
+### **📌 Título:** Realizar la Iteración 6 y el testing del 2º Trabajo Teórico
+
+**Fecha:** 🗓️ 14/12/2024  
+
+## **👥 Asistencia:**  
+✔️ Todos.  
+
+## **📋 Detalles:**  
+- **⏳ Duración:** 2 Horas (de 13:00 a 15:00).  
+- **💻 Plataforma:** Teams
+
+En esta reunión nos hemos centrado en reunir requisitos y avanzar en el primer trabajo teórico. 
+
+---
+
+## Empezar la Iteración 6.
+
+Hoy empezaremos la iteración nº6, esta es la última iteración que tenemos planificado realizar en este proyecto.
+
+---
+
+## Realizar Test del Segundo Trabajo Teórico.
+
+Tenemos que realizar los test del código implementado en el trabajo teórico en cada uno de nuestros repositorios.
+
+## Realizar Autoevaluación.
+
+Cuando terminemos la iteración nº6 haremos nuestra autoevaluación de la asignatura.
+
+---
