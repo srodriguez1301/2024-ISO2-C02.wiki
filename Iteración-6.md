@@ -110,6 +110,29 @@ Se han elaborado los Diagramas de Clases de Análisis, los cuales incluyen las s
 
 # 📜 Diseño
 
+- Realizado por: Raúl y Steven (15/12/2024)
+
+## Cliente - Documentar procesos de negocios.
+
+* **UsuarioController:** Coordina la interacción del usuario con la aplicación.
+* **ValidadorLocal:** Validar datos antes de enviarlos al servidor.
+* **PantallaDocumentacion:** Proporcionar la interfaz gráfica para la documentación.
+* **ManejadorSolicitudes:** Gestionar la comunicación entre el cliente y el servidor.
+* **Usuario:** Representar al usuario del sistema.
+* **Docuemento:** Representar un proceso documentado.
+* **ProcesoNegocio:** Modelar los procesos específicos que se documentan.
+* **HistorialVersiones:** Registrar los cambios en la documentación.
+
+![Cliente](https://github.com/user-attachments/assets/9ef484e9-9faf-483a-a545-c678c0c18929)
+
+## Servidor - Documentar procesos de negocios.
+
+* **InterfazCrearUsuario:** Esta clase se encarga de enviar los datos al servidor.
+* **InterfazCrearServidor:** Esta clase se encargará de interactuar con el servidor para cumplir con los requisitos funcionales especificados, gestionando las operaciones de almacenamiento, validación, control de versiones, búsqueda y generación de reportes.
+
+![Servidor](https://github.com/user-attachments/assets/fb8b7126-b83c-4cdd-ae6d-58d69bf2fdd4)
+
+
 # 🛠️ Implementación
 
 # 🌐 Testing
