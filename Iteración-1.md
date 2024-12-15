@@ -20,19 +20,18 @@ Realizado por: Alonso y Sandra (18/11/2024)
 
 2. El cliente presenta un formulario con los campos necesarios: nombre del activo, tipo, descripción, ubicación, relaciones con otros activos, etc.
 
-1. El usuario ingresa la información de los activos y selecciona "Enviar".
+3. El usuario ingresa la información de los activos y selecciona "Enviar".
 
-1. El cliente valida localmente los datos (campos requeridos y formatos).
+4. El cliente valida localmente los datos (campos requeridos y formatos).
 
-1. Los datos se envían al servidor.
+5. Los datos se envían al servidor.
 
-1. El cliente espera la respuesta del servidor.
+6. El cliente espera la respuesta del servidor.
 
 **Flujos alternativos:**
-1. Si el usuario omite campos obligatorios, el cliente muestra un mensaje de error y no permite enviar el formulario
+1. Si el usuario omite campos obligatorios, el cliente muestra un mensaje de error y no permite enviar el formulario.
 
-1. Si el servidor devuelve un error de procesamiento (e.g., datos duplicados), el cliente informa al usuario y permite corregir los datos ingresados.
-
+2. Si el servidor devuelve un error de procesamiento (e.g., datos duplicados), el cliente informa al usuario y permite corregir los datos ingresados.
 
 
 
@@ -53,16 +52,16 @@ Realizado por: Alonso y Sandra (18/11/2024)
 
 2. Valida los datos recibidos.
 
-1. Almacena los activos en la base de datos.
+3. Almacena los activos en la base de datos.
 
-1. Genera el mapa de activos en formato visual, considerando las relaciones y dependencias entre los activos.
+4. Genera el mapa de activos en formato visual, considerando las relaciones y dependencias entre los activos.
 
-1. Devuelve al cliente un resumen del mapa, incluyendo el identificador único del mapa y su representación gráfica.
+5. Devuelve al cliente un resumen del mapa, incluyendo el identificador único del mapa y su representación gráfica.
 
 **Flujos alternativos:**
 1. Si los datos están incompletos o tienen errores de formato, el servidor devuelve un mensaje de error con detalles.
 
-1. Si el tamaño de los datos excede los límites permitidos, el servidor rechaza la solicitud e informa al cliente.
+2. Si el tamaño de los datos excede los límites permitidos, el servidor rechaza la solicitud e informa al cliente.
 
 
 
@@ -131,37 +130,37 @@ El 3 de noviembre se realizó la planificación sobre este apartado. Debido a pr
 
 
 # Implementación
-Realizado por: Raul y Steven (23/11/2024)
-A partir de los diagramas realizados en la iteración anterior mediante la herramienta VisualParadigm se generarán las clases automaticamente con una estructura de codigo. 
+Realizado por: Raúl y Steven (23/11/2024)
+A partir de los diagramas realizados en la iteración anterior mediante la herramienta VisualParadigm se generarán las clases automáticamente con una estructura de código.
 
-Nuestro código respecto a el servidor esta disponible en:
+El código del servidor está disponible en:
 - [main_servidor/mapear_información](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/mapear_informacion)
 
-Nuestro código respecto a el cliente esta disponible en:
+El código del cliente está disponible en:
 - [main_cliente/mapear-información](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/mapear-informacion)
 
 *Estamos teniendo algunos problemas con el código, por tanto, aún nos falta realizar el código.*
 
-Al final, hemos resuelto los problemas con el codigo y con maven. Todo se ha trazado en el control de versiones donde se encuentran los dos commits de servidor y cliente.
+Al final, hemos resuelto los problemas con el código y con Maven. Todo se ha trazado en el control de versiones donde se encuentran los dos commits de servidor y cliente.
 
-Tenemos un leve retraso en la It1 y por ende empezaremos la It2 mas tarde.
+Llevamos un leve retraso en la It1 y por ende empezaremos la It2 mas tarde.
 
 # Testing
 Realizado por: Álvaro y Manuel(23/11/2024)
 
-Hemos ya resuelto todos los problemas sobre maven y la gestion de proyectos en Eclipse. Tenemos un retraso en el Testing y Implementación por lo cual los dos tienen la misma fecha y estan fuera de la planificación inicial.  
+Ya hemos resuelto los problemas relacionados con Maven y la gestión de proyectos en Eclipse. Tenemos un retraso en el Testing y Implementación por lo cual los dos tienen la misma fecha y están fuera de la planificación inicial.  
 
-Hoy dia 23/11 ya tenemos una idea general de como se estructuran los proyectos maven y como vamos a usar la ramas.
+Hoy, 23/11, ya tenemos una idea general de cómo estructurar los proyectos Maven y cómo usaremos las ramas.
 
-En testing tambien hemos realizado servidor y cliente, esta disponible aqui:
+En la sección de Testing, también hemos trabajado en el servidor y cliente. Está disponible aquí:
 - [main_servidor/mapear_información](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_servidor/mapear_informacion)
 - [main_cliente/mapear-información](https://github.com/srodriguez1301/2024-ISO2-C02/tree/main_cliente/mapear-informacion)
 
-Hemos corrido los test en Junit y estos han sido los resultado finales de cada clase: 
+Hemos ejecutado las pruebas en JUnit y estos han sido los resultados finales de cada clase: 
 > **Cliente:**
 <img width="339" alt="Captura de pantalla 2024-11-23 a las 19 19 13" src="https://github.com/user-attachments/assets/5af05deb-d5c9-4187-9dd0-05f16dfa9383">   
  
 > **Servidor:** 
 <img width="343" alt="Captura de pantalla 2024-11-23 a las 19 48 12" src="https://github.com/user-attachments/assets/0609e671-bc31-4fc4-b5f8-cc336c33fc15">   
 
-- Por último, también hemos añadido los 2 commits a la sección de control de versiones en el apartado en la wiki de trazabilidad.
+- Por último, también hemos añadido los 2 commits a la sección de control de versiones en el apartado de la wiki de trazabilidad.
