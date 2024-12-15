@@ -14,7 +14,10 @@
   <a href="#-tecnologías-utilizadas-en-el-proyecto"><img src="https://img.shields.io/badge/Tecnologías%20Usadas-🛠️-brightgreen?style=for-the-badge"></a>
   <a href="#-contenido-de-nuestra-wiki"><img src="https://img.shields.io/badge/Contenido%20Wiki-📂-orange?style=for-the-badge"></a>
   <a href="#-enlaces-a-nuestros-documentos-y-recursos"><img src="https://img.shields.io/badge/Recursos%20&%20Documentos-🔗-purple?style=for-the-badge"></a>
+  <a href="#-enlaces-a-nuestros-repositorios"><img src="https://img.shields.io/badge/Repositorios-📦-red?style=for-the-badge"></a>
 </div>
+
+
 
 
 ---
@@ -81,7 +84,7 @@
 
 ---
 
-## 🔗 Enlaces a Nuestros Repositorios.
+## 🔗 Enlaces a Nuestros Repositorios
 
 En este apartado se encuentran los enlaces directos a los repositorios de los problemas del segundo trabajo teórico.
 
