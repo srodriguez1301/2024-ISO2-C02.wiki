@@ -166,3 +166,7 @@ El testing se encuentra aquí:
   - [main_cliente/crear-metadatos]()
   - [main_servidor/crear-metadatos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/d9d8c8f3aea15c7c0aa5797ba38d8a518668d022)
 
+**Cliente:**
+
+**Servidor:**  
+<img width="342" alt="Captura de pantalla 2024-12-16 a las 17 35 35" src="https://github.com/user-attachments/assets/2cad7781-26a9-4e24-90aa-e3dfe860cc48" />
