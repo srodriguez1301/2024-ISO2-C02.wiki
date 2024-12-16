@@ -28,12 +28,12 @@ A lo largo de nuestro proyecto hemos ido teniendo que realizar numerosos cambios
 
 ## Raúl
 
-## Nota estimada: 7  
+### Nota estimada: 7  
 Considero que nuestra calificación final será un **7**. Este puntaje refleja nuestro esfuerzo constante, la evolución positiva durante el desarrollo del trabajo y nuestra capacidad para superar los desafíos que enfrentamos.
 
 ---
 
-## 🛠️ Evolución del Trabajo  
+### 🛠️ Evolución del Trabajo  
 
 Hemos experimentado un progreso notable a lo largo del proyecto, pasando de un inicio complicado a una mejor comprensión y desempeño. Al principio, nos costó entender el funcionamiento del laboratorio y ajustarnos a sus requisitos, pero con el tiempo logramos adaptarnos y tomar el control de las actividades.
 
