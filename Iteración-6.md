@@ -163,8 +163,8 @@ Hemos realizado el ultimo testing, hemos tenido problemas al probar el servidor 
 
 El testing se encuentra aquí:
 
-  - [main_cliente/crear-metadatos]()
-  - [main_servidor/crear-metadatos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/d9d8c8f3aea15c7c0aa5797ba38d8a518668d022)
+  - [main_cliente/documentar-procesos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/764c2813327215ab20cfdb11781659e03c6c0119)
+  - [main_servidor/documentar-procesos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/d9d8c8f3aea15c7c0aa5797ba38d8a518668d022)
 
 **Cliente:**
 ![image](https://github.com/user-attachments/assets/a5b0e3d9-353f-4806-9aa9-eff8d99a3b0d)
