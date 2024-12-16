@@ -159,7 +159,7 @@ Rama dedicada a la implementación en el servidor, asegurando un control robusto
 
 Realizado por: Álvaro y Manuel (16/12/2024)
 
-Hemos realizado el ultimo testing, hemos tenido problemas al probar el servidor ya que habia operaciones de almacenamiento y otros tests daban error también pero hemos solucionado todo.
+Hemos realizado el ultimo testing, hemos tenido problemas al probar el servidor ya que habia operaciones de almacenamiento y otros tests daban error también pero hemos solucionado todo. En cuanto al cliente, los test han ido a la perfección y no ha hecho falta ninguna corrección.
 
 El testing se encuentra aquí:
 
