@@ -134,7 +134,7 @@ Los fundamentos teóricos son clave para entender el propósito de las herramien
 Estudiar y relacionar los conceptos teóricos vistos en clase con los ejercicios prácticos.
 Entender cómo se aplican los modelos y paradigmas en los proyectos.
 
-💡 Tip: Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.
+**💡 Tip: Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.**
 
 3. Presta atención a los ejercicios realizados en clase
 Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprendido. Son una referencia valiosa para tareas futuras, como exámenes o proyectos.
@@ -142,7 +142,7 @@ Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprend
 Participa activamente en clase y toma notas detalladas.
 Si encuentras dificultades, no dudes en preguntar. Resolver dudas en el momento es más efectivo que hacerlo después.
 
-💡 Consejo: Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante.
+**💡 Tip: Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante.**
 
 4. No dejes todo para el final
 La gestión del tiempo es esencial para evitar el estrés y garantizar un trabajo de calidad.
