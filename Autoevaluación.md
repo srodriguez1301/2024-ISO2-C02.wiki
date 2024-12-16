@@ -150,7 +150,7 @@ La gestión del tiempo es esencial para evitar el estrés y garantizar un trabaj
 Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega y exámenes.
 Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.
 
-**⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Trello o Notion para mantener un control efectivo de tus responsabilidades y plazos.**
+**⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Excel o cualquier otro tipo de calendario para llevar un orden en tus interaciones, esto también lo puedes aplicar a la teoría o a otras asignaturas.**
 
 ## 🎯 En Resumen
 
