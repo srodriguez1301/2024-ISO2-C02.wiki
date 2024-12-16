@@ -47,7 +47,7 @@ El cambio de calendario marcó un antes y un después en nuestro enfoque. Este c
 
 ---
 
-## ✅ Resultados Obtenidos  
+### ✅ Resultados Obtenidos  
 A pesar de los desafíos iniciales, logramos completar todas las iteraciones planificadas al inicio del proyecto. Esto refleja:  
 1. **Determinación y esfuerzo:** Supimos redimirnos de los errores iniciales y aprovechar mejor los recursos disponibles.  
 2. **Eficiencia:** Nuestro trabajo progresó significativamente a medida que entendíamos las dinámicas del laboratorio.  
@@ -55,7 +55,7 @@ A pesar de los desafíos iniciales, logramos completar todas las iteraciones pla
 
 ---
 
-## 🏁 Conclusión  
+### 🏁 Conclusión  
 Aunque enfrentamos algunas dificultades al inicio, hemos crecido como equipo y alcanzado un desempeño sólido. Creemos que este esfuerzo justifica nuestra calificación estimada de **7**. Este proyecto nos ha dejado aprendizajes valiosos en términos de organización, adaptación y trabajo colaborativo que sin duda serán útiles en el futuro.
 
 ## Sandra
