@@ -123,12 +123,12 @@ En general, la experiencia es enriquecedora y proporciona herramientas valiosas 
 
 Este documento tiene como objetivo proporcionarte recomendaciones prácticas para aprovechar al máximo las clases y los laboratorios. Sigue estas sugerencias y estarás mejor preparado/a para afrontar los retos académicos.
 
-🛠️ Aspectos Técnicos
+## 🛠️ Aspectos Técnicos
 
-1. Domina Maven
+- 1. Domina Maven
 Durante las prácticas, se hace un uso intensivo de Maven, una herramienta crucial para la construcción y gestión de proyectos.
 
-2. Conoce los conceptos teóricos
+- 2. Conoce los conceptos teóricos
 Los fundamentos teóricos son clave para entender el propósito de las herramientas y las prácticas de laboratorio. Asegúrate de:
 
 Estudiar y relacionar los conceptos teóricos vistos en clase con los ejercicios prácticos.
@@ -136,7 +136,7 @@ Entender cómo se aplican los modelos y paradigmas en los proyectos.
 
 **💡 Tip: Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.**
 
-3. Presta atención a los ejercicios realizados en clase
+- 3. Presta atención a los ejercicios realizados en clase
 Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprendido. Son una referencia valiosa para tareas futuras, como exámenes o proyectos.
 
 Participa activamente en clase y toma notas detalladas.
@@ -144,21 +144,19 @@ Si encuentras dificultades, no dudes en preguntar. Resolver dudas en el momento 
 
 **💡 Tip: Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante.**
 
-4. No dejes todo para el final
+- 4. No dejes todo para el final
 La gestión del tiempo es esencial para evitar el estrés y garantizar un trabajo de calidad.
 
 Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega y exámenes.
 Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.
 
-⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Trello o Notion para mantener un control efectivo de tus responsabilidades y plazos.
+**⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Trello o Notion para mantener un control efectivo de tus responsabilidades y plazos.**
 
-🎯 En Resumen
+##🎯 En Resumen
 
 Domina las herramientas técnicas: Dedica tiempo a comprender el uso de herramientas como Maven.
 Refuerza los conceptos teóricos: La teoría es el complemento indispensable de la práctica.
 Sé constante con los ejercicios: Participa activamente y toma notas en clase.
 Gestiona tu tiempo: Planifica tus tareas y evita procrastinar para mantener el control sobre tu trabajo.
-
-🚀 ¡A por un gran año académico!
 
 Si aplicas estas recomendaciones, estarás mejor preparado/a para los retos que vengan. Recuerda que la constancia y la organización son la clave del éxito. 🎓
