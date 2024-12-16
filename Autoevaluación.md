@@ -152,7 +152,7 @@ Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.
 
 **⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Trello o Notion para mantener un control efectivo de tus responsabilidades y plazos.**
 
-##🎯 En Resumen
+## 🎯 En Resumen
 
 Domina las herramientas técnicas: Dedica tiempo a comprender el uso de herramientas como Maven.
 Refuerza los conceptos teóricos: La teoría es el complemento indispensable de la práctica.
