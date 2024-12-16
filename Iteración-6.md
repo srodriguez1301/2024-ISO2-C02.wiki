@@ -156,3 +156,13 @@ Rama dedicada a la implementación en el servidor, asegurando un control robusto
 
 
 # 🌐 Testing
+
+Realizado por: Álvaro y Manuel (13/12/2024)
+
+Hemos realizado el ultimo testing, hemos tenido problemas al probar el servidor ya que habia operaciones de almacenamiento y otros tests daban error también pero hemos solucionado todo.
+
+El testing se encuentra aquí:
+
+  - [main_cliente/crear-metadatos]()
+  - [main_servidor/crear-metadatos](https://github.com/srodriguez1301/2024-ISO2-C02/commit/d9d8c8f3aea15c7c0aa5797ba38d8a518668d022)
+
