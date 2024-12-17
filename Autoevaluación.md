@@ -66,6 +66,7 @@ Aunque enfrentamos algunas dificultades al inicio, hemos crecido como equipo y a
 La asignatura Ingeniería del Software II se enfoca en desarrollar habilidades prácticas y teóricas necesarias para abordar proyectos de software en entornos reales. A continuación, se realiza una evaluación de los puntos más destacados de la materia:
 
 🧩 Aspectos Positivos
+
 Integración de teoría y práctica:
 
 El equilibrio entre clases teóricas y prácticas permite comprender los fundamentos teóricos mientras se aplican a problemas reales.
@@ -77,42 +78,57 @@ Asignar roles y trabajar en equipo simula el entorno laboral.
 Uso de herramientas profesionales:
 
 Durante la asignatura se emplean herramientas clave en el desarrollo de software, como:
-Maven: para la construcción y gestión de dependencias.
-Git: para el control de versiones y trabajo colaborativo.
-JUnit: para realizar pruebas unitarias, asegurando la calidad del código.
+
+- Maven: para la construcción y gestión de dependencias.
+
+- Git: para el control de versiones y trabajo colaborativo.
+- JUnit: para realizar pruebas unitarias, asegurando la calidad del código.
+
 Esto prepara a los estudiantes para entornos reales en la industria.
 Fomento del trabajo en equipo:
 
 Los proyectos grupales promueven habilidades de comunicación, organización y resolución de conflictos.
+
 Se fomenta la colaboración y la división efectiva de tareas.
+
 📉 Aspectos a Mejorar
-Carga de trabajo:
+
+- Carga de trabajo:
 
 Aunque el contenido es relevante, a veces la carga de trabajo puede resultar excesiva si no se gestiona bien el tiempo.
-Algunos laboratorios requieren más tiempo del disponible, lo que puede generar estrés.
-Mayor orientación en herramientas avanzadas:
+Algunas iteraciones requieren más tiempo del disponible, lo que puede generar estrés.
+
+- Mayor orientación en herramientas avanzadas:
 
 Para estudiantes con menos experiencia, el aprendizaje inicial de herramientas como Maven o Git puede ser complejo.
+
 Sería útil dedicar más tiempo a ejemplos prácticos y explicaciones detalladas sobre estas herramientas.
+
 Feedback más rápido:
 
-En algunos casos, los tiempos de corrección de proyectos o laboratorios pueden retrasarse, afectando la mejora continua de los estudiantes.
-Tener retroalimentación más inmediata podría ayudar a corregir errores antes de avanzar.
+Tener retroalimentación más inmediata podría ayudar a corregir errores antes de avanzar. Sobretodo al empezar el proyecto.
+
 📊 Aprendizajes Clave
-Gestión de proyectos:
+
+- Gestión de proyectos:
 
 Aprender a dividir un proyecto en iteraciones manejables.
 Documentar adecuadamente el trabajo realizado.
-Metodologías de desarrollo:
+
+- Metodologías de desarrollo:
 
 Comprender cómo funcionan los enfoques ágiles y aplicarlos correctamente.
-Automatización y calidad del código:
+
+- Automatización y calidad del código:
 
 Uso de herramientas como Maven y JUnit para automatizar tareas y garantizar que el código sea robusto y mantenible.
-Trabajo colaborativo:
+
+- Trabajo colaborativo:
 
 La importancia de la comunicación clara y el uso de sistemas de control de versiones como Git para coordinar equipos distribuidos.
+
 🏁 Conclusión
+
 La asignatura Ingeniería del Software II es fundamental para preparar a los estudiantes para los desafíos del desarrollo de software en la vida profesional. Combina teoría, práctica y habilidades de trabajo en equipo de manera efectiva, aunque con algunos puntos de mejora en cuanto a carga de trabajo y tiempos de retroalimentación.
 
 En general, la experiencia es enriquecedora y proporciona herramientas valiosas que serán aplicables tanto en proyectos académicos como en entornos laborales reales.
