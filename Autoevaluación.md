@@ -132,6 +132,7 @@ Durante las prácticas, se hace un uso intensivo de Maven, una herramienta cruci
 Los fundamentos teóricos son clave para entender el propósito de las herramientas y las prácticas de laboratorio. Asegúrate de:
 
 Estudiar y relacionar los conceptos teóricos vistos en clase con los ejercicios prácticos.
+
 Entender cómo se aplican los modelos y paradigmas en los proyectos.
 
 **💡 Tip: Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.**
@@ -142,21 +143,27 @@ Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprend
 Participa activamente en clase y toma notas detalladas.
 Si encuentras dificultades, no dudes en preguntar. Resolver dudas en el momento es más efectivo que hacerlo después.
 
-**💡 Tip: Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante.**
+**💡 Tip: Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante para los trabajos teóricos.**
 
 - 4. No dejes todo para el final
 La gestión del tiempo es esencial para evitar el estrés y garantizar un trabajo de calidad.
 
-Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega y exámenes.
+Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega.
+
 Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.
 
 **⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Excel o cualquier otro tipo de calendario para llevar un orden en tus interaciones, esto también lo puedes aplicar a la teoría o a otras asignaturas.**
 
 ## 🎯 En Resumen
 
-Domina las herramientas técnicas: Dedica tiempo a comprender el uso de herramientas como Maven.
+Domina las herramientas técnicas:
+ 
+Dedica tiempo a comprender el uso de herramientas como Maven.
+
 Refuerza los conceptos teóricos: La teoría es el complemento indispensable de la práctica.
+
 Sé constante con los ejercicios: Participa activamente y toma notas en clase.
+
 Gestiona tu tiempo: Planifica tus tareas y evita procrastinar para mantener el control sobre tu trabajo.
 
 Si aplicas estas recomendaciones, estarás mejor preparado/a para los retos que vengan. Recuerda que la constancia y la organización son la clave del éxito. 🎓
