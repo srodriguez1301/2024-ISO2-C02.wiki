@@ -104,7 +104,7 @@ Para estudiantes con menos experiencia, el aprendizaje inicial de herramientas c
 
 Sería útil dedicar más tiempo a ejemplos prácticos y explicaciones detalladas sobre estas herramientas.
 
-Feedback más rápido:
+- Feedback más rápido:
 
 Tener retroalimentación más inmediata podría ayudar a corregir errores antes de avanzar. Sobretodo al empezar el proyecto.
 
