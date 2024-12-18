@@ -63,7 +63,7 @@ A pesar de los desafíos iniciales, logramos completar todas las iteraciones pla
 ---
 
 ### 🏁 Conclusión  
-Aunque enfrentamos algunas dificultades al inicio, hemos crecido como equipo y alcanzado un desempeño sólido. Creemos que este esfuerzo justifica nuestra calificación estimada de **7**. Este proyecto nos ha dejado aprendizajes valiosos en términos de organización, adaptación y trabajo colaborativo que sin duda serán útiles en el futuro.
+Aunque enfrentamos algunas dificultades al inicio, hemos crecido como equipo y alcanzado un desempeño sólido. Creo que este esfuerzo justifica nuestra calificación estimada de **7**. Este proyecto nos ha dejado aprendizajes valiosos en términos de organización, adaptación y trabajo colaborativo que sin duda serán útiles en el futuro.
 
 ## Sandra
 
