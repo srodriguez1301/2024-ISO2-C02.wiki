@@ -64,7 +64,7 @@ Algunos fueron:
 
 
 ### ✅ Resultados Obtenidos  
-A pesar de todos los incidentes mencionados, logramos cumplir con todos los objetivos acordados. Confome evolucionaba el proyecto, nuestra forma de travajar lo hacía a la par. Esto se puede observar en el ritmo de trabajo más acelerado en las últimas iteraciones del trabajo, en las cuales desempeñábamos el mismo trabajo pero a un menor costo, e incluso a veces en un tiempo menor al que teníamos preestablecido. Todo esto gracias a que supimos mejorar la comunicación, volcamos mucho esfuerzo en que todo saliese bien ,todos fuimos respetuosos con el tiempo y trabajo de nuestros compañeros, y supimos reconocer nuestros errores.
+A pesar de todos los incidentes mencionados, logramos cumplir con todos los objetivos acordados. Confome evolucionaba el proyecto, nuestra forma de trabajar lo hacía a la par. Esto se puede observar en el ritmo de trabajo más acelerado en las últimas iteraciones del trabajo, en las cuales desempeñábamos el mismo trabajo pero a un menor costo, e incluso a veces en un tiempo menor al que teníamos preestablecido. Todo esto gracias a que supimos mejorar la comunicación, volcamos mucho esfuerzo en que todo saliese bien ,todos fuimos respetuosos con el tiempo y trabajo de nuestros compañeros, y supimos reconocer nuestros errores.
 
 ---
 
@@ -111,6 +111,18 @@ A pesar de los desafíos iniciales, logramos completar todas las iteraciones pla
 Aunque enfrentamos algunas dificultades al inicio, hemos crecido como equipo y alcanzado un desempeño sólido. Creo que este esfuerzo justifica nuestra calificación estimada de **7**. Este proyecto nos ha dejado aprendizajes valiosos en términos de organización, adaptación y trabajo colaborativo que sin duda serán útiles en el futuro.
 
 ## Sandra
+### Nota estimada: 8
+
+###  🛠️ Evolución del Trabajo  
+Nuestro trabajo ha ido mejorando poco a poco, porque, siendo sinceros, empezamos con muchas dificultades. Al principio no entendíamos bien qué había que hacer y nos confundíamos entre el trabajo teórico y el de laboratorio. En resumen, no sabíamos ni por dónde empezar. Sin embargo, gracias a las clases de laboratorio, donde nos daban pistas sobre cómo abordar el trabajo, y a nuestra constancia, hemos logrado sacarlo adelante bastante bien.
+
+### 🔍 Dificultades en el proyecto.  
+- Al principio no entendiamos muy bien como realizar este trabajo ya que es bastante diferente a otros trabajos de la universidad.
+- Ninguno de nosotros habia usado nunca ninguna herramienta que se ha pedido en este laboratorio, por lo que hemos pasado muchas horas hasta que hemos aprendidos a usarlas.
+- Tuvimos que cambiar el calendario por completo ya que nos equivocamos en el número de iteracciones que ibamos realizar.
+
+### 🏁 Conclusión 
+Tras terminar el trabajo, creo que nos merecemos un **8**, porque aunque es verdad que al principio nos equivocamos bastantes veces ya que estabamos un poco perdidos y ninguno de nosotros sabia muy bien que teniamos que hacer, eso cambio después de unas cuantas reuniones, dado que nos entendimos y nos pusimos de acuerdo entre todos. Por eso creo que merecemos un notable alto, porque aunque no empezaramos con muy bien pie estamos todos muy satisfechos con el resultado del trabajo.
 
 ## Steven
 
