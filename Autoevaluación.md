@@ -122,7 +122,7 @@ Nuestro trabajo ha ido mejorando poco a poco, porque, siendo sinceros, empezamos
 - Tuvimos que cambiar el calendario por completo ya que nos equivocamos en el número de iteracciones que ibamos realizar.
 
 ### 🏁 Conclusión 
-Tras terminar el trabajo, creo que nos merecemos un **8**, porque aunque es verdad que al principio nos equivocamos bastantes veces ya que estabamos un poco perdidos y ninguno de nosotros sabia muy bien que teniamos que hacer, eso cambio después de unas cuantas reuniones, dado que nos entendimos y nos pusimos de acuerdo entre todos. Por eso creo que merecemos un notable alto, porque aunque no empezaramos con muy bien pie estamos todos muy satisfechos con el resultado del trabajo.
+Tras terminar el trabajo, creo que nos merecemos un **8**, porque, aunque al principio nos equivocamos bastantes veces debido a que estábamos un poco perdidos y ninguno de nosotros tenía muy claro qué había que hacer, eso cambió después de unas cuantas reuniones. Logramos entendernos y ponernos de acuerdo entre todos. Por eso pienso que merecemos un notable alto, ya que, a pesar de no empezar con buen pie, estamos muy satisfechos con el resultado final del trabajo.
 
 ## Steven
 
