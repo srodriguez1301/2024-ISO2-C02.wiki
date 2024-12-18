@@ -1,8 +1,8 @@
-# 📝 Autoevaluación del Proyecto UDP
+# 📝 Autoevaluación del Proyecto MDX
 
 ---
 
-En este apartado de la wiki del proyecto de UDP, presentamos nuestra **autoevaluación** como parte del cierre del trabajo realizado en la asignatura. Este ejercicio tiene como objetivo reflexionar sobre el proceso seguido, los retos enfrentados y los aprendizajes obtenidos, tanto a nivel grupal como individual.
+En este apartado de la wiki del proyecto de MDX, presentamos nuestra **autoevaluación** como parte del cierre del trabajo realizado en la asignatura. Este ejercicio tiene como objetivo reflexionar sobre el proceso seguido, los retos enfrentados y los aprendizajes obtenidos, tanto a nivel grupal como individual.
 
 La autoevaluación nos permite analizar en detalle cómo hemos gestionado el proyecto, identificar los aspectos positivos y las áreas de mejora, y asignar de manera justificada una valoración a nuestro desempeño. Además, sirve como una herramienta para valorar el impacto de la asignatura en nuestro desarrollo como futuros ingenieros de software.
 
@@ -252,8 +252,8 @@ Este documento tiene como objetivo proporcionarte recomendaciones prácticas par
 
 2. **Conoce los conceptos teóricos**:  
    Los fundamentos teóricos son clave para entender el propósito de las herramientas y las prácticas de laboratorio. Asegúrate de:  
-   - Estudiar y relacionar los conceptos teóricos vistos en clase con los ejercicios prácticos.  
-   - Entender cómo se aplican los modelos y paradigmas en los proyectos.  
+   - Estudiar y relacionar los conceptos teóricos vistos en clase con la parte práctica.  
+   - Entender cómo se aplican los módelos y paradigmas en los proyectos.  
    **💡 Tip:** Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.
 
 3. **Presta atención a los ejercicios realizados en clase**:  
@@ -264,8 +264,8 @@ Este documento tiene como objetivo proporcionarte recomendaciones prácticas par
 
 4. **No dejes todo para el final**:  
    La gestión del tiempo es esencial para evitar el estrés y garantizar un trabajo de calidad.  
-   - Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega.  
-   - Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.  
+   - Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas límite de cada iteración.  
+   - Intenta  llevar la teoria al día, muchos temas son reiterativos con lo que se ve en temas anteriores y conocerlos previamente te facilitará su estudio.
    **⏳ Planifica tus tareas:** Usa herramientas como Google Calendar, Excel o cualquier otro tipo de calendario para llevar un orden en tus interacciones. Esto también lo puedes aplicar a la teoría o a otras asignaturas.
 
 ---
@@ -274,7 +274,7 @@ Este documento tiene como objetivo proporcionarte recomendaciones prácticas par
 
 - **Domina las herramientas técnicas**: Dedica tiempo a comprender el uso de herramientas como Maven.  
 - **Refuerza los conceptos teóricos**: La teoría es el complemento indispensable de la práctica.  
-- **Sé constante con los ejercicios**: Participa activamente y toma notas en clase.  
+- **Sé constante**: Participa activamente y toma notas en clase.  
 - **Gestiona tu tiempo**: Planifica tus tareas y evita procrastinar para mantener el control sobre tu trabajo.
 
 Si aplicas estas recomendaciones, estarás mejor preparado/a para los retos que vengan. Recuerda que la constancia y la organización son la clave del éxito. 🎓
