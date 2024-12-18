@@ -212,7 +212,7 @@ Este documento tiene como objetivo proporcionarte recomendaciones prácticas par
    **💡 Tip:** Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.
 
 3. **Presta atención a los ejercicios realizados en clase**:  
-   Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprendido. Son una referencia valiosa para tareas futuras, como exámenes o proyectos.  
+   Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprendido. Son una referencia valiosa para el trabajo teórico.  
    - Participa activamente en clase y toma notas detalladas.  
    - Si encuentras dificultades, no dudes en preguntar. Resolver dudas en el momento es más efectivo que hacerlo después.  
    **💡 Tip:** Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante.
