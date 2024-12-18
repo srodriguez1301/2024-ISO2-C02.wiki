@@ -33,6 +33,36 @@ A lo largo de nuestro proyecto hemos realizado numerosos cambios con respecto a 
 
 ## Manuel
 
+### Nota estimada: 8
+Tras finalizar el proyecto, sinceramente creo que nuestra nota será un **8**. Esto se debe a que a pesar de todos los problemas que nos han ido surgiendo conforme evolucionaba el proyecto, supimos hacerles frente y poder plantear las soluciones a tiempo. Este reconocimiento de nuestros errores, y su pronta resolución junto a todo el esfuerzo que hemos puesto todos para sacarlo a delante hace que saquemos esta nota, ya que si bien ha sido un trabajo bastante fructífero, siempre se puede mejorar algo.
+
+---
+
+### 🛠️ Evolución del Trabajo  
+
+Comenzamos un poco perdidos con los requisitos del trabajo, ya que las herramientas como maven se nos complicaron en el comiendo del desarrollo del proyecto. Sin enbargo pronto supimos encaminar nuestro trabajo para tener total entendimiento de este para trabajar con eficacia.
+
+### 🔍 Dificultades en el proyecto.  
+Algunos fueron:   
+- **Incomprensión en aspectos del laboratorio:** Esto nos obligó a invertir un tiempo extra para comprender el funcionamiento de las herramientas requeridas para el trabajo en el laboratorio.  
+- **Un cambio inesperado de calendario:** A medio proyecto hubo que cambiar y ajustar un nuevo calendario puesto que el primero era erróneo. Esto nos hizo ajustarnos a unos nuevos plazos de entrega.
+
+
+### ✅ Resultados Obtenidos  
+A pesar de todos los incidentes mencionados, logramos cumplir con todos los objetivos acordados. Confome evolucionaba el proyecto, nuestra forma de travajar lo hacía a la par. Esto se puede observar en el ritmo de trabajo más acelerado en las últimas iteraciones del trabajo, en las cuales desempeñábamos el mismo trabajo pero a un menor costo, e incluso a veces en un tiempo menor al que teníamos preestablecido. Todo esto gracias a que supimos mejorar la comunicación, volcamos mucho esfuerzo en que todo saliese bien ,todos fuimos respetuosos con el tiempo y trabajo de nuestros compañeros, y supimos reconocer nuestros errores.
+
+---
+
+### 💭 Opinión personal
+Desde mi punto de vista, al comienzo del laboratorio todo parecía imposible, se nos pedía mucho para lo poco que sabíamos y entendíamos. No obstante, conforme se desarrollaban las prácticas todo comenzaba a verse más claro. Personalmente lo que más me fastidiaba era maven, que me dió muchos quebraderos de cabeza, pero con ayuda de mis compañeros me acostumbré a su uso. Sinceramente creo que este laboratorio me ha ayudado mucho para entender cómo se trabaja en un proyecto de forma profesional. Me a acabado encantando y desde mi experiencia es de los más interesantes de todos en los que me he visto involucrado 
+
+
+---
+
+### 🏁 Conclusión  
+A modo de resumen, sinceramente creo que nos merecemos un **8**, ya que pese a que nuestro inicio no fue el esperado, supimos rectificar y cumplir con los objetivos que dejamos acordados en su día, de modo que aunque siempre se puede mejorar, estamos contentos con lo que hemos hecho y confiamos en que se vea reflejado en nuestra nota final.
+
+
 ## Raúl
 
 ### Nota estimada: 7  
