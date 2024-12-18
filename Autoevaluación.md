@@ -1,24 +1,31 @@
-En este apartado de la wiki del proyecto de UDP, presentamos nuestra autoevaluación como parte del cierre del trabajo realizado en la asignatura. Este ejercicio tiene como objetivo reflexionar sobre el proceso seguido, los retos enfrentados y los aprendizajes obtenidos, tanto a nivel grupal como individual.
+# 📝 Autoevaluación del Proyecto UDP
+
+---
+
+En este apartado de la wiki del proyecto de UDP, presentamos nuestra **autoevaluación** como parte del cierre del trabajo realizado en la asignatura. Este ejercicio tiene como objetivo reflexionar sobre el proceso seguido, los retos enfrentados y los aprendizajes obtenidos, tanto a nivel grupal como individual.
 
 La autoevaluación nos permite analizar en detalle cómo hemos gestionado el proyecto, identificar los aspectos positivos y las áreas de mejora, y asignar de manera justificada una valoración a nuestro desempeño. Además, sirve como una herramienta para valorar el impacto de la asignatura en nuestro desarrollo como futuros ingenieros de software.
 
 En este espacio encontraréis:
 
-- Diario del proyecto: Un resumen de los eventos más significativos que han influido en la evolución del proyecto, incluyendo los cambios de planificación y las herramientas utilizadas.
-- Autoevaluación grupal: Una reflexión colectiva sobre el rendimiento del equipo, acompañada de una justificación basada en evidencias, como la traza de requisitos hasta su implementación.
-- Autoevaluación individual: Una valoración personal del trabajo realizado, junto con una descripción de los aprendizajes y mejoras adquiridas a lo largo del curso.
-- Evaluación de la asignatura: Comentarios sobre la experiencia con la asignatura, sugerencias para mejorarla y elementos destacados.
-- Consejos para futuros alumnos: Recomendaciones útiles para aquellos que cursen esta asignatura en años venideros, basadas en nuestra experiencia.
+- **Diario del proyecto**: Un resumen de los eventos más significativos que han influido en la evolución del proyecto, incluyendo los cambios de planificación y las herramientas utilizadas.
+- **Autoevaluación grupal**: Una reflexión colectiva sobre el rendimiento del equipo, acompañada de una justificación basada en evidencias, como la traza de requisitos hasta su implementación.
+- **Autoevaluación individual**: Una valoración personal del trabajo realizado, junto con una descripción de los aprendizajes y mejoras adquiridas a lo largo del curso.
+- **Evaluación de la asignatura**: Comentarios sobre la experiencia con la asignatura, sugerencias para mejorarla y elementos destacados.
+- **Consejos para futuros alumnos**: Recomendaciones útiles para aquellos que cursen esta asignatura en años venideros, basadas en nuestra experiencia.
 
-# Diario
+---
 
-A lo largo de nuestro proyecto hemos ido teniendo que realizar numerosos cambios con respecto a nuestro planteamiento inicial, todos estos cambios vienen recogidos en el apartado de **Plan de Errores** que se encuentra disponible en la página **Trazabilidad**. 
+# 📔 Diario del Proyecto
 
-[Enlace directo a nuestro plan de errores](https://github.com/srodriguez1301/2024-ISO2-C02/wiki/Trazabilidad#plan-de-errores)
+A lo largo de nuestro proyecto hemos realizado numerosos cambios con respecto a nuestro planteamiento inicial. Todos estos ajustes están documentados en el apartado de **Plan de Errores**, disponible en la página de **Trazabilidad**.  
 
-# Grupo
+➡️ [Enlace directo a nuestro plan de errores](https://github.com/srodriguez1301/2024-ISO2-C02/wiki/Trazabilidad#plan-de-errores)
 
-# Individual
+---
+
+
+# 📝 Reflexión sobre el trabajo realizado individual
 
 ## Alonso 
 
@@ -62,124 +69,167 @@ Aunque enfrentamos algunas dificultades al inicio, hemos crecido como equipo y a
 
 ## Steven
 
-# 📋 Evaluación de la asignatura
+### ⭐ Nota estimada: 8-8.5  
+
+---
+
+### 🔍 Valoración general  
+
+Creo que nos merecemos un **8-8.5**, porque este trabajo ha sido de constancia, de aprender de los fallos y de trabajar en equipo, y lo hemos conseguido.  
+Al principio, empezamos mal porque tuvimos problemas con **Maven** y **JUnit**, y los errores que nos daba eran muy complicados de solucionar, ya que muchas veces implicaban cambiar cosas importantes del proyecto.  
+Además, algunas explicaciones de la práctica no nos quedaron claras al inicio, lo que complicó el arranque.  
+
+A pesar de todo eso, hemos trabajado juntos y avanzado poco a poco. Cada uno ha aportado su granito de arena, y al final terminamos incluso antes de lo que marcaba nuestra planificación. Esto demuestra cómo hemos ido evolucionando: aunque tuvimos retrasos y errores, con esfuerzo logramos salir adelante y cumplir con los objetivos de la práctica.  
+
+---
+
+### 💭 Opinión personal  
+
+Al principio, sinceramente, tenía una mala opinión de este laboratorio. Había cosas que no sabíamos cómo hacer o por dónde empezar, y eso era frustrante.  
+Pero una vez que entendimos cómo funcionaba todo, trabajar con planificación y estas herramientas fue bastante interesante. Se parece mucho a un caso real del mundo laboral cumpliendo con la planificación, y creo que eso es algo muy positivo.  
+
+Por otro lado, yo personalmente aprendí muchísimo sobre **GitHub**. Antes de esto, apenas sabía usarlo, pero ahora tengo más idea de cómo manejarlo, y estoy seguro de que me servirá en el futuro.  
+
+---
+
+### 🛠️ Sugerencias para mejorar  
+
+Algunas cosas que creo que se podrían mejorar en estas prácticas son:  
+
+1. **Más clases prácticas de Maven y JUnit**: Son herramientas que al principio cuestan mucho y generan muchos problemas.  
+2. **Menos teoría**: La teoría está bien, pero no te ayuda cuando tienes errores en medio de la práctica.  
+3. **Manuales más claros**: Un manual que explique bien los pasos para crear ramas o solucionar errores comunes sería muy útil.  
+4. **Menos carga de trabajo**: Estas prácticas requieren mucho tiempo y esfuerzo, y al mismo tiempo tenemos otras asignaturas y trabajos que también nos saturan.  
+
+---
+
+### 📌 Consejos para futuros alumnos  
+
+A los que hagan esta práctica en el futuro, les recomiendo que:  
+
+- Se organicen bien desde el principio y trabajen constantemente, a pesar de tener otras asignaturas.  
+- Empiecen desde el inicio entendiendo **Maven**, **GitHub** y **JUnit**, porque van a ser las cosas que más dolores de cabeza den.  
+
+---
+
+### 🎯 Conclusión  
+
+Aunque al principio fue complicado y frustrante ver que los compañeros avanzaban mientras nosotros estábamos estancados, estoy muy orgulloso de cómo remontamos y cumplimos con los objetivos.  
+Al final, fue divertido cuando ya entendimos cómo hacerlo, aunque el inicio fue un sufrimiento.  
+Lo importante es que hemos aprendido mucho y cumplido como equipo.  
+
+---
+
+# Valoración en grupo
+
+---
+
+## 📋 Evaluación de todo el grupo sobre la asignatura
+
 La asignatura Ingeniería del Software II se enfoca en desarrollar habilidades prácticas y teóricas necesarias para abordar proyectos de software en entornos reales. A continuación, se realiza una evaluación de los puntos más destacados de la materia:
 
-🧩 Aspectos Positivos
+---
 
-Integración de teoría y práctica:
+### 🧩 Aspectos Positivos
 
-El equilibrio entre clases teóricas y prácticas permite comprender los fundamentos teóricos mientras se aplican a problemas reales.
-Los laboratorios son útiles para consolidar los conocimientos y ganar experiencia en herramientas relevantes como Maven, Git, y sistemas de control de versiones.
-Enfoque en metodologías ágiles:
+- **Integración de teoría y práctica**:  
+  El equilibrio entre clases teóricas y prácticas permite comprender los fundamentos teóricos mientras se aplican a problemas reales.  
+  Los laboratorios son útiles para consolidar los conocimientos y ganar experiencia en herramientas relevantes como Maven, Git y sistemas de control de versiones.
 
-El uso de metodologías como Scrum  permite familiarizarse con prácticas modernas de desarrollo de software.
-Asignar roles y trabajar en equipo simula el entorno laboral.
-Uso de herramientas profesionales:
+- **Enfoque en metodologías ágiles**:  
+  El uso de metodologías como Scrum permite familiarizarse con prácticas modernas de desarrollo de software.  
+  Asignar roles y trabajar en equipo simula el entorno laboral.
 
-Durante la asignatura se emplean herramientas clave en el desarrollo de software, como:
+- **Uso de herramientas profesionales**:  
+  Durante la asignatura se emplean herramientas clave en el desarrollo de software, como:  
+  - Maven: para la construcción y gestión de dependencias.  
+  - Git: para el control de versiones y trabajo colaborativo.  
+  - JUnit: para realizar pruebas unitarias, asegurando la calidad del código.  
+  Esto prepara a los estudiantes para entornos reales en la industria.
 
-- Maven: para la construcción y gestión de dependencias.
+- **Fomento del trabajo en equipo**:  
+  Los proyectos grupales promueven habilidades de comunicación, organización y resolución de conflictos.  
+  Se fomenta la colaboración y la división efectiva de tareas.
 
-- Git: para el control de versiones y trabajo colaborativo.
-- JUnit: para realizar pruebas unitarias, asegurando la calidad del código.
+---
 
-Esto prepara a los estudiantes para entornos reales en la industria.
-Fomento del trabajo en equipo:
+### 📉 Aspectos a Mejorar
 
-Los proyectos grupales promueven habilidades de comunicación, organización y resolución de conflictos.
+- **Carga de trabajo**:  
+  Aunque el contenido es relevante, a veces la carga de trabajo puede resultar excesiva si no se gestiona bien el tiempo.  
+  Algunas iteraciones requieren más tiempo del disponible, lo que puede generar estrés.
 
-Se fomenta la colaboración y la división efectiva de tareas.
+- **Mayor orientación en herramientas avanzadas**:  
+  Para estudiantes con menos experiencia, el aprendizaje inicial de herramientas como Maven o Git puede ser complejo.  
+  Sería útil dedicar más tiempo a ejemplos prácticos y explicaciones detalladas sobre estas herramientas.
 
-📉 Aspectos a Mejorar
+- **Feedback más rápido**:  
+  Tener retroalimentación más inmediata podría ayudar a corregir errores antes de avanzar, especialmente al empezar el proyecto.
 
-- Carga de trabajo:
+---
 
-Aunque el contenido es relevante, a veces la carga de trabajo puede resultar excesiva si no se gestiona bien el tiempo.
-Algunas iteraciones requieren más tiempo del disponible, lo que puede generar estrés.
+### 📊 Aprendizajes Clave
 
-- Mayor orientación en herramientas avanzadas:
+- **Gestión de proyectos**:  
+  Aprender a dividir un proyecto en iteraciones manejables y documentar adecuadamente el trabajo realizado.
 
-Para estudiantes con menos experiencia, el aprendizaje inicial de herramientas como Maven o Git puede ser complejo.
+- **Metodologías de desarrollo**:  
+  Comprender cómo funcionan los enfoques ágiles y aplicarlos correctamente.
 
-Sería útil dedicar más tiempo a ejemplos prácticos y explicaciones detalladas sobre estas herramientas.
+- **Automatización y calidad del código**:  
+  Uso de herramientas como Maven y JUnit para automatizar tareas y garantizar que el código sea robusto y mantenible.
 
-- Feedback más rápido:
+- **Trabajo colaborativo**:  
+  La importancia de la comunicación clara y el uso de sistemas de control de versiones como Git para coordinar equipos distribuidos.
 
-Tener retroalimentación más inmediata podría ayudar a corregir errores antes de avanzar. Sobretodo al empezar el proyecto.
+---
 
-📊 Aprendizajes Clave
-
-- Gestión de proyectos:
-
-Aprender a dividir un proyecto en iteraciones manejables.
-Documentar adecuadamente el trabajo realizado.
-
-- Metodologías de desarrollo:
-
-Comprender cómo funcionan los enfoques ágiles y aplicarlos correctamente.
-
-- Automatización y calidad del código:
-
-Uso de herramientas como Maven y JUnit para automatizar tareas y garantizar que el código sea robusto y mantenible.
-
-- Trabajo colaborativo:
-
-La importancia de la comunicación clara y el uso de sistemas de control de versiones como Git para coordinar equipos distribuidos.
-
-🏁 Conclusión
+### 🏁 Conclusión
 
 La asignatura Ingeniería del Software II es fundamental para preparar a los estudiantes para los desafíos del desarrollo de software en la vida profesional. Combina teoría, práctica y habilidades de trabajo en equipo de manera efectiva, aunque con algunos puntos de mejora en cuanto a carga de trabajo y tiempos de retroalimentación.
 
 En general, la experiencia es enriquecedora y proporciona herramientas valiosas que serán aplicables tanto en proyectos académicos como en entornos laborales reales.
 
-
+---
 
 # Consejos para estudiantes el año que viene
 
+---
+
 Este documento tiene como objetivo proporcionarte recomendaciones prácticas para aprovechar al máximo las clases y los laboratorios. Sigue estas sugerencias y estarás mejor preparado/a para afrontar los retos académicos.
+
+---
 
 ## 🛠️ Aspectos Técnicos
 
-- 1. Domina Maven
-Durante las prácticas, se hace un uso intensivo de Maven, una herramienta crucial para la construcción y gestión de proyectos.
+1. **Domina Maven**:  
+   Durante las prácticas, se hace un uso intensivo de Maven, una herramienta crucial para la construcción y gestión de proyectos.
 
-- 2. Conoce los conceptos teóricos
-Los fundamentos teóricos son clave para entender el propósito de las herramientas y las prácticas de laboratorio. Asegúrate de:
+2. **Conoce los conceptos teóricos**:  
+   Los fundamentos teóricos son clave para entender el propósito de las herramientas y las prácticas de laboratorio. Asegúrate de:  
+   - Estudiar y relacionar los conceptos teóricos vistos en clase con los ejercicios prácticos.  
+   - Entender cómo se aplican los modelos y paradigmas en los proyectos.  
+   **💡 Tip:** Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.
 
-Estudiar y relacionar los conceptos teóricos vistos en clase con los ejercicios prácticos.
+3. **Presta atención a los ejercicios realizados en clase**:  
+   Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprendido. Son una referencia valiosa para tareas futuras, como exámenes o proyectos.  
+   - Participa activamente en clase y toma notas detalladas.  
+   - Si encuentras dificultades, no dudes en preguntar. Resolver dudas en el momento es más efectivo que hacerlo después.  
+   **💡 Tip:** Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante.
 
-Entender cómo se aplican los modelos y paradigmas en los proyectos.
+4. **No dejes todo para el final**:  
+   La gestión del tiempo es esencial para evitar el estrés y garantizar un trabajo de calidad.  
+   - Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega.  
+   - Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.  
+   **⏳ Planifica tus tareas:** Usa herramientas como Google Calendar, Excel o cualquier otro tipo de calendario para llevar un orden en tus interacciones. Esto también lo puedes aplicar a la teoría o a otras asignaturas.
 
-**💡 Tip: Si algo no está claro, revisa tus apuntes, participa en clase o consulta material adicional.**
-
-- 3. Presta atención a los ejercicios realizados en clase
-Los ejercicios prácticos son una herramienta poderosa para consolidar lo aprendido. Son una referencia valiosa para tareas futuras, como exámenes o proyectos.
-
-Participa activamente en clase y toma notas detalladas.
-Si encuentras dificultades, no dudes en preguntar. Resolver dudas en el momento es más efectivo que hacerlo después.
-
-**💡 Tip: Anota los pasos clave y cualquier solución importante que se discuta en clase. Estos apuntes serán de gran utilidad más adelante para los trabajos teóricos.**
-
-- 4. No dejes todo para el final
-La gestión del tiempo es esencial para evitar el estrés y garantizar un trabajo de calidad.
-
-Sigue el calendario que hayas planificado con tu equipo al día, revisando plazos importantes como fechas de entrega.
-
-Divide las tareas grandes en pasos pequeños y abórdalos gradualmente.
-
-**⏳ Planifica tus tareas: Usa herramientas como Google Calendar, Excel o cualquier otro tipo de calendario para llevar un orden en tus interaciones, esto también lo puedes aplicar a la teoría o a otras asignaturas.**
+---
 
 ## 🎯 En Resumen
 
-Domina las herramientas técnicas:
- 
-Dedica tiempo a comprender el uso de herramientas como Maven.
-
-Refuerza los conceptos teóricos: La teoría es el complemento indispensable de la práctica.
-
-Sé constante con los ejercicios: Participa activamente y toma notas en clase.
-
-Gestiona tu tiempo: Planifica tus tareas y evita procrastinar para mantener el control sobre tu trabajo.
+- **Domina las herramientas técnicas**: Dedica tiempo a comprender el uso de herramientas como Maven.  
+- **Refuerza los conceptos teóricos**: La teoría es el complemento indispensable de la práctica.  
+- **Sé constante con los ejercicios**: Participa activamente y toma notas en clase.  
+- **Gestiona tu tiempo**: Planifica tus tareas y evita procrastinar para mantener el control sobre tu trabajo.
 
 Si aplicas estas recomendaciones, estarás mejor preparado/a para los retos que vengan. Recuerda que la constancia y la organización son la clave del éxito. 🎓
