@@ -31,6 +31,21 @@ A lo largo de nuestro proyecto hemos realizado numerosos cambios con respecto a 
 
 ## Álvaro
 
+### Nota estimada: 7,5 
+Creo que nuestra nota estará entre 7 y 8 por eso pongo 7,5. En mi opinión hemos ido desarrollando bien este proyecto a lo largo de el cuatrimestre. Si es verdad que al principio nos encontrábamos un poco perdidos y tardamos mas en coger ritmo e ir completado las iteraciones pero por lo general todos nos hemos esforzado y entregamos un proyecto que merece esa nota. 
+
+###  🛠️ Evolución del Trabajo  
+
+Comenzamos realizando el PUD de manera erronea, pero lo subsanamos mas tarde haciendo un PUD mas completo y que nos ayudaría para desarrollar de manera correcta las iteraciones. También tuvimos confusión por las tareas a realizar para los trabajos teóricos exclusivamente o para implementar en este proyecto, pero al final aclaramos nuestras ideas y pudimos continuar. 
+
+### 📉 Problemas encontrados 
+
+Al principio de comenzar las iteraciones tuvimos problemas con la preparación de el entorno en Maven que debería haberse resuelto en el PUD. Pero al comenzar con la primera iteración nos dimos cuenta de la manera correcta de realizar la implementación y pruebas con junit. Por lo tanto las demás iteraciones fueron mas sencillas al comprender la manera de implementar en Maven. 
+
+### 📈 Resultado final 
+
+Al final nos ha quedado un proyecto que separa correctamente dos subproyectos de Servidor y Cliente, ambos como codigo en carpeta src. El branching de submodulos de cada proyecto ha quedado como lo acordado en el PUD, generado cada rama por componente de cada proyecto. En mi opinión final, hemos aprendido a como gestionar proyectos en Maven y como manejarnos en la plataforma de GitHub para estructurar proyectos. 
+
 ## Manuel
 
 ### Nota estimada: 8
