@@ -262,38 +262,50 @@ Se calcularon las combinaciones posibles usando diferentes estrategias:
      - Este método genera el mayor número de combinaciones, cubriendo todas las posibles interacciones entre las variables, lo que da lugar a una gran cantidad de casos de prueba.
 
 
-
-
-
-
-
-
 ## 5. Conjunto de Casos de Prueba para Each-Use.
 
-
+![Captura](https://github.com/user-attachments/assets/66957ba6-d1a4-408d-977f-5f2510bd6002)
 
 ## 6. Conjunto de Casos de Prueba para Pairwise.
 
-
+![Captura](https://github.com/user-attachments/assets/8017aea0-6fc5-4ae2-a46c-d4252c7bee17)
 
 ## 7. Conjunto de Casos de Prueba para Cobertura de Decisiones
 
+![Captura](https://github.com/user-attachments/assets/c6b0a0f3-1a9a-45eb-b9e2-829977a4a97a)
+![Captura](https://github.com/user-attachments/assets/2e84055f-b763-4917-832b-761c268ff8d3)
+![Captura](https://github.com/user-attachments/assets/031435be-1eb8-41ab-8ba3-1b5ad7d877a3)
+![Captura](https://github.com/user-attachments/assets/cc11544f-f87a-4875-81db-4e08be008611)
+![Captura](https://github.com/user-attachments/assets/fee355f7-6203-4748-80ae-08991450b216)
+![Captura](https://github.com/user-attachments/assets/82fd70a5-24df-49c1-a9f7-3cf03f97514d)
+![Captura](https://github.com/user-attachments/assets/9f416dfc-c3bd-497b-ae36-a461c5366827)
+![Captura](https://github.com/user-attachments/assets/dffc1c35-cb37-483a-a399-5620fed40f2a)
 
 
 ## 8. Conjunto de Casos de Prueba para Cobertura MC/DC
 
-
-
+![Captura](https://github.com/user-attachments/assets/0ec0c3a5-28b3-4f64-8253-8062cf0b2f1e)
+![Captura](https://github.com/user-attachments/assets/999a9596-d82b-4154-9aa9-cd96e5220623)
 
 
 ## 9. Análisis de Cobertura Alcanzada.
 
-- Combinatoria total **(N-wise)**:
+ - **Combinatoria total (N-wise = 23,328 casos):**
+   - El enfoque **N-wise** cubre todas las combinaciones posibles de los valores de las variables.
+   - **Cobertura alcanzada:** Completa
+     - Este método asegura que todas las interacciones posibles entre las variables sean probadas, lo que permite detectar errores derivados de combinaciones complejas de múltiples variables.
+     - Aunque la cobertura es total, el número elevado de casos de prueba (23,328) puede hacer que las pruebas sean muy costosas y llevar mucho tiempo.
 
+- **Each-use = 12 casos:**
+   - En el enfoque **Each-use**, se seleccionan un conjunto reducido de pruebas donde cada valor de cada variable se utiliza al menos una vez.
+   - **Cobertura alcanzada:** Parcial
+     - Asegura que todas las clases de equivalencia y límites individuales sean probadas, pero no contempla combinaciones entre valores de diferentes variables. 
+     - La cobertura es limitada, pero optimiza la cantidad de pruebas necesarias, lo que lo convierte en un enfoque más eficiente en cuanto a tiempo y recursos.
 
-- **Each-use:**
-
-
-- **Pairwise:**
+- **Pairwise = 96 casos:**
+   - El enfoque **Pairwise** genera combinaciones de pares de valores entre las variables, asegurando que cada par de valores se pruebe al menos una vez.
+   - **Cobertura alcanzada:** Moderada
+     - Detecta errores derivados de interacciones entre dos variables, pero no cubre interacciones más complejas que involucran tres o más variables.
+     - Ofrece una cobertura intermedia entre **Each-use** y **N-wise**, siendo más eficaz que **Each-use** en términos de interacciones, pero menos exhaustivo que **N-wise**.
 
 
