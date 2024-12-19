@@ -1,5 +1,7 @@
 Este documento describe las estrategias de diseño, implementación y validación de pruebas utilizadas para abordar tres problemas específicos en el desarrollo y validación de software. A continuación, se detalla el análisis realizado para cada problema.
 
+**NOTA:** Cada problema viene detallado en su respectiva wiki, aqui se ha recopilado las 3 wikis para que quede todo el trabajo compactado.
+
 ---
 # Problema 1: Validación de una Clase Persona
 
