@@ -29,6 +29,23 @@ A lo largo de nuestro proyecto hemos realizado numerosos cambios con respecto a 
 
 ## Alonso 
 
+### Nota estimada: 8
+Creo que nuestra nota será un 8 aproximadamente. Hemos ido desarrollando el proyecto de forma estable a lo largo del cuatrimestre, a pesar de haber empezado el proyecto en sobre-coste, teniendo dificultades con Maven. Finalmente, modificando el calendario, pudimos ponernos al día y terminar el proyecto antes de lo que estaba previsto.
+
+###  🛠️ Evolución del Trabajo
+
+Comenzamos el proyecto teniendo problemas con Maven y con retraso respecto a lo que estaba previsto, pero gracias a la organización de las tareas de cada integrante del grupo, pudimos ponernos al día y pasar de estar sobre-coste a bajo-coste, a pesar de modificar el calendario. 
+
+### 📉 Problemas encontrados 
+
+Empezamos el proyecto con retraso en el PUD, y además teníamos dificultades al implementar Maven en el proyecto. Debido a las reuniones semanales, pudimos solucionar y entender todo lo relacionado con Maven y también implementar las pruebas con jUnit. Terminamos el proyecto sin problemas a la hora de elaborar las iteraciones.
+
+### 🏁 Conclusión
+
+Elaborando el proyecto, hemos aprendido muchas cosas que nos pueden servir en un futuro cuando trabajemos en empresas y tengamos que realizar un proyecto en equipo. Hemos comprendido cómo convertir un proyecto en Maven, realizar pruebas del código, tanto para el cliente como para el servidor, mediante jUnit, análisis de los casos de uso a desarrollar en cada iteración, etc.
+
+
+
 ## Álvaro
 
 ### Nota estimada: 7,5 
