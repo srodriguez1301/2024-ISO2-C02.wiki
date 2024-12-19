@@ -221,3 +221,79 @@ interacciones entre dos variables. La cobertura es moderada, ya que asegura que
 los errores que dependen de interacciones entre pares de variables sean 
 detectados, pero no cubre interacciones complejas entre tres o más variables.
 
+# Problema 3: Recomendaciones de Actividades Lúdicas
+
+## 1. Pseudocódigo del Método Principal.
+
+![Captura](https://github.com/user-attachments/assets/ed54f950-10e9-4093-9d74-86bb5d406245)
+
+## 2. Variables Identificadas.
+Se identificaron las siguientes variables relevantes para las pruebas:
+
+- **estadoSalud** (boolean): Si el usuario cumple con los requisitos de salud para participar en 
+actividades
+- **temperatura** (float): Temperatura en grados Celsius
+- **humedad** (int): Humedad relativa en porcentaje.
+- **precipitaciones** (boolean): indica si hay lluvia o nieve.
+- **nublado** (boolean): indica si el clima está nublado
+- **aforoPermitido** (boolean): Si el lugar tiene espacio suficiente para las actividades
+- **restriccionesLocales** (boolean): Si hay restricciones locales como confinamiento
+
+
+## 3. Valores de Pruebas Identificados.
+
+![Captura](https://github.com/user-attachments/assets/7893875b-a5b5-4453-bd63-9449e045570f)
+
+## 4. Cálculo del Número Máximo de Casos de Prueba
+Se calcularon las combinaciones posibles usando diferentes estrategias:
+
+- **Each-use:**
+   - Para garantizar la cobertura de cada uso, tomamos el máximo número de valores que puede asumir una variable, de modo que combinemos todos los valores al menos una vez.
+   - **Resultado:** 12 casos de prueba
+     - En este caso, la variable con el mayor número de valores es **Temperatura**, por lo que se combinan todos sus valores en 12 casos de prueba.
+ - **Pairwise (Combinación por Pares):**
+   - En **Pairwise**, tomamos los dos máximos números de valores de dos variables y los multiplicamos para determinar el número de casos de prueba.
+   - **Resultado:** 12 * 8 = 96 casos de prueba
+     - Este enfoque cubre todas las combinaciones posibles de pares de valores entre las variables, probando interacciones entre ellas.
+
+- **N-wise (Combinación N-veces):**
+   - En **N-wise**, se considera la multiplicación de los números totales de valores de cada variable para obtener el número máximo de casos de prueba.
+   - **Resultado:** 3 * 12 * 8 * 3 * 3 * 3 * 3 = 23,328 casos de prueba
+     - Este método genera el mayor número de combinaciones, cubriendo todas las posibles interacciones entre las variables, lo que da lugar a una gran cantidad de casos de prueba.
+
+
+
+
+
+
+
+
+## 5. Conjunto de Casos de Prueba para Each-Use.
+
+
+
+## 6. Conjunto de Casos de Prueba para Pairwise.
+
+
+
+## 7. Conjunto de Casos de Prueba para Cobertura de Decisiones
+
+
+
+## 8. Conjunto de Casos de Prueba para Cobertura MC/DC
+
+
+
+
+
+## 9. Análisis de Cobertura Alcanzada.
+
+- Combinatoria total **(N-wise)**:
+
+
+- **Each-use:**
+
+
+- **Pairwise:**
+
+
