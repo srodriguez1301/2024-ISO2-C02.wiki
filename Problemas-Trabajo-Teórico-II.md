@@ -101,3 +101,42 @@ Cobertura moderada que asegura la prueba de combinaciones entre pares de variabl
 Ventaja: Buen equilibrio entre coste y detección de errores.
 
 Desventaja: No detecta errores complejos con más de dos variables involucradas.
+
+# Problema 2: Determinación del Tipo de Cuenta Bancaria
+
+## Enunciado
+El objetivo es determinar qué tipo de cuenta bancaria se le puede ofrecer a un cliente joven potencial. Las reglas de negocio están basadas en atributos como edad, estado de estudios, situación laboral y lugar de residencia.
+
+--- 
+
+## 1. Pseudocódigo del Método Principal.
+
+![Captura](https://github.com/user-attachments/assets/af2f9de3-370f-42c2-b52a-4af17b054bdc)
+![Captura](https://github.com/user-attachments/assets/8c3c21bc-42fc-4654-81cc-638d4edddee4)
+
+## 2. Variables Identificadas
+
+- **Edad del Cliente (entero)**
+   - Este atributo ayuda a clasificar al cliente en diferentes rangos de edad:
+     - Menor de 18 años
+     - Menor de 25 años
+     - Mayor de 25 años
+   - La edad es un factor determinante para ofrecer el tipo de cuenta adecuado.
+
+- **Está Estudiando (booleano)**
+   - Si el cliente está estudiando (valor `true`), puede acceder a productos diseñados para estudiantes, como:
+     - "Cuenta Confort"
+     - "Cuenta Vamos que tú puedes"
+   - Si no está estudiando (valor `false`), no podrá acceder a estos productos específicos.
+
+-  **Vive con sus Padres (booleano)**
+   - Si el cliente vive con sus padres (valor `true`), es posible que se le ofrezcan productos como:
+     - "Cuenta Ahorra ahora que puedes"
+   - Si no vive con sus padres (valor `false`), se le pueden ofrecer productos más orientados a la independencia, como:
+     - "Cuenta Saltando del Nido"
+
+-  **Está Trabajando (booleano)**
+   - Si el cliente está trabajando (valor `true`), puede acceder a una variedad más amplia de productos adaptados a su estabilidad económica, como:
+     - "Cuenta Ahorra ahora que puedes"
+     - "Cuenta Bienvenido a la Vida Adulta"
+   - Si no está trabajando (valor `false`), se le ofrecerán productos que se ajusten más a su situación económica.
