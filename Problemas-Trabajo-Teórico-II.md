@@ -181,8 +181,8 @@ Se calcularon las combinaciones posibles usando diferentes estrategias:
 ## 7. Conjunto de Casos de Prueba para Cobertura de Decisiones
 
 
-![Captura](https://github.com/user-attachments/assets/7b22ebaa-e4aa-4479-9c19-007ddf86ffb7)
 ![Captura](https://github.com/user-attachments/assets/d10b11c7-2e15-4cac-8972-f42590035349)
+![Captura](https://github.com/user-attachments/assets/7b22ebaa-e4aa-4479-9c19-007ddf86ffb7)
 ![Captura](https://github.com/user-attachments/assets/4749ed62-b5d9-4bcf-b0df-811e80742824)
 
 
