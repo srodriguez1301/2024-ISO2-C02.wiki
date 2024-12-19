@@ -153,7 +153,7 @@ Creo que nos merecemos un **8-8.5**, porque este trabajo ha sido de constancia, 
 Al principio, empezamos mal porque tuvimos problemas con **Maven** y **JUnit**, y los errores que nos daba eran muy complicados de solucionar, ya que muchas veces implicaban cambiar cosas importantes del proyecto.  
 Además, algunas explicaciones de la práctica no nos quedaron claras al inicio, lo que complicó el arranque.  
 
-A pesar de todo eso, hemos trabajado juntos y avanzado poco a poco. Cada uno ha aportado su granito de arena, y al final terminamos incluso antes de lo que marcaba nuestra planificación. Esto demuestra cómo hemos ido evolucionando: aunque tuvimos retrasos y errores, con esfuerzo logramos salir adelante y cumplir con los objetivos de la práctica.  
+A pesar de todo eso, hemos trabajado juntos y avanzado poco a poco. Cada uno ha aportado su granito de arena, y al final terminamos incluso antes de lo que marcaba nuestra planificación. Esto demuestra cómo hemos ido evolucionando, aunque tuvimos retrasos y errores, con esfuerzo logramos salir adelante y cumplir con los objetivos de la práctica.  
 
 ---
 
