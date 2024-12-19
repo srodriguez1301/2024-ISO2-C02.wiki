@@ -140,3 +140,32 @@ El objetivo es determinar qué tipo de cuenta bancaria se le puede ofrecer a un 
      - "Cuenta Ahorra ahora que puedes"
      - "Cuenta Bienvenido a la Vida Adulta"
    - Si no está trabajando (valor `false`), se le ofrecerán productos que se ajusten más a su situación económica.
+
+## 3. Valores de Pruebas Identificados.
+
+![Captura](https://github.com/user-attachments/assets/c5bc539e-5de5-4fda-9ec6-abf9fdad64f5)
+
+
+## 4. Cálculo del Número Máximo de Casos de Prueba.
+
+Se calcularon las combinaciones posibles usando diferentes estrategias:
+
+- **Each-use:**
+
+   - En la estrategia **Each-use**, se cubre cada valor de una variable con todos los valores de las otras variables, pero sin repetir combinaciones.
+   - El número máximo de casos de prueba en este enfoque es el valor máximo de los valores de las variables consideradas.
+   - **Resultado:** 11 casos de prueba.
+
+- **Pairwise:**
+
+   - En la estrategia **Pairwise**, se buscan todas las combinaciones posibles de pares de valores entre las variables.
+   - El número máximo de casos de prueba se obtiene multiplicando los dos valores máximos de los números de valores de las variables.
+   - **Resultado:** 11 * 3 = 33 casos de prueba.
+
+
+- **N-wise:**
+
+   - En la estrategia **N-wise**, se consideran todas las combinaciones posibles de valores entre las variables, multiplicando los números totales de 
+    valores de cada variable.
+   - Este enfoque genera el mayor número de casos de prueba debido a la multiplicación de todos los valores posibles.
+   - **Resultado:** 11 * 3 * 3 * 3 = 297 casos de prueba.
