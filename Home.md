@@ -79,8 +79,8 @@
 | 📄 Documento                          | 🔗 Enlace |
 |---------------------------------------|-----------|
 | **Trabajo Teórico parte 1(Pdf)**            | [Abrir Documento](https://github.com/srodriguez1301/2024-ISO2-C02/blob/main/doc/TrabajoTeorico_Iso2_parte1.pdf)|
-| **Trabajo Teórico parte 2 (Word)**|  https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sandra_rodriguez15_alu_uclm_es/Documents/3%20carrera/PRIMER%20cuatrimestre/Iso%202/trabajo%20teorico/|
-| **Planificación Teoria (Excel)**             | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/alvaro_mozos_alu_uclm_es/Documents/Planificaci%C3%B3n.xlsx?d=w4edd444400b54ac99bf409f3f22611dd&csf=1&web=1&e=KFvJNS) |
+| **Trabajo Teórico parte 2 (Word)**| [Abrir Documento](https://github.com/srodriguez1301/2024-ISO2-C02/blob/main/doc/trabajoTeorico_iso2_parte2.pdf)|
+| **Planificación Teoria (Excel)**             | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/alvaro_mozos_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B4EDD4444-00B5-4AC9-9BF4-09F3F22611DD%7D&file=Planificaci%C3%B3n.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&ct=1734610220986&wdOrigin=OFFICECOM-WEB.START.EDGEWORTH&cid=8bb76a3e-7c1c-4a20-b37e-c5dfe240c3f3&wdPreviousSessionSrc=HarmonyWeb&wdPreviousSession=a9a8fe7f-3f48-4868-b4bd-773954cb3b0c)|
 | **Planificación Laboratorio (Excel)** | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/raul_mata_alu_uclm_es/Documents/Planificaci%C3%B3nLab%20v1.1.1.xlsx?d=w034aff75950b4fdeb3a3b4834feb48bd&csf=1&web=1&e=REqqgp) |
 
 ---
