@@ -36,6 +36,7 @@ class Persona:
 
     def puede_matricularse_doctorado(self):
         return self.titulacion.get("Master", False) or self.titulacion.get("Superior_Master", False)
+```
 
 ## 2. Variables Identificadas.
 Se identificaron las siguientes variables relevantes para las pruebas:
