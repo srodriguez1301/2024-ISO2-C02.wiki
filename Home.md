@@ -78,7 +78,7 @@
 
 | 📄 Documento                          | 🔗 Enlace |
 |---------------------------------------|-----------|
-| **Trabajo Teórico (Word)**            | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sandra_rodriguez15_alu_uclm_es/Documents/TrabajoTeorico_Iso2.docx?d=w07cd3dd945b6491a99427b32dcd11785&csf=1&web=1&e=iYIy0L) |
+| **Trabajo Teórico (Word)**            | [Abrir Documento]https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sandra_rodriguez15_alu_uclm_es/Documents/3%20carrera/PRIMER%20cuatrimestre/Iso%202/trabajo%20teorico/[TrabajoTeorico_Iso2.docx](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sandra_rodriguez15_alu_uclm_es/Documents/3%20carrera/PRIMER%20cuatrimestre/Iso%202/trabajo%20teorico/TrabajoTeorico_Iso2.docx?d=w07cd3dd945b6491a99427b32dcd11785&csf=1&web=1&e=DMcwIa)?d=w07cd3dd945b6491a99427b32dcd11785&csf=1&web=1&e=DMcwIa|
 | **Planificación (Excel)**             | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/alvaro_mozos_alu_uclm_es/Documents/Planificaci%C3%B3n.xlsx?d=w4edd444400b54ac99bf409f3f22611dd&csf=1&web=1&e=KFvJNS) |
 | **Planificación Laboratorio (Excel)** | [Abrir Documento](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/raul_mata_alu_uclm_es/Documents/Planificaci%C3%B3nLab%20v1.1.1.xlsx?d=w034aff75950b4fdeb3a3b4834feb48bd&csf=1&web=1&e=REqqgp) |
 
