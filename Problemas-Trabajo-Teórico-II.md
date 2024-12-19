@@ -188,3 +188,38 @@ Se calcularon las combinaciones posibles usando diferentes estrategias:
 
 
 ## 8. Conjunto de Casos de Prueba para Cobertura MC/DC
+
+![Captura](https://github.com/user-attachments/assets/54a18ebe-361e-43fd-aa08-384abb2aae16)
+
+## 9. Análisis de Cobertura Alcanzada.
+
+- Combinatoria total **(N-wise)**:
+
+Número máximo posible de casos (n-wise = 297 casos)
+
+ - Este método genera todas las combinaciones posibles de los valores de las 
+variables. Esta cobertura es completa ya que asegura que todas las 
+combinaciones son probadas y detecta cualquier error relacionado con 
+interacciones entre variables. Sin embargo, el número de casos puede ser muy
+alto, lo que incrementa el tiempo y costo de las pruebas.
+
+- **Each-use:**
+
+Each-use = 11 casos
+
+ - Este enfoque selecciona un conjunto reducido de pruebas en el que cada valor 
+de cada variable se utiliza al menos una vez. Esto garantiza que todas las clases 
+de equivalencia y límites se prueben. La cobertura es parcial, ya que no 
+considera combinaciones entre valores de diferentes variables, pero es 
+suficiente para validar individualmente cada valor y reducir la cantidad de 
+pruebas.
+
+- **Pairwise:**
+
+Pair-wise = 33 casos
+
+ -  Este método combina pares de valores de las variables, asegurando que cada 
+par de valores sea probado al menos una vez. Se enfoca en detectar errores en 
+interacciones entre dos variables. La cobertura es moderada, ya que asegura que 
+los errores que dependen de interacciones entre pares de variables sean 
+detectados, pero no cubre interacciones complejas entre tres o más variables.
