@@ -169,3 +169,22 @@ Se calcularon las combinaciones posibles usando diferentes estrategias:
     valores de cada variable.
    - Este enfoque genera el mayor número de casos de prueba debido a la multiplicación de todos los valores posibles.
    - **Resultado:** 11 * 3 * 3 * 3 = 297 casos de prueba.
+
+## 5. Conjunto de Casos de Prueba para Each-Use.
+
+![Captura](https://github.com/user-attachments/assets/59ab9d9f-48a0-4cbd-9455-c458123b080f)
+
+## 6. Conjunto de Casos de Prueba para Pairwise.
+
+![Captura](https://github.com/user-attachments/assets/5ca180e9-8dba-4677-8067-391cc4137595)
+
+## 7. Conjunto de Casos de Prueba para Cobertura de Decisiones
+
+
+![Captura](https://github.com/user-attachments/assets/7b22ebaa-e4aa-4479-9c19-007ddf86ffb7)
+![Captura](https://github.com/user-attachments/assets/d10b11c7-2e15-4cac-8972-f42590035349)
+![Captura](https://github.com/user-attachments/assets/4749ed62-b5d9-4bcf-b0df-811e80742824)
+
+
+
+## 8. Conjunto de Casos de Prueba para Cobertura MC/DC
