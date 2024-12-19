@@ -196,7 +196,7 @@ Se calcularon las combinaciones posibles usando diferentes estrategias:
 - Combinatoria total **(N-wise)**: 297 casos
 
 
- - Este método genera todas las combinaciones posibles de los valores de las 
+Este método genera todas las combinaciones posibles de los valores de las 
 variables. Esta cobertura es completa ya que asegura que todas las 
 combinaciones son probadas y detecta cualquier error relacionado con 
 interacciones entre variables. Sin embargo, el número de casos puede ser muy
@@ -206,7 +206,7 @@ alto, lo que incrementa el tiempo y costo de las pruebas.
 
 
 
- - Este enfoque selecciona un conjunto reducido de pruebas en el que cada valor 
+Este enfoque selecciona un conjunto reducido de pruebas en el que cada valor 
 de cada variable se utiliza al menos una vez. Esto garantiza que todas las clases 
 de equivalencia y límites se prueben. La cobertura es parcial, ya que no 
 considera combinaciones entre valores de diferentes variables, pero es 
@@ -215,7 +215,7 @@ pruebas.
 
 - **Pairwise:** 33 casos
 
- -  Este método combina pares de valores de las variables, asegurando que cada 
+Este método combina pares de valores de las variables, asegurando que cada 
 par de valores sea probado al menos una vez. Se enfoca en detectar errores en 
 interacciones entre dos variables. La cobertura es moderada, ya que asegura que 
 los errores que dependen de interacciones entre pares de variables sean 
