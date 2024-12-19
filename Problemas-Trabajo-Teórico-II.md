@@ -15,28 +15,7 @@ El programa debe incluir una interfaz de línea de comandos para interactuar con
 
 ## 1. Pseudocódigo del Método Principal.
 El pseudocódigo incluye la implementación de los métodos clave para validar los estados de una persona:  
-
-```python
-class Persona:
-    def __init__(self, nombre, apellidos, edad, nacionalidad, titulacion, certificado_ingles):
-        # Inicializar atributos
-        self.nombre = nombre
-        self.apellidos = apellidos
-        self.edad = edad
-        self.nacionalidad = nacionalidad
-        self.titulacion = titulacion
-        self.certificado_ingles = certificado_ingles
-
-    def es_mayor_de_edad(self):
-        return self.edad >= 18
-
-    def es_europeo(self):
-        paises_europa = ["España", "Francia", "Italia"]
-        return self.nacionalidad in paises_europa
-
-    def puede_matricularse_doctorado(self):
-        return self.titulacion.get("Master", False) or self.titulacion.get("Superior_Master", False)
-```
+![Captura](https://github.com/user-attachments/assets/5dccdb3b-fb52-4461-bc16-9abca2b83946)
 
 ## 2. Variables Identificadas.
 Se identificaron las siguientes variables relevantes para las pruebas:
