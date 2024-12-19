@@ -84,39 +84,7 @@ Resultado: 3 * 3 * 3 * 3 * 9 * 7 * 3 * 3 * 4 = **183,707 casos.**
 
 ## 7. Conjunto de Casos de Prueba para Cobertura de Decisiones
 
-- **Primera Decisión:** Validar mayoría de edad
-
-if edad >= 18:
-    return "Mayor de edad"
-
-Casos:
-
-edad = 17 → False.
-edad = 18 → True.
-
-- **Segunda Decisión:** Validar nacionalidad europea
-
-if nacionalidad in ["España", "Francia", "Italia"]:
-    return "Europeo"
-
-Casos:
-
-nacionalidad = "España" → True.
-nacionalidad = "Japón" → False.
-
-- **Tercera Decisión:** Validar elegibilidad para doctorado
-
-if titulacion["Master"] or titulacion["Superior_Master"]:
-    return "Apto para doctorado"
-else:
-    return "No apto para doctorado"
-
-Casos: 
-
-{Master: True, Superior: False}: Apto para doctorado
-{Master: False, Superior: True}: Apto para doctorado
-{Master: False, Superior: False}: No apto para doctorado
-
+![Captura](https://github.com/user-attachments/assets/03deacb0-52c5-45aa-bb2a-ad7ecf2bee01)
 
 ## 8. Conjunto de Casos de Prueba para Cobertura MC/DC
 
@@ -133,17 +101,23 @@ La cobertura MC/DC (Modified Condition/Decision Coverage) asegura que cada condi
 - Combinatoria total **(N-wise)**:
 
 Cobertura completa que prueba todas las combinaciones posibles (183,707 casos).
+
 Ventaja: Detecta cualquier defecto relacionado con múltiples interacciones.
+
 Desventaja: Coste y tiempo de ejecución elevado.
 
 - **Each-use:**
 
 Cobertura básica que asegura que cada valor sea probado al menos una vez (9 casos).
+
 Ventaja: Bajo coste y ejecución rápida.
+
 Desventaja: No cubre interacciones entre variables.
 
--**Pairwise:**
+- **Pairwise:**
 
 Cobertura moderada que asegura la prueba de combinaciones entre pares de variables (63 casos).
+
 Ventaja: Buen equilibrio entre coste y detección de errores.
+
 Desventaja: No detecta errores complejos con más de dos variables involucradas.
