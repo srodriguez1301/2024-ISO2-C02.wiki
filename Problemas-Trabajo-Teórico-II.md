@@ -15,6 +15,7 @@ El programa debe incluir una interfaz de línea de comandos para interactuar con
 
 ## 1. Pseudocódigo del Método Principal.
 El pseudocódigo incluye la implementación de los métodos clave para validar los estados de una persona:  
+
 ![Captura](https://github.com/user-attachments/assets/5dccdb3b-fb52-4461-bc16-9abca2b83946)
 
 ## 2. Variables Identificadas.
